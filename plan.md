@@ -49,7 +49,7 @@ Browser -> Flask routes (Jinja + Bootstrap)
 Rule: the **engine is plain Python** and runs from the terminal and from tests. The web layer is thin. Build the engine first.
 
 Engine steps:
-1. **Stage 1, hard filter.** For each member, keep only dishes that pass: price <= budget, halal if required, no declared allergen (an `unknown` tag counts as unsafe). An eatery is valid only if the time check passes and every member has at least one valid dish there.
+1. **Stage 1, hard filter.** For each member, keep only dishes that pass: price <= budget, halal if required, no declared allergen (an `unknown` tag counts as unsafe), and not a drink (a drink alone is never a valid pick, so drinks are never selectable until an add-on model exists). An eatery is valid only if the time check passes and every member has at least one valid dish there.
    `walk_there + wait + eat + walk_back <= break_minutes`
 2. If no eatery is valid, return "no valid plan" with the reasons.
 3. **Stage 2, GA.** Chromosome = `[eatery, choice_member1, ..., choice_memberN]`, where a choice is an individual dish or a shared platter. A repair step keeps every choice valid for the chosen eatery and every platter within its sharer limits.
