@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "eateries": [
+    {
+      "id": "e1",
+      "name": "SAMPLE Eatery A",
+      "walk_minutes": 4,
+      "halal_signage_observed": true,
+      "has_tables": true,
+      "has_outlets": false,
+      "wait_minutes": 8,
+      "eat_minutes": 15,
+      "last_verified": "2026-12-01",
+      "dishes": [
+        {"id": "d1", "name": "SAMPLE rice meal", "price": 55, "category": "rice",
+         "allergens": {"peanuts": "none", "shellfish": "none", "egg": "contains", "fish": "none", "milk": "none", "gluten": "none"}},
+        {"id": "d2", "name": "SAMPLE noodle soup", "price": 60, "category": "noodles",
+         "allergens": {"peanuts": "none", "shellfish": "none", "egg": "contains", "fish": "none", "milk": "none", "gluten": "contains"}},
+        {"id": "d3", "name": "SAMPLE fried snack", "price": 40, "category": "snack",
+         "allergens": {"peanuts": "none", "shellfish": "none", "egg": "none", "fish": "none", "milk": "none", "gluten": "contains"}},
+        {"id": "d4", "name": "SAMPLE iced tea", "price": 25, "category": "drink",
+         "allergens": {"peanuts": "none", "shellfish": "none", "egg": "none", "fish": "none", "milk": "none", "gluten": "none"}},
+        {"id": "d5", "name": "SAMPLE fish rice meal", "price": 65, "category": "rice",
+         "allergens": {"peanuts": "none", "shellfish": "none", "egg": "none", "fish": "contains", "milk": "none", "gluten": "none"}}
+      ]
+    },
+    {
+      "id": "e2",
+      "name": "SAMPLE Eatery B",
+      "walk_minutes": 11,
+      "halal_signage_observed": true,
+      "has_tables": true,
+      "has_outlets": true,
+      "wait_minutes": 10,
+      "eat_minutes": 20,
+      "last_verified": "2026-12-02",
+      "dishes": [
+        {"id": "d1", "name": "SAMPLE chicken rice meal", "price": 85, "category": "rice",
+         "allergens": {"peanuts": "none", "shellfish": "none", "egg": "contains", "fish": "none", "milk": "none", "gluten": "none"}},
+        {"id": "d2", "name": "SAMPLE seafood noodles", "price": 75, "category": "noodles",
+         "allergens": {"peanuts": "none", "shellfish": "contains", "egg": "contains", "fish": "none", "milk": "none", "gluten": "contains"}},
+        {"id": "d3", "name": "SAMPLE snack", "price": 50, "category": "snack",
+         "allergens": {"peanuts": "none", "shellfish": "none", "egg": "none", "fish": "none", "milk": "none", "gluten": "contains"}}
+      ],
+      "platters": [
+        {"id": "p1", "name": "SAMPLE noodles platter", "price": 180, "serves": 3, "category": "noodles",
+         "allergens": {"peanuts": "none", "shellfish": "contains", "egg": "contains", "fish": "none", "milk": "none", "gluten": "contains"}},
+        {"id": "p2", "name": "SAMPLE rice platter", "price": 240, "serves": 4, "category": "rice",
+         "allergens": {"peanuts": "none", "shellfish": "none", "egg": "contains", "fish": "none", "milk": "none", "gluten": "none"}}
+      ]
+    },
+    {
+      "id": "e3",
+      "name": "SAMPLE Eatery C",
+      "walk_minutes": 6,
+      "halal_signage_observed": false,
+      "has_tables": true,
+      "has_outlets": true,
+      "wait_minutes": 5,
+      "eat_minutes": 20,
+      "last_verified": "2026-11-28",
+      "dishes": [
+        {"id": "d1", "name": "SAMPLE budget rice meal", "price": 45, "category": "rice",
+         "allergens": {"peanuts": "contains", "shellfish": "none", "egg": "none", "fish": "none", "milk": "none", "gluten": "none"}},
+        {"id": "d2", "name": "SAMPLE peanut noodles", "price": 40, "category": "noodles",
+         "allergens": {"peanuts": "contains", "shellfish": "none", "egg": "contains", "fish": "none", "milk": "none", "gluten": "contains"}},
+        {"id": "d3", "name": "SAMPLE sweet snack", "price": 25, "category": "snack",
+         "allergens": {"peanuts": "none", "shellfish": "none", "egg": "none", "fish": "none", "milk": "contains", "gluten": "contains"}},
+        {"id": "d4", "name": "SAMPLE soda", "price": 20, "category": "drink",
+         "allergens": {"peanuts": "none", "shellfish": "none", "egg": "none", "fish": "none", "milk": "none", "gluten": "none"}},
+        {"id": "d5", "name": "SAMPLE halo-halo", "price": 30, "category": "dessert",
+         "allergens": {"peanuts": "none", "shellfish": "none", "egg": "none", "fish": "none", "milk": "contains", "gluten": "none"}}
+      ],
+      "platters": [
+        {"id": "p1", "name": "SAMPLE snack platter", "price": 120, "serves": 4, "category": "snack",
+         "allergens": {"peanuts": "contains", "shellfish": "none", "egg": "none", "fish": "none", "milk": "none", "gluten": "contains"}}
+      ]
+    },
+    {
+      "id": "e4",
+      "name": "SAMPLE Eatery D",
+      "walk_minutes": 3,
+      "halal_signage_observed": true,
+      "has_tables": false,
+      "has_outlets": false,
+      "wait_minutes": 12,
+      "eat_minutes": 10,
+      "last_verified": "2026-12-05",
+      "dishes": [
+        {"id": "d1", "name": "SAMPLE fried rice cup", "price": 35, "category": "rice",
+         "allergens": {"peanuts": "none", "shellfish": "unknown", "egg": "contains", "fish": "none", "milk": "none", "gluten": "unknown"}},
+        {"id": "d2", "name": "SAMPLE noodle cup", "price": 30, "category": "noodles"},
+        {"id": "d3", "name": "SAMPLE sausage bun", "price": 20, "category": "snack",
+         "allergens": {"peanuts": "unknown", "shellfish": "unknown", "egg": "unknown", "fish": "unknown", "milk": "unknown", "gluten": "contains"}},
+        {"id": "d4", "name": "SAMPLE milk tea", "price": 35, "category": "drink",
+         "allergens": {"peanuts": "none", "shellfish": "none", "egg": "none", "fish": "none", "milk": "contains", "gluten": "none"}},
+        {"id": "d5", "name": "SAMPLE bottled water", "price": 15, "category": "drink",
+         "allergens": {"peanuts": "none", "shellfish": "none", "egg": "none", "fish": "none", "milk": "none", "gluten": "none"}}
+      ]
+    },
+    {
+      "id": "e5",
+      "name": "SAMPLE Eatery E",
+      "walk_minutes": 8,
+      "halal_signage_observed": true,
+      "has_tables": true,
+      "has_outlets": true,
+      "wait_minutes": 10,
+      "eat_minutes": 18,
+      "last_verified": "2026-12-03",
+      "dishes": [
+        {"id": "d1", "name": "SAMPLE steak rice", "price": 150, "category": "rice",
+         "allergens": {"peanuts": "none", "shellfish": "none", "egg": "contains", "fish": "none", "milk": "contains", "gluten": "none"}},
+        {"id": "d2", "name": "SAMPLE cream pasta", "price": 120, "category": "noodles",
+         "allergens": {"peanuts": "none", "shellfish": "none", "egg": "contains", "fish": "none", "milk": "contains", "gluten": "contains"}},
+        {"id": "d3", "name": "SAMPLE grilled fish rice", "price": 130, "category": "rice",
+         "allergens": {"peanuts": "none", "shellfish": "none", "egg": "none", "fish": "contains", "milk": "none", "gluten": "none"}},
+        {"id": "d4", "name": "SAMPLE sizzling meal", "price": 95, "category": "rice",
+         "allergens": {"peanuts": "none", "shellfish": "none", "egg": "contains", "fish": "none", "milk": "none", "gluten": "none"}},
+        {"id": "d5", "name": "SAMPLE cake slice", "price": 85, "category": "dessert",
+         "allergens": {"peanuts": "none", "shellfish": "none", "egg": "contains", "fish": "none", "milk": "contains", "gluten": "contains"}}
+      ],
+      "platters": [
+        {"id": "p1", "name": "SAMPLE sharing platter", "price": 320, "serves": 5, "category": "rice",
+         "allergens": {"peanuts": "none", "shellfish": "none", "egg": "contains", "fish": "none", "milk": "contains", "gluten": "contains"}}
+      ]
+    }
+  ]
+}
