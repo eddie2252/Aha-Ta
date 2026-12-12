@@ -53,14 +53,14 @@ Engine steps:
    `walk_there + wait + eat + walk_back <= break_minutes`
 2. If no eatery is valid, return "no valid plan" with the reasons.
 3. **Stage 2, GA.** Chromosome = `[eatery, choice_member1, ..., choice_memberN]`, where a choice is an individual dish or a shared platter. A repair step keeps every choice valid for the chosen eatery and every platter within its sharer limits.
-4. **Fitness** (soft only): walking time, tables/outlets, money left, fairness (group score = average or worst-off member), and the yesterday's-meal term (a penalty for repeating yesterday's eatery). Write the weights down and justify each.
+4. **Fitness** (soft only): walking time, tables/outlets, affordability (money left as a share of each member's budget, combined as average or worst-off member; deliberately a small weight, a tie-breaker), and the yesterday's-meal term (a penalty for repeating yesterday's eatery). Write the weights down and justify each.
 5. Starting GA settings (tune later): population 50, generations 100, tournament size 3, crossover 0.8, mutation 0.1, elitism 2.
 
 **Platter rules (proposed; built after the base path works):**
 - A platter has `serves` (the most people who can share it) and a `price`. Each sharer pays `price / number of sharers`.
 - Each member orders either one individual dish or joins exactly one platter.
 - A platter needs at least 2 sharers and at most `serves`.
-- Every sharer must be able to eat it: halal, allergens (with the unknown rule), and the cost per sharer within their budget.
+- Every sharer must be able to eat it: halal, allergens (with the unknown rule), their `wants` (a platter has a category like a dish, and a drink platter is never valid), and the cost per sharer within their budget.
 - Why this matters: sharing changes everyone's cost, so one person's choice changes who else can afford or join. This links the members' choices, so the best dish per person can no longer be picked independently.
 
 ## 5. Folder structure
@@ -95,11 +95,11 @@ Keep this in its own repo, not inside the CCC181 repo.
 
 ## 6. Data schema
 
-**Eatery:** `id, name, walk_minutes` (from the gate), `halal_signage_observed` (bool), `has_tables, has_outlets, wait_minutes, eat_minutes, last_verified` (date), `dishes[]`
+**Eatery:** `id, name, walk_minutes` (from the gate), `halal_signage_observed` (bool), `has_tables, has_outlets, wait_minutes, eat_minutes, last_verified` (date), `dishes[]`, optional `platters[]` (each: `id, name, category, price` for the whole platter, `serves` = most sharers, `allergens`; each sharer pays the price divided by the number of sharers, rounded up to a whole peso)
 
-**Dish:** `id, name, price, category` (rice, noodles, snack, drink), optional `platter {serves, price}` (a shareable dish), `allergens` where each of `peanuts, shellfish, egg, fish, milk, gluten` is `contains`, `none`, or `unknown`
+**Dish:** `id, name, price, category` (rice, noodles, snack, dessert, drink; a drink is never a valid pick), `allergens` where each of `peanuts, shellfish, egg, fish, milk, gluten` is `contains`, `none`, or `unknown`
 
-**Member:** `name, budget, halal_required, allergies[]`
+**Member:** `name, budget, halal_required, allergies[], wants[]` (wants: any of meal, snack, dessert; empty means meal only; tick all three for anything but a drink)
 
 **Group:** `members[], break_minutes, needs_outlets, needs_table, unknown_is_unsafe`, optional `yesterday_eatery_id`
 

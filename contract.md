@@ -13,6 +13,7 @@ Everything the engine needs must come from an input below or from the eatery dat
 | budget | whole pesos | yes | 0 to 500, for this one meal | hard filter, fitness (money left) |
 | halal_required | yes/no | yes | default no | hard filter |
 | allergies | pick from fixed list | no | peanuts, shellfish, egg, fish, milk, gluten | hard filter |
+| wants | pick any of meal, snack, dessert | no | none picked means a meal; pick all three for anything | hard filter |
 
 ### Per group
 
@@ -37,7 +38,7 @@ Everything the engine needs must come from an input below or from the eatery dat
 - Recommended eatery and its walk minutes.
 - Total time vs break minutes, for example "31 of 50 minutes".
 - For each member: dish or shared platter (and who shares it), what they pay, money left from their budget.
-- Score breakdown: walking, amenities, money left, fairness, variety.
+- Score breakdown: walking, amenities, affordability, variety.
 - Warnings, always shown:
   - "Confirm ingredients with the vendor."
   - "Halal is based on observed signage, not certification."
@@ -165,4 +166,4 @@ Everything the engine needs must come from an input below or from the eatery dat
 
 - Walk times are from the main gate only, so a group starting far from it will see wrong times.
 - Halal and allergen data are observed, not certified.
-- Naive brute force gets slow with large groups (5 dishes and 10 people is about 10 million combinations per eatery), so the naive benchmark should cap the group size, for example at 6.
+- Naive brute force gets slow with large groups (5 dishes and 10 people is about 10 million combinations per eatery), so `brute_force` refuses to run when the total number of combinations passes a cap (default 200,000, about 1.5 seconds); the scaling test raises the cap on purpose. A group of 6 with 5 dishes each is only 15,625 combinations, so the number of dishes matters as much as the group size.
