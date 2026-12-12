@@ -1,0 +1,92 @@
+QUALITY AND SUCCESS RATE (success = reached the brute-force optimum)
+  class            method            runs  found_rate  mean_fitness  mean_gap_pct  success_rate  mean_evaluations  mean_ms  violations
+  medium           brute_force       30    1           0.7703        0.0           1             7527.3            89.68    0         
+  medium           independent_best  30    0.9333      0.7285        7.278         0.6333        2.6               0.18     0         
+  medium           random_search     900   1           0.7672        0.394         0.2867        298.2             7.56     0         
+  medium           hill_climb        900   1           0.7692        0.148         0.7578        298.2             6.79     0         
+  medium           ga                900   1           0.769         0.175         0.79          298.2             37.84    0         
+  medium           ga_mutation_only  900   1           0.7689        0.198         0.77          268.0             35.13    0         
+  medium_small_ga  brute_force       30    1           0.7703        0.0           1             7527.3            86.46    0         
+  medium_small_ga  independent_best  30    0.9333      0.7285        7.278         0.6333        2.6               0.16     0         
+  medium_small_ga  random_search     900   1           0.7656        0.607         0.1811        107.7             2.51     0         
+  medium_small_ga  hill_climb        900   1           0.7679        0.318         0.5389        107.7             2.31     0         
+  medium_small_ga  ga                900   1           0.768         0.305         0.6344        107.7             5.69     0         
+  medium_small_ga  ga_mutation_only  900   1           0.768         0.302         0.5956        95.3              5.24     0         
+  sample           brute_force       150   1           0.7869        0.0           1             27.1              0.37     0         
+  sample           independent_best  150   0.9933      0.7788        1.044         0.9467        2                 0.09     0         
+  sample           random_search     750   1           0.7868        0.012         0.9733        19.3              0.52     0         
+  sample           hill_climb        750   1           0.7869        0.0           1             19.3              0.55     0         
+  sample           ga                750   1           0.7869        0.0           1             19.3              21.26    0         
+  sample           ga_mutation_only  750   1           0.7869        0.002         0.9973        19.0              20.07    0         
+
+GA VS THE OTHERS (success-rate difference, paired bootstrap over instances; an interval containing 0 is no evidence of a difference)
+  class            ga_minus          success_rate_diff  ci95_low  ci95_high  instances
+  medium           hill_climb        0.0322             -0.0378   0.1144     30       
+  medium           random_search     0.5033             0.3611    0.6467     30       
+  medium           ga_mutation_only  0.02               -0.0156   0.0589     30       
+  medium           independent_best  0.1567             -0.0889   0.4111     30       
+  medium_small_ga  hill_climb        0.0956             0.04      0.1556     30       
+  medium_small_ga  random_search     0.4533             0.3289    0.5733     30       
+  medium_small_ga  ga_mutation_only  0.0389             0.0067    0.0744     30       
+  medium_small_ga  independent_best  0.0011             -0.2433   0.2567     30       
+
+ABLATIONS
+  experiment                     variant                           metric                              value    n  
+  fairness_average_vs_worst_off  sample                            different_eatery_pct                0.0      150
+  fairness_average_vs_worst_off  sample                            different_picks_pct                 0.0      150
+  yesterday_term                 sample                            eatery_changes_with_term_pct        11.25    80 
+  yesterday_term                 sample                            repeats_yesterday_without_term_pct  20.0     80 
+  platters_on_vs_off             sample                            feasible_only_with_platters_pct     0.6667   150
+  platters_on_vs_off             sample                            platters_raise_the_score_pct        4.698    149
+  platters_on_vs_off             sample                            mean_score_gain_when_raised_pct     9.0233   7  
+  platters_on_vs_off             sample                            shortcut_still_optimal_pct          94.6667  150
+  platters_on_vs_off             medium                            feasible_only_with_platters_pct     6.6667   30 
+  platters_on_vs_off             medium                            platters_raise_the_score_pct        32.1429  28 
+  platters_on_vs_off             medium                            mean_score_gain_when_raised_pct     2.3125   9  
+  platters_on_vs_off             medium                            shortcut_still_optimal_pct          63.3333  30 
+  crossover_vs_mutation_only     medium:ga                         success_rate                        0.79     900
+  crossover_vs_mutation_only     medium:ga                         mean_gap_pct                        0.175    900
+  crossover_vs_mutation_only     medium:ga_mutation_only           success_rate                        0.77     900
+  crossover_vs_mutation_only     medium:ga_mutation_only           mean_gap_pct                        0.198    900
+  crossover_vs_mutation_only     medium_small_ga:ga                success_rate                        0.6344   900
+  crossover_vs_mutation_only     medium_small_ga:ga                mean_gap_pct                        0.305    900
+  crossover_vs_mutation_only     medium_small_ga:ga_mutation_only  success_rate                        0.5956   900
+  crossover_vs_mutation_only     medium_small_ga:ga_mutation_only  mean_gap_pct                        0.302    900
+  crossover_vs_mutation_only     sample:ga                         success_rate                        1        750
+  crossover_vs_mutation_only     sample:ga                         mean_gap_pct                        0.0      750
+  crossover_vs_mutation_only     sample:ga_mutation_only           success_rate                        0.9973   750
+  crossover_vs_mutation_only     sample:ga_mutation_only           mean_gap_pct                        0.002    750
+
+SCALING (size = eateries x dishes x members; gap is to the best known score)
+  size     combinations  method            mean_gap_pct  mean_ms
+  5x5x3    192           brute_force       0.0           0.9    
+  5x5x3    192           independent_best  0.424         0.1    
+  5x5x3    192           random_search     0.068         1.6    
+  5x5x3    192           hill_climb        0.0           1.6    
+  5x5x3    192           ga                0.0           25.2   
+  5x6x6    15384         brute_force       0.0           106.6  
+  5x6x6    15384         independent_best  0.613         0.2    
+  5x6x6    15384         random_search     0.377         7.4    
+  5x6x6    15384         hill_climb        0.0           7.2    
+  5x6x6    15384         ga                0.0           36.3   
+  10x6x6   14872         brute_force       0.0           105.5  
+  10x6x6   14872         independent_best  0.106         0.3    
+  10x6x6   14872         random_search     0.229         7.9    
+  10x6x6   14872         hill_climb        0.0           5.8    
+  10x6x6   14872         ga                0.0           33.3   
+  10x8x8   71739         brute_force       0.0           674.4  
+  10x8x8   1509701       independent_best  0.0           0.5    
+  10x8x8   1509701       random_search     0.628         26.5   
+  10x8x8   1509701       hill_climb        0.15          22.0   
+  10x8x8   1509701       ga                0.282         56.7   
+  20x8x8   170014        brute_force       0.0           1038.8 
+  20x8x8   2372973       independent_best  0.0           0.9    
+  20x8x8   2372973       random_search     0.463         21.2   
+  20x8x8   2372973       hill_climb        0.034         16.5   
+  20x8x8   2372973       ga                0.034         46.6   
+  20x8x10  555056343     independent_best  0.58          1.2    
+  20x8x10  555056343     random_search     0.516         56.2   
+  20x8x10  555056343     hill_climb        0.027         47.7   
+  20x8x10  555056343     ga                0.059         86.5   
+
+CSVs written to /mnt/user-data/outputs/ahata/results  (142 s)

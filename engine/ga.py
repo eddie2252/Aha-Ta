@@ -74,7 +74,7 @@ class GAResult(SearchResult):
         return not self.found and self.filter.has_plan
 
 
-class _Run:
+class Run:
     def __init__(self, filtered: FilterResult, group: Group, fitness: FitnessConfig, cfg: GAConfig):
         self.checks = list(filtered.valid_checks)
         self.group, self.fitness, self.cfg = group, fitness, cfg
@@ -269,7 +269,7 @@ def run_ga(
     filtered = hard_filter(eateries, group, allow_platters)
     if not filtered.valid_checks:
         return GAResult(None, None, 0, filtered, (), ga_config.seed)
-    run = _Run(filtered, group, config, ga_config)
+    run = Run(filtered, group, config, ga_config)
     history = run.run()
     if history is None:
         return GAResult(None, None, run.evaluations, filtered, (), ga_config.seed)
