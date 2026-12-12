@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block body %}
+{% if found.found %}
+  <div class="card mb-3 border-success"><div class="card-body">
+    <div class="small text-muted">Go to</div>
+    <h1 class="h3">{{ eatery.name }}</h1>
+    <div>{{ eatery.walk_minutes }} min walk &middot; total {{ eatery.total_minutes }} of {{ group.break_minutes }} min</div>
+  </div></div>
+  <ul class="list-group mb-3">
+  {% for name, item, paid, left, with in rows %}
+    <li class="list-group-item d-flex justify-content-between">
+      <div><strong>{{ name }}</strong><br>{{ item }}{% if with %} <span class="text-muted">(shared with {{ with|join(', ') }})</span>{% endif %}</div>
+      <div class="text-end">P{{ paid }}<br><small class="text-muted">P{{ left }} left</small></div>
+    </li>
+  {% endfor %}
+  </ul>
+  <h2 class="h6">Why this place</h2>
+  {% for term, label in [('walking', 'Walking'), ('amenities', 'Outlets / table'), ('affordability', 'Money left'), ('variety', 'Not yesterday\'s place')] %}
+    <div class="small">{{ label }}</div>
+    <div class="progress mb-2"><div class="progress-bar" style="width: {{ (found.score.terms[term] * 100)|round|int }}%"></div></div>
+  {% endfor %}
+  <div class="alert alert-warning small mt-3"><ul class="mb-0">{% for w in warnings %}<li>{{ w }}</li>{% endfor %}</ul></div>
+  <form method="post" action="{{ url_for('main.rerun') }}" class="d-flex gap-2 mb-3">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <input type="hidden" name="eatery_id" value="{{ eatery.id }}">
+    <button class="btn btn-outline-primary flex-fill">Try another place</button>
+    <a class="btn btn-outline-secondary" href="{{ url_for('main.setup') }}">Edit group</a>
+  </form>
+{% else %}
+  <div class="alert alert-danger"><strong>No valid plan</strong>
+    {% if found.filter.most_limiting %}<br>Most limiting: {{ found.filter.most_limiting[0] }} (ruled out {{ found.filter.most_limiting[1] }} places).{% endif %}
+  </div>
+  {% if skipped %}
+    <p>You skipped {{ skipped|join(', ') }}.</p>
+    <form method="post" action="{{ url_for('main.reset') }}" class="mb-2"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><button class="btn btn-outline-primary">Bring them back</button></form>
+  {% endif %}
+  <a class="btn btn-outline-secondary mb-3" href="{{ url_for('main.setup') }}">Edit group</a>
+{% endif %}
+<details class="mb-4"><summary>Why other places were left out</summary>
+  <ul class="small mt-2">
+    {% for name in skipped %}<li><strong>{{ name }}</strong>: skipped at your request</li>{% endfor %}
+    {% for name, reason in left_out %}<li><strong>{{ name }}</strong>: {{ reason }}</li>{% endfor %}
+  </ul>
+</details>
+{% endblock %}
