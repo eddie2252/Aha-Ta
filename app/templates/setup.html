@@ -2,40 +2,188 @@
 {% block body %}
 {% macro on(key, val) %}{{ 'checked' if val in f.get(key, []) else '' }}{% endmacro %}
 {% macro person(i) %}
-  <div class="card mb-2"><div class="card-body p-2">
-    <div class="row g-2">
-      <div class="col-7"><input class="form-control" name="name_{{ i }}" maxlength="30" placeholder="Name" value="{{ (f.get('name_' ~ i) or [''])[0] }}"></div>
-      <div class="col-5"><div class="input-group"><span class="input-group-text">P</span>
-        <input class="form-control" name="budget_{{ i }}" type="number" min="0" max="500" placeholder="Budget" value="{{ (f.get('budget_' ~ i) or [''])[0] }}"></div></div>
+  <div class="student tone-{{ i % 3 }}{{ ' has-remove' if i >= 2 else '' }}" data-student role="group" aria-label="Student {{ i + 1 }}">
+    {% if i >= 2 %}<button type="button" class="remove js-only" data-remove aria-label="Remove student {{ i + 1 }}">&times;</button>{% endif %}
+    <button type="button" class="summary" data-summary><span class="avatar" aria-hidden="true"></span><span class="s-text"><b></b><small></small></span></button>
+    <div class="student-top">
+      <span class="avatar" aria-hidden="true">{{ i + 1 }}</span>
+      <div>
+        <label class="lbl" for="name_{{ i }}">Name</label>
+        <input class="input" id="name_{{ i }}" name="name_{{ i }}" maxlength="30" placeholder="Who's eating?" autocomplete="off" value="{{ (f.get('name_' ~ i) or [''])[0] }}">
+      </div>
+      <div class="money-wrap">
+        <label class="lbl" for="budget_{{ i }}">Budget</label>
+        <div class="money"><b>P</b><input class="input" id="budget_{{ i }}" name="budget_{{ i }}" type="number" inputmode="numeric" min="0" max="500" placeholder="0" value="{{ (f.get('budget_' ~ i) or [''])[0] }}"></div>
+      </div>
     </div>
-    <div class="form-check form-check-inline mt-2"><input class="form-check-input" type="checkbox" name="halal_{{ i }}" id="halal_{{ i }}" {{ on('halal_' ~ i, 'on') }} value="on"><label class="form-check-label" for="halal_{{ i }}">Halal only</label></div>
-    <div class="small text-muted mt-1">Allergies</div>
-    {% for a in allergens %}<div class="form-check form-check-inline"><input class="form-check-input" type="checkbox" name="allergy_{{ i }}" id="a{{ i }}{{ a }}" value="{{ a }}" {{ on('allergy_' ~ i, a) }}><label class="form-check-label small" for="a{{ i }}{{ a }}">{{ a }}</label></div>{% endfor %}
-    <div class="small text-muted mt-1">Wants</div>
-    {% for w in wants %}<div class="form-check form-check-inline"><input class="form-check-input" type="checkbox" name="want_{{ i }}" id="w{{ i }}{{ w }}" value="{{ w }}" {{ on('want_' ~ i, w) }}><label class="form-check-label small" for="w{{ i }}{{ w }}">{{ w }}</label></div>{% endfor %}
-  </div></div>
+    <div class="group">
+      <div class="chips">
+        <label class="chip ok"><input type="checkbox" name="halal_{{ i }}" value="on" {{ on('halal_' ~ i, 'on') }}><span>Halal only</span></label>
+      </div>
+    </div>
+    <div class="group">
+      <div class="lbl">Allergic to</div>
+      <div class="chips">
+        {% for a in allergens %}<label class="chip warn"><input type="checkbox" name="allergy_{{ i }}" value="{{ a }}" {{ on('allergy_' ~ i, a) }}><span>{{ a }}</span></label>{% endfor %}
+      </div>
+    </div>
+    <div class="group">
+      <div class="lbl">Craving</div>
+      <div class="chips">
+        {% for w in wants %}<label class="chip"><input type="checkbox" name="want_{{ i }}" value="{{ w }}" {{ on('want_' ~ i, w) }}><span>{{ w }}</span></label>{% endfor %}
+      </div>
+    </div>
+  </div>
 {% endmacro %}
-<h1 class="h4">Ahata <small class="text-muted">Aha ta mangaon?</small></h1>
-{% if errors %}<div class="alert alert-danger"><ul class="mb-0">{% for e in errors %}<li>{{ e }}</li>{% endfor %}</ul></div>{% endif %}
-<form method="post" action="{{ url_for('main.setup') }}">
+
+<header>
+  <div class="brand">
+    <svg viewBox="0 0 52 52" aria-hidden="true" focusable="false">
+      <path d="M17 13c-3-3 2-5-1-9M26 13c-3-3 2-5-1-9M35 13c-3-3 2-5-1-9" fill="none" stroke="#2a1a12" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M5 23h42c0 12-9 22-21 22S5 35 5 23z" fill="#c8321b"/>
+      <path d="M5 23h42" stroke="#2a1a12" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M8.5 31h35c-.9 2-2.1 3.9-3.6 5.5H12.1C10.6 34.9 9.4 33 8.5 31z" fill="#f2b133"/>
+    </svg>
+    <div>
+      <h1>Ahata</h1>
+      <p>Aha ta mangaon?</p>
+    </div>
+  </div>
+  <p class="lede">Add everyone who is eating and how long your break is. We pick one place that works for the whole barkada: budget, halal, allergies and time.</p>
+</header>
+
+{% if errors %}<div class="errors" role="alert"><strong>Check these first</strong><ul>{% for e in errors %}<li>{{ e }}</li>{% endfor %}</ul></div>{% endif %}
+
+<form method="post" action="{{ url_for('main.setup') }}" novalidate>
   <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
-  <label class="form-label" for="break_minutes">Break length (minutes; 30, 45, 60 or 90 are typical)</label>
-  <input class="form-control mb-3" id="break_minutes" name="break_minutes" type="number" min="10" max="180" value="{{ (f.get('break_minutes') or [''])[0] }}">
-  <h2 class="h6">Who's eating (2 to 10; leave unused rows blank)</h2>
-  {% for i in range(4) %}{{ person(i) }}{% endfor %}
-  <details class="mb-3" {% if f.get('name_4') or f.get('name_5') or f.get('name_6') or f.get('name_7') or f.get('name_8') or f.get('name_9') %}open{% endif %}>
-    <summary>More people</summary>
-    {% for i in range(4, slots) %}{{ person(i) }}{% endfor %}
-  </details>
-  <h2 class="h6">Group needs</h2>
-  <div class="form-check form-check-inline"><input class="form-check-input" type="checkbox" id="needs_outlets" name="needs_outlets" value="on" {{ on('needs_outlets', 'on') }}><label class="form-check-label" for="needs_outlets">Outlets</label></div>
-  <div class="form-check form-check-inline"><input class="form-check-input" type="checkbox" id="needs_table" name="needs_table" value="on" {{ on('needs_table', 'on') }}><label class="form-check-label" for="needs_table">Table</label></div>
-  <label class="form-label mt-2" for="yesterday">We ate yesterday at</label>
-  <select class="form-select mb-3" id="yesterday" name="yesterday">
-    <option value="">none</option>
-    {% for e in eateries %}<option value="{{ e.id }}" {{ 'selected' if e.id in f.get('yesterday', []) else '' }}>{{ e.name }}</option>{% endfor %}
-  </select>
-  <div class="form-check mb-3"><input class="form-check-input" type="checkbox" id="unk" name="unknown_is_unsafe" value="on" {{ on('unknown_is_unsafe', 'on') }}><label class="form-check-label" for="unk">Treat unknown allergen information as unsafe</label></div>
-  <button class="btn btn-primary w-100">Find a place</button>
+
+  <section class="block">
+    <h2>How long is your break?</h2>
+    <div class="row" style="margin-bottom:12px">
+      {% for m in (30, 45, 60, 90) %}<button type="button" class="preset js-only" data-min="{{ m }}" aria-pressed="false">{{ m }} min</button>{% endfor %}
+    </div>
+    <label class="lbl" for="break_minutes">Minutes</label>
+    <input class="input" id="break_minutes" name="break_minutes" type="number" inputmode="numeric" min="10" max="180" style="max-width:160px" value="{{ (f.get('break_minutes') or [''])[0] }}">
+  </section>
+
+  <section class="block">
+    <h2>Who's eating?</h2>
+    <p class="hint">Two to ten people. Each one gets their own budget and limits.</p>
+    <div class="students">
+      {% for i in range(slots) %}{{ person(i) }}{% endfor %}
+    </div>
+    <button type="button" class="add js-only" id="add-student">+ Add student <small id="count"></small></button>
+  </section>
+
+  <section class="block">
+    <h2>What does the group need?</h2>
+    <div class="row" style="margin-bottom:16px">
+      <label class="chip"><input type="checkbox" id="needs_outlets" name="needs_outlets" value="on" {{ on('needs_outlets', 'on') }}><span>Outlets</span></label>
+      <label class="chip"><input type="checkbox" id="needs_table" name="needs_table" value="on" {{ on('needs_table', 'on') }}><span>A table</span></label>
+    </div>
+    <label class="lbl" for="yesterday">We ate yesterday at</label>
+    <select class="input" id="yesterday" name="yesterday">
+      <option value="">Somewhere else / not listed</option>
+      {% for e in eateries %}<option value="{{ e.id }}" {{ 'selected' if e.id in f.get('yesterday', []) else '' }}>{{ e.name }}</option>{% endfor %}
+    </select>
+    <label class="check-line" for="unk" style="margin-top:18px">
+      <input type="checkbox" id="unk" name="unknown_is_unsafe" value="on" {{ on('unknown_is_unsafe', 'on') }}>
+      <span>Treat unknown allergen info as unsafe<small>Leave this on if anyone has an allergy.</small></span>
+    </label>
+  </section>
+
+  <button class="btn btn-block">Find a place</button>
 </form>
+{% endblock %}
+
+{% block scripts %}
+<script>
+(() => {
+  const cards = [...document.querySelectorAll("[data-student]")];
+  const add = document.getElementById("add-student");
+  const count = document.getElementById("count");
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+  const nameOf = (c) => c.querySelector("[name^=name_]");
+  const shown = () => cards.filter((c) => !c.hidden).length;
+  // A filled-in card folds to one line (name, budget, limits); the fields stay in the form, so submit is unchanged.
+  const collapse = (c) => {
+    const bits = [];
+    const budget = c.querySelector("[name^=budget_]").value;
+    if (budget) bits.push("P" + budget);
+    if (c.querySelector("[name^=halal_]").checked) bits.push("Halal");
+    const al = [...c.querySelectorAll("[name^=allergy_]:checked")].map((x) => x.value);
+    if (al.length) bits.push("No " + al.join(", "));
+    const s = c.querySelector("[data-summary]");
+    s.querySelector("b").textContent = nameOf(c).value.trim();
+    s.querySelector("small").textContent = bits.join(" · ") || "Tap to edit";
+    s.querySelector(".avatar").textContent = c.querySelector(".student-top .avatar").textContent;
+    c.classList.add("collapsed");
+  };
+  cards.forEach((c) => c.querySelector("[data-summary]").addEventListener("click", () => {
+    c.classList.remove("collapsed");
+    nameOf(c).focus();
+  }));
+
+  const sync = () => {
+    count.textContent = shown() + " of " + cards.length;
+    add.hidden = shown() >= cards.length;
+  };
+
+  // Everyone past the first two starts hidden unless they already have a name (a form sent back with errors).
+  cards.forEach((c, i) => { if (i >= 2 && !nameOf(c).value.trim()) c.hidden = true; });
+
+  add.addEventListener("click", () => {
+    const next = cards.find((c) => c.hidden);
+    if (!next) return;
+    cards.forEach((c) => { if (!c.hidden && nameOf(c).value.trim()) collapse(c); });
+    next.hidden = false;
+    next.classList.add("enter");
+    nameOf(next).focus();
+    sync();
+  });
+
+  cards.forEach((c) => {
+    const remove = c.querySelector("[data-remove]");
+    if (!remove) return;
+    remove.addEventListener("click", () => {
+      if (c.dataset.leaving) return;
+      c.dataset.leaving = "1";
+      // Same curve and offset as the entrance, reversed and quicker (150ms). The card keeps its content while it fades.
+      // One end keyframe only: the start is the card's current value, so removing mid-entrance doesn't jump to full opacity first.
+      const fade = reduced.matches ? { opacity: 0 } : { opacity: 0, transform: "translateY(6px) scale(0.97)" };
+      const out = c.animate(fade, { duration: 150, easing: "cubic-bezier(0.23, 1, 0.32, 1)", fill: "forwards" });
+      out.finished.then(() => {
+        c.querySelectorAll("input").forEach((el) => {
+          if (el.type === "checkbox") el.checked = el.name.startsWith("want_") && el.value === "meal";
+          else el.value = "";
+        });
+        nameOf(c).dispatchEvent(new Event("input"));
+        c.hidden = true;
+        c.classList.remove("enter", "collapsed");
+        out.cancel(); // otherwise fill: forwards would keep the card at opacity 0 when it is added again
+        delete c.dataset.leaving;
+        sync();
+        add.focus();
+      });
+    });
+  });
+
+  // The avatar shows the first letter of the name, or the person's number.
+  cards.forEach((c, i) => {
+    const avatar = c.querySelector(".student-top .avatar");
+    const update = () => { avatar.textContent = (Array.from(nameOf(c).value.trim())[0] || String(i + 1)).toUpperCase(); };
+    nameOf(c).addEventListener("input", update);
+    update();
+  });
+
+  // Break presets fill the minutes box.
+  const minutes = document.getElementById("break_minutes");
+  const presets = [...document.querySelectorAll("[data-min]")];
+  const mark = () => presets.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.min === minutes.value)));
+  presets.forEach((b) => b.addEventListener("click", () => { minutes.value = b.dataset.min; mark(); }));
+  minutes.addEventListener("input", mark);
+  mark();
+  sync();
+})();
+</script>
 {% endblock %}
