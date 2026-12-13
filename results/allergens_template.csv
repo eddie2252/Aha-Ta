@@ -1,0 +1,15 @@
+eatery_id,eatery,dish_id,dish,price,peanuts,shellfish,egg,fish,milk,gluten
+s3k9,Sisig Hut - Tibanga,7,Solo Hungarian Sausage Rice,89,,,,,,
+s3k9,Sisig Hut - Tibanga,8,Solo Chicken ZPopz Rice,94,,,,,,
+s3k9,Sisig Hut - Tibanga,9,Solo Chicken Fillet Cheese Rice,94,,,,,contains,
+s3k9,Sisig Hut - Tibanga,1,Buy1Take1 Chicken ZPopz Rice,165,,,,,,
+s3k9,Sisig Hut - Tibanga,2,Buy1Take1 Chicken Fillet with Cheese Rice,165,,,,,contains,
+s3k9,Sisig Hut - Tibanga,3,Buy1Take1 Hungarian Sausage Rice,155,,,,,,
+al-pater-al-palapa-tibanga,Al Pater Al Palapa - Tibanga,1,Al Pater Tuna,65,,,,contains,,
+kitchen225-fastfood-san-miguel,Kitchen225 Fastfood - San Miguel,1,Beef Randang,50,,,,,,
+kitchen225-fastfood-san-miguel,Kitchen225 Fastfood - San Miguel,2,Chicken Pater,45,,,,,,
+kitchen225-fastfood-san-miguel,Kitchen225 Fastfood - San Miguel,3,Tuna Pater,45,,,,contains,,
+kitchen225-fastfood-san-miguel,Kitchen225 Fastfood - San Miguel,4,Paklay (Papait),80,,,,,,
+kitchen225-fastfood-san-miguel,Kitchen225 Fastfood - San Miguel,5,Beef Curry,65,,,,,,
+biano-s-pizza,Biano's Pizza,26,Baked Spaghetti,119,,,,,,contains
+biano-s-pizza,Biano's Pizza,27,Cheesy Spaghetti,149,,,,,contains,contains

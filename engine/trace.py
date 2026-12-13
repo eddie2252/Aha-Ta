@@ -22,7 +22,7 @@ from .validate import plan_violations
 
 _LABELS = {
     "walking": "walking",
-    "amenities": "outlets / table",
+    "amenities": "outlets",
     "affordability": "money left",
     "variety": "not yesterday's place",
 }
@@ -38,7 +38,7 @@ def _describe_group(group: Group) -> list[str]:
             extras.append("allergic to " + ", ".join(sorted(m.allergies)))
         extras.append("wants " + "/".join(sorted(m.effective_wants)) + ("" if m.wants else " (default)"))
         lines.append(f"    {m.name}: P{m.budget}, " + ", ".join(extras))
-    needs = [n for n, on in (("outlets", group.needs_outlets), ("a table", group.needs_table)) if on]
+    needs = ["outlets"] if group.needs_outlets else []
     lines.append(f"    break {group.break_minutes} min; needs {', '.join(needs) or 'nothing special'}; "
                  f"ate at {group.yesterday_eatery_id or 'no listed place'} yesterday; "
                  f"unknown allergen info counts as {'unsafe' if group.unknown_is_unsafe else 'safe'}")
@@ -203,7 +203,6 @@ def scenarios() -> dict[str, tuple[Group, bool, bool]]:
                     Member("Peer 3", 90),
                 ),
                 break_minutes=60,
-                needs_table=True,
                 yesterday_eatery_id="e1",
             ),
             True,

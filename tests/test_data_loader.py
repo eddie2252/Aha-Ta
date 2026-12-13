@@ -149,7 +149,7 @@ def test_eatery_needs_at_least_one_dish(raw):
 
 def test_reports_every_problem_at_once(raw):
     raw["eateries"][0]["walk_minutes"] = -1
-    raw["eateries"][1]["has_tables"] = "yes"
+    raw["eateries"][1]["has_outlets"] = "yes"
     raw["eateries"][2]["dishes"][0]["category"] = "pastry"
     assert len(problems_for(raw)) >= 3
 

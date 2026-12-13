@@ -1,0 +1,5112 @@
+{
+ "schema_version": 1,
+ "eateries": [
+  {
+   "id": "x0hh",
+   "name": "Jollibee - Iligan Tibanga",
+   "walk_minutes": 3,
+   "halal_signage_observed": false,
+   "has_outlets": false,
+   "wait_minutes": 15,
+   "eat_minutes": 25,
+   "last_verified": "2026-12-13",
+   "dishes": [
+    {
+     "id": "d24",
+     "name": "1 - pc. Chickenjoy w/ Mashed Potato",
+     "price": 212,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d25",
+     "name": "1 - pc. Crispy Hot Chickenjoy w/ Mashed Potato",
+     "price": 220,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d26",
+     "name": "1 - pc. Chickenjoy w/ Mashed Potato & Drink",
+     "price": 231,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d27",
+     "name": "1 - pc. Crispy Hot Chickenjoy w/ Mashed Potato & Drink",
+     "price": 239,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d28",
+     "name": "1 - pc. Chickenjoy w/ Chicken Macaroni Soup",
+     "price": 212,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d29",
+     "name": "1 - pc. Crispy Hot Chickenjoy w/ Chicken Macaroni Soup",
+     "price": 220,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d30",
+     "name": "1 - pc. Chickenjoy w/ Chicken Macaroni Soup & Drink",
+     "price": 231,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d31",
+     "name": "1 - pc. Crispy Hot Chickenjoy w/ Chicken Macaroni Soup & Drink",
+     "price": 239,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d32",
+     "name": "1 - pc. Chickenjoy Solo",
+     "price": 108,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d33",
+     "name": "2 - pc. Chickenjoy Solo",
+     "price": 225,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d34",
+     "name": "1 - pc. Chickenjoy w/ Jolly Spaghetti Solo",
+     "price": 191,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d35",
+     "name": "1 - pc. Chickenjoy w/ Palabok Solo",
+     "price": 287,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d36",
+     "name": "1-pc. Chickenjoy w/ Drink",
+     "price": 124,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d37",
+     "name": "1-pc. Chickenjoy, Half Jolly Spaghetti, Burger Steak with Rice and Reg. Drink",
+     "price": 288,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d44",
+     "name": "1 - pc. Chickenjoy New Spicy Solo",
+     "price": 116,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d45",
+     "name": "1 - pc. Chickenjoy w/ Drink",
+     "price": 124,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d46",
+     "name": "1 - pc. Chickenjoy New Spicy w/ Drink",
+     "price": 132,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d47",
+     "name": "2 - pc. Chickenjoy New Spicy Solo",
+     "price": 241,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d48",
+     "name": "2 - pc. Chickenjoy w/ Drink",
+     "price": 244,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d49",
+     "name": "2 - pc. Chickenjoy New Spicy w/ Drink",
+     "price": 260,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d50",
+     "name": "1pc Chickenjoy, Double Rice & Regular Iced Tea",
+     "price": 193,
+     "category": "drink",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d51",
+     "name": "1pc Chickenjoy New Spicy w/ Double Rice and Regular Iced Tea",
+     "price": 201,
+     "category": "drink",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d52",
+     "name": "1 - pc. Chickenjoy New Spicy w/ Jolly Spaghetti Solo",
+     "price": 199,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d53",
+     "name": "1 - pc. Chickenjoy w/ Jolly Spaghetti w/ Drink",
+     "price": 232,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d54",
+     "name": "1 - pc. Chickenjoy New Spicy w/ Jolly Spaghetti w/ Drink",
+     "price": 240,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d55",
+     "name": "1 - pc. Chickenjoy w/ Burger Steak Solo",
+     "price": 216,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d56",
+     "name": "1 - pc. Chickenjoy New Spicy w/ Burger Steak Solo",
+     "price": 224,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d57",
+     "name": "1 - pc. Chickenjoy w/ Burger Steak w/ Drink",
+     "price": 232,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d58",
+     "name": "1 - pc. Chickenjoy New Spicy w/ Burger Steak w/ Drink",
+     "price": 240,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d59",
+     "name": "1 - pc. Chickenjoy New Spicy w/ Palabok Solo",
+     "price": 295,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d60",
+     "name": "1 - pc. Chickenjoy w/ Palabok w/ Drink",
+     "price": 325,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d66",
+     "name": "1-pc. Crispy Hot Chickenjoy, Half Jolly Spaghetti, Burger Steak with Rice and...",
+     "price": 296,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d69",
+     "name": "1 - pc. Chickenjoy New Spicy w/ Palabok w/ Drink",
+     "price": 333,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d70",
+     "name": "6 - pc. Chicken Nuggets",
+     "price": 163,
+     "category": "snack",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d71",
+     "name": "6 - pc. Chicken Nuggets w/ Fries & Drink",
+     "price": 226,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d72",
+     "name": "10 - pc. Chicken Nuggets",
+     "price": 263,
+     "category": "snack",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d73",
+     "name": "Special Cheesy Yumburger Solo",
+     "price": 107,
+     "category": "main",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d74",
+     "name": "Double Special Cheesy Yumburger Solo",
+     "price": 212,
+     "category": "main",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d75",
+     "name": "Special Cheesy Yumburger w/ Drink",
+     "price": 151,
+     "category": "main",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d76",
+     "name": "Double Special Cheesy Yumburger w/ Drink",
+     "price": 244,
+     "category": "main",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d77",
+     "name": "Double Original Cheesy Yumburger w/ Drink",
+     "price": 232,
+     "category": "main",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d78",
+     "name": "Double Original Cheesy Yumburger Solo",
+     "price": 199,
+     "category": "main",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d79",
+     "name": "Original Cheesy Yumburger Solo",
+     "price": 94,
+     "category": "main",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d80",
+     "name": "Champ Jr. Solo",
+     "price": 188,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d82",
+     "name": "Yumburger w/ Drink",
+     "price": 107,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d83",
+     "name": "Yumburger Solo",
+     "price": 57,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d84",
+     "name": "Original Cheesy Yumburger w/ Drink",
+     "price": 119,
+     "category": "main",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d85",
+     "name": "Amazing Aloha Champ Jr. w/ Drink",
+     "price": 249,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d86",
+     "name": "Amazing Aloha Champ Jr. Solo",
+     "price": 226,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d87",
+     "name": "Amazing Aloha Champ Jr. w/o Bacon w/ Drink",
+     "price": 224,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d88",
+     "name": "Amazing Aloha Champ Jr. w/o Bacon",
+     "price": 194,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d89",
+     "name": "Champ Solo",
+     "price": 313,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d90",
+     "name": "Jolly Spaghetti w/ Cheesy Yumburger w/ Drink",
+     "price": 207,
+     "category": "noodles",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d91",
+     "name": "Jolly Spaghetti w/ Yumburger w/ Drink",
+     "price": 160,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d92",
+     "name": "1-pc. Pepper Cream w/ Jolly Spaghetti Solo",
+     "price": 182,
+     "category": "noodles",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d93",
+     "name": "1-pc. Pepper Cream w/ Jolly Spaghetti & Drink",
+     "price": 199,
+     "category": "noodles",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d94",
+     "name": "Jolly Spaghetti Solo",
+     "price": 85,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d95",
+     "name": "Jolly Spaghetti w/ Drink",
+     "price": 107,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d96",
+     "name": "Palabok Solo",
+     "price": 201,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d97",
+     "name": "Palabok w/ Drink",
+     "price": 226,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d100",
+     "name": "Jolly Spaghetti w/ 1 - pc. Burger Steak Solo",
+     "price": 187,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d101",
+     "name": "Jolly Spaghetti w/ 1 - pc. Burger Steak w/ Drink",
+     "price": 188,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d108",
+     "name": "1 - pc. Burger Steak Solo",
+     "price": 94,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d110",
+     "name": "2-pc. Pepper Cream Solo",
+     "price": 194,
+     "category": "main",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d111",
+     "name": "2-pc. Pepper Cream w/ Drink",
+     "price": 219,
+     "category": "main",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d114",
+     "name": "1-pc Burger Steak with Pie and Drink",
+     "price": 110,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d116",
+     "name": "1 - pc. Burger Steak w/ Drink",
+     "price": 112,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d117",
+     "name": "2 - pc. Burger Steak Solo",
+     "price": 165,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d118",
+     "name": "2 – pc. Burger Steak w/ Drink",
+     "price": 188,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d128",
+     "name": "Pepper Cream Chicken Fillet Solo",
+     "price": 111,
+     "category": "main",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d129",
+     "name": "Pepper Cream Chicken Fillet w/ Drink",
+     "price": 124,
+     "category": "main",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d132",
+     "name": "1-pc. Chickenjoy, Half Jolly Spaghetti, Yumburger, with Rice and Reg. Drink",
+     "price": 251,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d133",
+     "name": "Creamy Ranch Crunchy Chicken Sandwich w/ Drinks",
+     "price": 119,
+     "category": "main",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d134",
+     "name": "Creamy Ranch Crunchy Chicken Sandwich",
+     "price": 88,
+     "category": "snack",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d135",
+     "name": "Tuna Pie Solo",
+     "price": 101,
+     "category": "main",
+     "allergens": {
+      "fish": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d137",
+     "name": "Spicy Tuna Pie",
+     "price": 101,
+     "category": "snack",
+     "allergens": {
+      "fish": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d139",
+     "name": "Chicken Macaroni Soup",
+     "price": 94,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d140",
+     "name": "Mashed Potato",
+     "price": 94,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d142",
+     "name": "Jolly Crispy Fries - Regular",
+     "price": 71,
+     "category": "snack",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d145",
+     "name": "Peach Mango Pie",
+     "price": 59,
+     "category": "dessert",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d147",
+     "name": "Peach Mango 3 Pies To-Go",
+     "price": 187,
+     "category": "dessert",
+     "allergens": {}
+    },
+    {
+     "id": "d148",
+     "name": "Large Peach Mango Pie 3 Pies To-Go",
+     "price": 294,
+     "category": "dessert",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d149",
+     "name": "Large Peach Mango Pie",
+     "price": 101,
+     "category": "dessert",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d150",
+     "name": "Iced Vanilla Regular",
+     "price": 106,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d151",
+     "name": "Iced Vanilla Large",
+     "price": 124,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d152",
+     "name": "Iced Caramel Regular",
+     "price": 113,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d153",
+     "name": "Iced Caramel Large",
+     "price": 138,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d154",
+     "name": "Iced Mocha Regular",
+     "price": 99,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d155",
+     "name": "Iced Mocha Large",
+     "price": 124,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d156",
+     "name": "Iced Latte Regular",
+     "price": 94,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d157",
+     "name": "Iced Latte Large",
+     "price": 119,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    }
+   ],
+   "platters": [
+    {
+     "id": "p2",
+     "name": "4 - pc. Chickenjoy Bucket w/ 2 Rice, 2 Sides and 2 Drinks",
+     "price": 625,
+     "serves": 2,
+     "category": "rice",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "p4",
+     "name": "6 - pc. Chickenjoy Bucket w/ 3 Rice, 3 Sides & 3 Drinks",
+     "price": 875,
+     "serves": 3,
+     "category": "rice",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "p6",
+     "name": "8 - pc. Chickenjoy Bucket w/ 4 Rice, 4 Sides and 4 Drinks",
+     "price": 1125,
+     "serves": 4,
+     "category": "rice",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "p136",
+     "name": "Tuna Pie Trio",
+     "price": 294,
+     "serves": 3,
+     "category": "snack",
+     "allergens": {
+      "fish": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "p138",
+     "name": "Spicy Tuna Pie Trio",
+     "price": 294,
+     "serves": 3,
+     "category": "snack",
+     "allergens": {
+      "fish": "contains",
+      "gluten": "contains"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3k9",
+   "name": "Sisig Hut - Tibanga",
+   "walk_minutes": 3,
+   "halal_signage_observed": false,
+   "has_outlets": false,
+   "wait_minutes": 5,
+   "eat_minutes": 25,
+   "last_verified": "2026-12-13",
+   "dishes": [
+    {
+     "id": "d4",
+     "name": "Lemon Soda",
+     "price": 59,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d5",
+     "name": "Strawberry Soda",
+     "price": 59,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d6",
+     "name": "Blueberry Soda",
+     "price": 59,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d7",
+     "name": "Solo Hungarian Sausage Rice",
+     "price": 89,
+     "category": "rice",
+     "allergens": {}
+    },
+    {
+     "id": "d8",
+     "name": "Solo Chicken ZPopz Rice",
+     "price": 94,
+     "category": "rice",
+     "allergens": {}
+    },
+    {
+     "id": "d9",
+     "name": "Solo Chicken Fillet Cheese Rice",
+     "price": 94,
+     "category": "rice",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d12",
+     "name": "Coke 1.5L",
+     "price": 130,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d13",
+     "name": "Mineral Water 1liter",
+     "price": 40,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d14",
+     "name": "Coke Mismo",
+     "price": 35,
+     "category": "drink",
+     "allergens": {}
+    }
+   ],
+   "platters": [
+    {
+     "id": "p1",
+     "name": "Buy1Take1 Chicken ZPopz Rice",
+     "price": 165,
+     "serves": 2,
+     "category": "rice",
+     "allergens": {}
+    },
+    {
+     "id": "p2",
+     "name": "Buy1Take1 Chicken Fillet with Cheese Rice",
+     "price": 165,
+     "serves": 2,
+     "category": "rice",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "p3",
+     "name": "Buy1Take1 Hungarian Sausage Rice",
+     "price": 155,
+     "serves": 2,
+     "category": "rice",
+     "allergens": {}
+    }
+   ]
+  },
+  {
+   "id": "n4v1",
+   "name": "Mang Inasal",
+   "walk_minutes": 2,
+   "halal_signage_observed": false,
+   "has_outlets": false,
+   "wait_minutes": 15,
+   "eat_minutes": 25,
+   "last_verified": "2026-12-13",
+   "dishes": [
+    {
+     "id": "d1",
+     "name": "Ihaw-Sarap Combo A (Extra Creamy Halo-Halo)",
+     "price": 282,
+     "category": "dessert",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d2",
+     "name": "Ihaw-Sarap Combo A (Crema de Leche Halo-Halo)",
+     "price": 282,
+     "category": "dessert",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d3",
+     "name": "Ihaw-Sarap Combo B (Extra Creamy Halo-Halo)",
+     "price": 246,
+     "category": "dessert",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d4",
+     "name": "Ihaw-Sarap Combo B (Crema de Leche Halo-Halo)",
+     "price": 246,
+     "category": "dessert",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d5",
+     "name": "Ihaw-Sarap Combo C (Extra Creamy Halo-Halo)",
+     "price": 197,
+     "category": "dessert",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d6",
+     "name": "Ihaw-Sarap Combo C (Crema de Leche Halo-Halo)",
+     "price": 197,
+     "category": "dessert",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d10",
+     "name": "Paa Large - PM1 (with drink)",
+     "price": 210,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d11",
+     "name": "Paa Large - PM1",
+     "price": 168,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d12",
+     "name": "Spicy Paa Large - PM1 (with drink)",
+     "price": 228,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d13",
+     "name": "Spicy Paa Large - PM1",
+     "price": 186,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d14",
+     "name": "Pecho Large - PM2 (with drink)",
+     "price": 246,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d15",
+     "name": "Pecho Large - PM2",
+     "price": 204,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d16",
+     "name": "Spicy Pecho Large - PM2 (with drink)",
+     "price": 264,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d17",
+     "name": "Spicy Pecho Large - PM2",
+     "price": 222,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d28",
+     "name": "2 pcs Paa",
+     "price": 324,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d29",
+     "name": "2 pcs Spicy Paa",
+     "price": 360,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d30",
+     "name": "2 pcs Pecho",
+     "price": 397,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d31",
+     "name": "2 pcs Spicy Pecho",
+     "price": 433,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d32",
+     "name": "1 pc Paa & 1 pc Pecho",
+     "price": 361,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d33",
+     "name": "1 pc Spicy Paa & 1 pc Spicy Pecho",
+     "price": 397,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d36",
+     "name": "Chicken Inasal Regular (with drink)",
+     "price": 162,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d37",
+     "name": "Chicken Inasal Regular",
+     "price": 120,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d38",
+     "name": "2pcs Spicy Pork BBQ",
+     "price": 132,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d39",
+     "name": "2pcs Spicy Pork BBQ w/ Drinks",
+     "price": 174,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d40",
+     "name": "Spicy Pork BBQ Buddy Size",
+     "price": 248,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d43",
+     "name": "1pc Spicy Pork BBQ Ala Carte",
+     "price": 67,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d44",
+     "name": "2 pcs Pork BBQ (with drink)",
+     "price": 162,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d45",
+     "name": "2 pcs Pork BBQ",
+     "price": 120,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d46",
+     "name": "Pork BBQ Buddy Size",
+     "price": 234,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d48",
+     "name": "1 pc Pork BBQ Ala Carte",
+     "price": 61,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d60",
+     "name": "SOLO FIESTA: Chicken Inasal Paa & 1 pc Pork BBQ (with drink)",
+     "price": 355,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d61",
+     "name": "SOLO FIESTA: Chicken Inasal Paa & 1 pc Pork BBQ",
+     "price": 313,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d62",
+     "name": "SOLO FIESTA: Chicken Inasal Pecho & 1 pc Pork BBQ (with drink)",
+     "price": 391,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d63",
+     "name": "SOLO FIESTA: Chicken Inasal Pecho & 1 pc Pork BBQ",
+     "price": 349,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d64",
+     "name": "SOLO FIESTA: Chicken Inasal Paa (with drink)",
+     "price": 318,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d65",
+     "name": "SOLO FIESTA: Chicken Inasal Paa",
+     "price": 276,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d66",
+     "name": "SOLO FIESTA: Chicken Inasal Pecho (with drink)",
+     "price": 354,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d67",
+     "name": "SOLO FIESTA: Chicken Inasal Pecho",
+     "price": 312,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d68",
+     "name": "SOLO FIESTA: 2 pc Pork BBQ (with drink)",
+     "price": 271,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d69",
+     "name": "SOLO FIESTA: 2 pc Pork BBQ",
+     "price": 229,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d70",
+     "name": "Tsoko n' Nut Yema Halo-Halo Small",
+     "price": 120,
+     "category": "dessert",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d71",
+     "name": "Tsoko n' Nut Yema Halo-Halo Regular",
+     "price": 144,
+     "category": "dessert",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d72",
+     "name": "Crema de Leche Halo-Halo Small",
+     "price": 91,
+     "category": "dessert",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d73",
+     "name": "Crema de Leche Halo-Halo Regular",
+     "price": 115,
+     "category": "dessert",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d76",
+     "name": "Palabok Regular Size (with drink)",
+     "price": 150,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d77",
+     "name": "Palabok Regular Size",
+     "price": 108,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d78",
+     "name": "Palabok with Extra Creamy Halo-Halo Small (with drink)",
+     "price": 237,
+     "category": "dessert",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d79",
+     "name": "Palabok with Extra Creamy Halo-Halo Small",
+     "price": 195,
+     "category": "dessert",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d80",
+     "name": "Palabok with Crema de Leche Small (with drink)",
+     "price": 237,
+     "category": "noodles",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d81",
+     "name": "Palabok with Crema de Leche Small",
+     "price": 195,
+     "category": "noodles",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d82",
+     "name": "Palabok with 1pc Pork BBQ (with drink)",
+     "price": 210,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d83",
+     "name": "Palabok with 1pc Pork BBQ",
+     "price": 168,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d86",
+     "name": "Grilled Liempo (with drink)",
+     "price": 205,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d87",
+     "name": "Grilled Liempo",
+     "price": 163,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d88",
+     "name": "Grilled Liempo Buddy Size",
+     "price": 315,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d90",
+     "name": "Soy Garlic Chicken Rice Bowl with Drink",
+     "price": 150,
+     "category": "rice",
+     "allergens": {}
+    },
+    {
+     "id": "d91",
+     "name": "Soy Garlic Chicken Rice Bowl Solo",
+     "price": 108,
+     "category": "rice",
+     "allergens": {}
+    },
+    {
+     "id": "d92",
+     "name": "Pork Sisig Rice Bowl with Drink",
+     "price": 150,
+     "category": "rice",
+     "allergens": {}
+    },
+    {
+     "id": "d93",
+     "name": "Pork Sisig Rice Bowl Solo",
+     "price": 108,
+     "category": "rice",
+     "allergens": {}
+    },
+    {
+     "id": "d96",
+     "name": "Bangus Sisig (with drink)",
+     "price": 205,
+     "category": "main",
+     "allergens": {
+      "fish": "contains"
+     }
+    },
+    {
+     "id": "d97",
+     "name": "Bangus Sisig",
+     "price": 163,
+     "category": "main",
+     "allergens": {
+      "fish": "contains"
+     }
+    },
+    {
+     "id": "d99",
+     "name": "2 pcs Lumpiang Togue",
+     "price": 67,
+     "category": "snack",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d100",
+     "name": "6 pcs Lumpiang Togue",
+     "price": 200,
+     "category": "snack",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d102",
+     "name": "Spiced Vinegar",
+     "price": 8,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d103",
+     "name": "Iced Red Gulaman Small",
+     "price": 47,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d104",
+     "name": "Iced Red Gulaman Medium",
+     "price": 59,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d105",
+     "name": "Iced Tea Small",
+     "price": 47,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d106",
+     "name": "Iced Tea Medium",
+     "price": 59,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d107",
+     "name": "Java Rice",
+     "price": 42,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d108",
+     "name": "Soup",
+     "price": 12,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d110",
+     "name": "Pepsi Small",
+     "price": 47,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d111",
+     "name": "Pepsi Medium",
+     "price": 59,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d112",
+     "name": "7-Up Small",
+     "price": 47,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d113",
+     "name": "7-Up Medium",
+     "price": 59,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d114",
+     "name": "Mountain Dew Small",
+     "price": 47,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d115",
+     "name": "Mountain Dew Medium",
+     "price": 59,
+     "category": "drink",
+     "allergens": {}
+    }
+   ],
+   "platters": [
+    {
+     "id": "p24",
+     "name": "Chicken Inasal Trio",
+     "price": 486,
+     "serves": 3,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "p25",
+     "name": "Spicy Chicken Inasal Trio",
+     "price": 540,
+     "serves": 3,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "p26",
+     "name": "Salo-Sarap Ihaw Duo",
+     "price": 444,
+     "serves": 2,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "p27",
+     "name": "Salo-Sarap Ihaw Duo (Spicy)",
+     "price": 480,
+     "serves": 2,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "p56",
+     "name": "BUDDY FIESTA: Chicken Inasal Paa & Pork BBQ",
+     "price": 508,
+     "serves": 2,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "p57",
+     "name": "BUDDY FIESTA: Chicken Inasal Pecho & Pork BBQ",
+     "price": 580,
+     "serves": 2,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "p58",
+     "name": "BUDDY FIESTA: All Chicken Inasal Paa",
+     "price": 538,
+     "serves": 2,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "p59",
+     "name": "BUDDY FIESTA: All Chicken Inasal Pecho",
+     "price": 646,
+     "serves": 2,
+     "category": "main",
+     "allergens": {}
+    }
+   ]
+  },
+  {
+   "id": "g8d5",
+   "name": "Greenwich",
+   "walk_minutes": 2,
+   "halal_signage_observed": false,
+   "has_outlets": false,
+   "wait_minutes": 20,
+   "eat_minutes": 25,
+   "last_verified": "2026-12-13",
+   "dishes": [
+    {
+     "id": "d21",
+     "name": "9\" Garlic & Cheese Pizza",
+     "price": 449,
+     "category": "main",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d22",
+     "name": "9\" Ham & Cheese Pizza",
+     "price": 449,
+     "category": "main",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d23",
+     "name": "9\" Hawaiian Flavor-Loaded Thin Pizza",
+     "price": 489,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d25",
+     "name": "9\" Primo Pepperoni Flavor-Loaded Thin Pizza",
+     "price": 489,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d38",
+     "name": "Lasagna Supreme Regular",
+     "price": 180,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d39",
+     "name": "Cheesy Spaghetti Regular",
+     "price": 108,
+     "category": "noodles",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d40",
+     "name": "Creamy Bacon Carbonara Regular",
+     "price": 168,
+     "category": "noodles",
+     "allergens": {
+      "milk": "contains",
+      "egg": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d41",
+     "name": "Lasagna Supreme with Pizza w/ Drink",
+     "price": 204,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d42",
+     "name": "Cheesy Spaghetti with Pizza w/ Drink",
+     "price": 192,
+     "category": "noodles",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d43",
+     "name": "Lasagna Supreme XL w/ Drink",
+     "price": 241,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d44",
+     "name": "Lasagna Supreme XL, No Drink",
+     "price": 217,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d53",
+     "name": "Tuna Lasagna Supreme Regular Plate",
+     "price": 144,
+     "category": "noodles",
+     "allergens": {
+      "fish": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d54",
+     "name": "Pizza Combo Meal B w/ Drink",
+     "price": 301,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d55",
+     "name": "Pizza Combo Meal B, No Drink",
+     "price": 277,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d56",
+     "name": "Pizza Combo Meal A w/ Drink",
+     "price": 289,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d57",
+     "name": "Pizza Combo Meal A, No Drink",
+     "price": 265,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d58",
+     "name": "Pizza Combo Meal B (Tuna Lasagna), No Drink",
+     "price": 277,
+     "category": "noodles",
+     "allergens": {
+      "fish": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d59",
+     "name": "Lasagna Supreme Chicken Combo w/ Drink",
+     "price": 229,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d60",
+     "name": "Lasagna Supreme Chicken Combo, No Drink",
+     "price": 204,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d61",
+     "name": "Tuna Lasagna Chicken Combo, No Drink",
+     "price": 229,
+     "category": "noodles",
+     "allergens": {
+      "fish": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d62",
+     "name": "Cheesy Spaghetti Chicken Combo w/ Drink",
+     "price": 217,
+     "category": "noodles",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d63",
+     "name": "Cheesy Spaghetti Chicken Combo, No Drink",
+     "price": 192,
+     "category": "noodles",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d64",
+     "name": "Creamy Bacon Carbonara Chicken Combo w/ Drink",
+     "price": 277,
+     "category": "noodles",
+     "allergens": {
+      "milk": "contains",
+      "egg": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d65",
+     "name": "Creamy Bacon Carbonara Chicken Combo, No Drink",
+     "price": 253,
+     "category": "noodles",
+     "allergens": {
+      "milk": "contains",
+      "egg": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d66",
+     "name": "Pizza Combo Meal C, No Drink",
+     "price": 338,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d67",
+     "name": "Pizza Combo Meal E, No Drink",
+     "price": 204,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d68",
+     "name": "2 pcs. Winner Wings Garlic Parmesan Value Meal, No Drink",
+     "price": 168,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d69",
+     "name": "2 pcs. Winner Wings Barbecue Value Meal, No Drink",
+     "price": 168,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d70",
+     "name": "2 pcs. Winner Wings Spicy Korean Value Meal, No Drink",
+     "price": 168,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d71",
+     "name": "Roast Beef Pizza Rice Bake Chicken Combo",
+     "price": 229,
+     "category": "rice",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d72",
+     "name": "Roast Beef Pizza-Rice Bake",
+     "price": 144,
+     "category": "rice",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d73",
+     "name": "6\" Honey-Glazed Spinach & Pepperoni Pizza",
+     "price": 259,
+     "category": "snack",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d74",
+     "name": "6\" Roast Beef & Cream Cheese Pizza",
+     "price": 259,
+     "category": "snack",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d80",
+     "name": "6\" Garlic & Cheese Pizza",
+     "price": 179,
+     "category": "snack",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d81",
+     "name": "6\" Ham & Cheese Pizza",
+     "price": 179,
+     "category": "snack",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d84",
+     "name": "Creamy Spinach Pizzawrap",
+     "price": 120,
+     "category": "snack",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d85",
+     "name": "Roast Beef & Cream Cheese Pizzawrap",
+     "price": 120,
+     "category": "snack",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d87",
+     "name": "Creamy Spinach Pizzawrap Pack of 3",
+     "price": 350,
+     "category": "snack",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d88",
+     "name": "Roast Beef Pizzawrap Pack of 3",
+     "price": 350,
+     "category": "snack",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d92",
+     "name": "2 Roast Beef & Cream Cheese + 1 Creamy Spinach",
+     "price": 350,
+     "category": "snack",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d93",
+     "name": "1 Roast Beef & Cream Cheese + 2 Creamy Spinach",
+     "price": 350,
+     "category": "snack",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d94",
+     "name": "4 pcs. Winner Wings Garlic Parmesan",
+     "price": 313,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d95",
+     "name": "4 pcs. Winner Wings Barbecue",
+     "price": 313,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d96",
+     "name": "4 pcs Winner Wings Spicy Korean",
+     "price": 313,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d97",
+     "name": "6 pcs Winner Wings Garlic Parmesan",
+     "price": 471,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d98",
+     "name": "6 pcs Winner Wings Barbecue",
+     "price": 471,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d99",
+     "name": "6 pcs Winner Wings Spicy Korean",
+     "price": 471,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d100",
+     "name": "Large Potato Bites",
+     "price": 204,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d101",
+     "name": "Medium Potato Bites",
+     "price": 156,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d102",
+     "name": "Regular Potato Bites",
+     "price": 96,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d103",
+     "name": "3pcs. Garlic Sticks",
+     "price": 71,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d104",
+     "name": "Classic Choco Frozen Cake Ala Carte",
+     "price": 83,
+     "category": "dessert",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d105",
+     "name": "Creamy Caramel Frozen Cake Ala Carte",
+     "price": 83,
+     "category": "dessert",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d106",
+     "name": "1L Pepsi",
+     "price": 89,
+     "category": "drink",
+     "allergens": {}
+    }
+   ],
+   "platters": [
+    {
+     "id": "p9",
+     "name": "Overload Bundle for 8",
+     "price": 1999,
+     "serves": 8,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "p10",
+     "name": "Group Combo for 4",
+     "price": 1199,
+     "serves": 4,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "p11",
+     "name": "Overload Bundle for 2",
+     "price": 849,
+     "serves": 2,
+     "category": "main",
+     "allergens": {}
+    }
+   ]
+  },
+  {
+   "id": "p2w6",
+   "name": "Pop'n Wings",
+   "walk_minutes": 8,
+   "halal_signage_observed": false,
+   "has_outlets": false,
+   "wait_minutes": 20,
+   "eat_minutes": 25,
+   "last_verified": "2026-12-13",
+   "dishes": [
+    {
+     "id": "d1",
+     "name": "6Pcs Chicken Tenders (No Rice)",
+     "price": 319,
+     "category": "rice",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d2",
+     "name": "3Pcs Chicken Tenders with Fries",
+     "price": 279,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d3",
+     "name": "Chicken Tenders With Rice",
+     "price": 179,
+     "category": "rice",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d4",
+     "name": "6Pcs Tenders with Waffles & Fries",
+     "price": 439,
+     "category": "dessert",
+     "allergens": {
+      "egg": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d5",
+     "name": "3pcs Chicken Tenders with Waffles",
+     "price": 249,
+     "category": "dessert",
+     "allergens": {
+      "egg": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d7",
+     "name": "6Pcs Chicken Wings No Rice",
+     "price": 319,
+     "category": "rice",
+     "allergens": {}
+    },
+    {
+     "id": "d8",
+     "name": "6 Pcs. Chicken wings with 2 cups of rice",
+     "price": 339,
+     "category": "rice",
+     "allergens": {}
+    },
+    {
+     "id": "d9",
+     "name": "Chicken Wings with Rice",
+     "price": 159,
+     "category": "rice",
+     "allergens": {}
+    },
+    {
+     "id": "d10",
+     "name": "Solo Poppers",
+     "price": 179,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d11",
+     "name": "Chicken Poppers with Fries",
+     "price": 179,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d12",
+     "name": "Chicken Poppers with Rice",
+     "price": 105,
+     "category": "rice",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d13",
+     "name": "Waffle",
+     "price": 105,
+     "category": "dessert",
+     "allergens": {
+      "egg": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d14",
+     "name": "Waffle with Ice cream",
+     "price": 129,
+     "category": "dessert",
+     "allergens": {
+      "milk": "contains",
+      "egg": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d15",
+     "name": "Mango Float",
+     "price": 190,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d16",
+     "name": "Flavored Fries",
+     "price": 139,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d17",
+     "name": "Chicken Burger with Fries",
+     "price": 219,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d21",
+     "name": "Chocolate Ice Cream Milkshake",
+     "price": 239,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d22",
+     "name": "Strawberry Ice Cream Milkshake",
+     "price": 239,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d23",
+     "name": "Vanilla Ice Cream Milkshake",
+     "price": 239,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d24",
+     "name": "Mango Ice Cream Milkshake",
+     "price": 239,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d25",
+     "name": "Blue Lemonade",
+     "price": 50,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d26",
+     "name": "Mismo",
+     "price": 47,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d27",
+     "name": "Cucumber",
+     "price": 50,
+     "category": "drink",
+     "allergens": {}
+    }
+   ]
+  },
+  {
+   "id": "t5ah",
+   "name": "McDonald's - Iligan San Miguel",
+   "walk_minutes": 5,
+   "halal_signage_observed": false,
+   "has_outlets": false,
+   "wait_minutes": 15,
+   "eat_minutes": 25,
+   "last_verified": "2026-12-13",
+   "dishes": [
+    {
+     "id": "d5",
+     "name": "Double McSpicy®",
+     "price": 257,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d7",
+     "name": "Double Heat Buddy Deal",
+     "price": 349,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d9",
+     "name": "Yangnyeom Cheeseburger",
+     "price": 104,
+     "category": "main",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d10",
+     "name": "McFlurry Ube with Oreo",
+     "price": 91,
+     "category": "dessert",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d21",
+     "name": "Mega Meal - Chicken McDo w/ Fries & Dessert",
+     "price": 201,
+     "category": "dessert",
+     "allergens": {}
+    },
+    {
+     "id": "d22",
+     "name": "Mega Meal - Chicken McDo w/ Crispy Chicken Fillet & Dessert",
+     "price": 205,
+     "category": "dessert",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d23",
+     "name": "Mega Meal - Chicken McDo w/ Mushroom Pepper Steak & Dessert",
+     "price": 205,
+     "category": "dessert",
+     "allergens": {}
+    },
+    {
+     "id": "d24",
+     "name": "Mega Meal - Chicken McDo w/ Crispy Chicken Fillet Ala King & Dessert",
+     "price": 215,
+     "category": "dessert",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d25",
+     "name": "1-pc. Chicken McDo with Crispy Chicken Fillet Ala King ​Meal",
+     "price": 209,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d26",
+     "name": "Mega Meal - Spicy Chicken McDo w/ Fries & Dessert",
+     "price": 207,
+     "category": "dessert",
+     "allergens": {}
+    },
+    {
+     "id": "d27",
+     "name": "Mega Meal - Spicy Chicken McDo w/ Crispy Chicken Fillet & Dessert",
+     "price": 211,
+     "category": "dessert",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d28",
+     "name": "Mega Meal - Spicy Chicken McDo w/ Mushroom Pepper Steak & Dessert",
+     "price": 211,
+     "category": "dessert",
+     "allergens": {}
+    },
+    {
+     "id": "d29",
+     "name": "Mega Meal - Spicy Chicken McDo w/ Crispy Chicken Fillet Ala King & Dessert",
+     "price": 221,
+     "category": "dessert",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d30",
+     "name": "1-pc. Spicy Chicken McDo with Crispy Chicken Fillet Ala King ​Meal",
+     "price": 198,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d31",
+     "name": "1-pc. Chicken McDo with Fries and Drink",
+     "price": 176,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d32",
+     "name": "1-pc. Chicken McDo and McSpaghetti with Fries and Drink",
+     "price": 242,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d33",
+     "name": "1-pc. Chicken McDo w/ Crispy Chicken Fillet and Drink",
+     "price": 199,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d34",
+     "name": "1-pc. Chicken McDo w/ Mushroom Pepper Steak and Drink",
+     "price": 199,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d35",
+     "name": "2-pc. Chicken Mcdo with Fries and Drink",
+     "price": 267,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d36",
+     "name": "1-pc. Spicy Chicken McDo and McSpaghetti with Fries and Drink",
+     "price": 248,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d37",
+     "name": "1-pc. Spicy Chicken McDo w/ Crispy Chicken Fillet and Drink",
+     "price": 188,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d38",
+     "name": "1-pc. Spicy Chicken McDo w/ Mushroom Pepper Steak and Drink",
+     "price": 188,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d39",
+     "name": "6-pc. Chicken McNuggets with Fries and Drink",
+     "price": 189,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d40",
+     "name": "6-pc. Chicken McNuggets with Rice and Drink",
+     "price": 186,
+     "category": "rice",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d41",
+     "name": "Crispy Chicken Fillet with Fries and Drink",
+     "price": 141,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d42",
+     "name": "Crispy Chicken Fillet Ala King with Fries and Drink",
+     "price": 147,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d43",
+     "name": "Golden Curry Fillet with Fries and Drink",
+     "price": 151,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d44",
+     "name": "1-pc. Chicken McDo",
+     "price": 104,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d45",
+     "name": "1-pc. Chicken McDo and McSpaghetti",
+     "price": 170,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d46",
+     "name": "2-pc. Chicken McDo",
+     "price": 197,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d47",
+     "name": "1-pc. Spicy Chicken McDo",
+     "price": 110,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d48",
+     "name": "1-pc. Spicy Chicken McDo and McSpaghetti",
+     "price": 176,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d49",
+     "name": "2-pc. Spicy Chicken McDo",
+     "price": 209,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d50",
+     "name": "6-pc. Chicken McNuggets",
+     "price": 130,
+     "category": "snack",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d51",
+     "name": "Crispy Chicken Fillet",
+     "price": 93,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d52",
+     "name": "Crispy Chicken Fillet Ala King",
+     "price": 99,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d53",
+     "name": "Golden Curry Fillet",
+     "price": 101,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d55",
+     "name": "Yangnyeom Double McSpicy®",
+     "price": 257,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d56",
+     "name": "Double McSpicy® with Fries and Drink Small Meal",
+     "price": 297,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d57",
+     "name": "Yangnyeom Double McSpicy® with Small Fries & Drink",
+     "price": 297,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d62",
+     "name": "Yangnyeom Cheeseburger with Fries and Drink",
+     "price": 150,
+     "category": "main",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d63",
+     "name": "Yangnyeom Double Cheeseburger",
+     "price": 179,
+     "category": "main",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d64",
+     "name": "Yangnyeom Double Cheeseburger with Fries and Drink",
+     "price": 258,
+     "category": "main",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d65",
+     "name": "Big Mac with Fries and Drink",
+     "price": 269,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d66",
+     "name": "Quarter Pounder with Cheese with Fries and Drink",
+     "price": 269,
+     "category": "main",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d67",
+     "name": "Double Cheeseburger with Fries and Drink",
+     "price": 237,
+     "category": "main",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d68",
+     "name": "Cheeseburger with Fries and Drink",
+     "price": 140,
+     "category": "main",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d69",
+     "name": "Double Cheeseburger with Lettuce & Tomatoes with Fries and Drink",
+     "price": 272,
+     "category": "main",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d70",
+     "name": "Cheeseburger with Lettuce and Tomatoes with Fries and Drink",
+     "price": 175,
+     "category": "main",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d71",
+     "name": "Cheesy Burger McDo with Fries and Drink",
+     "price": 140,
+     "category": "main",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d72",
+     "name": "Burger McDo with Fries and Drink",
+     "price": 137,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d73",
+     "name": "Burger McDo with Lettuce & Tomatoes with Fries and Drink",
+     "price": 172,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d74",
+     "name": "Crispy Chicken Sandwich with Fries and Drink",
+     "price": 147,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d75",
+     "name": "Crispy Chicken Sandwich with Lettuce & Tomatoes with Fries and Drink",
+     "price": 182,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d76",
+     "name": "Big Mac",
+     "price": 209,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d77",
+     "name": "Quarter Pounder with Cheese",
+     "price": 209,
+     "category": "main",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d78",
+     "name": "Double Cheeseburger",
+     "price": 161,
+     "category": "main",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d79",
+     "name": "Cheeseburger",
+     "price": 104,
+     "category": "main",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d80",
+     "name": "Double Cheeseburger with Lettuce & Tomatoes",
+     "price": 196,
+     "category": "main",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d81",
+     "name": "Cheeseburger with Lettuce and Tomatoes",
+     "price": 139,
+     "category": "main",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d82",
+     "name": "Cheesy Burger McDo",
+     "price": 74,
+     "category": "main",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d83",
+     "name": "Burger McDo",
+     "price": 55,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d84",
+     "name": "Burger McDo with Lettuce & Tomatoes",
+     "price": 90,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d85",
+     "name": "Crispy Chicken Sandwich",
+     "price": 75,
+     "category": "snack",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d86",
+     "name": "Crispy Chicken Sandwich with Lettuce & Tomatoes",
+     "price": 110,
+     "category": "snack",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d87",
+     "name": "McSpaghetti with Fries and Drink",
+     "price": 144,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d90",
+     "name": "1-pc. Mushroom Pepper Steak with Fries and Drink",
+     "price": 125,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d91",
+     "name": "McSpaghetti with Burger McDo and Drink",
+     "price": 143,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d92",
+     "name": "2pc. Mushroom Pepper Steak with Fries and Drink",
+     "price": 183,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d93",
+     "name": "McSpaghetti",
+     "price": 82,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d96",
+     "name": "1-pc. Mushroom Pepper Steak",
+     "price": 97,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d97",
+     "name": "2-pc. Mushroom Pepper Steak",
+     "price": 144,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d99",
+     "name": "1-pc. Chicken McDo w/ Fries Happy Meal",
+     "price": 219,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d100",
+     "name": "4-pc McNuggets w/ Fries Happy Meal",
+     "price": 203,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d101",
+     "name": "McSpaghetti w/ Fries Happy Meal",
+     "price": 187,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d102",
+     "name": "Burger McDo w/ Fries Happy Meal",
+     "price": 166,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d103",
+     "name": "McShaker Fries Medium Galbi",
+     "price": 115,
+     "category": "snack",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d104",
+     "name": "McShaker Fries Large Galbi",
+     "price": 135,
+     "category": "snack",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d105",
+     "name": "BFF Galbi McShaker Fries",
+     "price": 224,
+     "category": "snack",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d106",
+     "name": "BFF Fries & 2 McFloat Combo",
+     "price": 265,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d107",
+     "name": "Medium Poptato",
+     "price": 77,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d108",
+     "name": "Large Poptato",
+     "price": 107,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d109",
+     "name": "Large Poptato w/ McShaker BBQ",
+     "price": 118,
+     "category": "main",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d110",
+     "name": "Large Poptato w/ McShaker Cheese",
+     "price": 118,
+     "category": "main",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d111",
+     "name": "Medium Poptato w/ McShaker Cheese",
+     "price": 88,
+     "category": "main",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d112",
+     "name": "Medium Poptato w/ McShaker BBQ",
+     "price": 88,
+     "category": "main",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d113",
+     "name": "Regular Fries",
+     "price": 74,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d114",
+     "name": "Medium Fries",
+     "price": 100,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d115",
+     "name": "Large Fries",
+     "price": 120,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d116",
+     "name": "BFF Fries",
+     "price": 194,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d117",
+     "name": "McShaker Fries Medium Cheese",
+     "price": 110,
+     "category": "snack",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d118",
+     "name": "McShaker Fries Medium BBQ",
+     "price": 110,
+     "category": "snack",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d119",
+     "name": "McShaker Fries Large Cheese",
+     "price": 130,
+     "category": "snack",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d120",
+     "name": "McShaker Fries Large BBQ",
+     "price": 130,
+     "category": "snack",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d121",
+     "name": "BFF McShaker Fries Cheese",
+     "price": 214,
+     "category": "snack",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d122",
+     "name": "BFF McShaker Fries BBQ",
+     "price": 214,
+     "category": "snack",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d123",
+     "name": "Sulit Busog 2-pc Golden Curry Fillet Meal",
+     "price": 152,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d124",
+     "name": "Sulit Busog 2-pc. Crispy Chicken Fillet Ala King Meal",
+     "price": 152,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d125",
+     "name": "Sulit Busog 2-pc. Crispy Chicken Fillet Meal",
+     "price": 142,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d126",
+     "name": "Sulit Busog 2-pc Mushroom Pepper Steak with Small Drink",
+     "price": 142,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d127",
+     "name": "Sulit-Busog Golden Curry Fillet with Extra Rice Meal",
+     "price": 109,
+     "category": "rice",
+     "allergens": {}
+    },
+    {
+     "id": "d128",
+     "name": "Sulit-Busog Chicken Fillet Ala King with Extra Rice Meal",
+     "price": 109,
+     "category": "rice",
+     "allergens": {}
+    },
+    {
+     "id": "d129",
+     "name": "Sulit Busog Crispy Chicken Fillet with Extra Rice Meal",
+     "price": 109,
+     "category": "rice",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d130",
+     "name": "Sulit Busog 1-pc Chicken McDo with Extra Rice Meal",
+     "price": 132,
+     "category": "rice",
+     "allergens": {}
+    },
+    {
+     "id": "d131",
+     "name": "Sulit Busog 1-pc Mushroom Pepper Steak with Extra Rice Meal",
+     "price": 109,
+     "category": "rice",
+     "allergens": {}
+    },
+    {
+     "id": "d132",
+     "name": "Sulit-Busog 1-pc. Mushroom Pepper Steak with Fries Meal",
+     "price": 125,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d133",
+     "name": "Sulit-Busog Cheeseburger with Fries and Drink Meal",
+     "price": 140,
+     "category": "main",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d134",
+     "name": "McCafé Cereal Milk Premium Roast Coffee Regular",
+     "price": 73,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d135",
+     "name": "McCafé Cereal Milk Premium Roast Coffee Large",
+     "price": 93,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d136",
+     "name": "McCafé Iced Coffee Original Medium",
+     "price": 68,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d137",
+     "name": "McCafé Iced Coffee Original w/ Vanilla Medium",
+     "price": 85,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d138",
+     "name": "McCafé Iced Coffee Original Large",
+     "price": 99,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d139",
+     "name": "McCafé Iced Coffee Original w/ Vanilla Large",
+     "price": 109,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d140",
+     "name": "McCafé Iced Coffee Mocha Medium",
+     "price": 85,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d141",
+     "name": "McCafé Iced Coffee Mocha Large",
+     "price": 109,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d142",
+     "name": "McCafé Iced Coffee Black Medium",
+     "price": 65,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d143",
+     "name": "McCafé Iced Coffee Black Large",
+     "price": 86,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d144",
+     "name": "McCafé Coffee McFloat",
+     "price": 87,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d145",
+     "name": "McCafé Coffee McFloat Large",
+     "price": 107,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d146",
+     "name": "McCafé Premium Roast Coffee Regular",
+     "price": 65,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d147",
+     "name": "McCafé Premium Roast Coffee Large",
+     "price": 86,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d149",
+     "name": "McFlurry® with OREO®",
+     "price": 79,
+     "category": "dessert",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d150",
+     "name": "Hot Fudge Sundae",
+     "price": 62,
+     "category": "dessert",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d151",
+     "name": "Hot Caramel Sundae",
+     "price": 62,
+     "category": "dessert",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d152",
+     "name": "Choco Lava Puff",
+     "price": 79,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d153",
+     "name": "Coke Medium",
+     "price": 77,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d154",
+     "name": "Coke Large",
+     "price": 87,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d155",
+     "name": "Coke Zero Medium",
+     "price": 77,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d156",
+     "name": "Coke Zero Large",
+     "price": 87,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d157",
+     "name": "Sprite Medium",
+     "price": 77,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d158",
+     "name": "Sprite Large",
+     "price": 87,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d159",
+     "name": "Medium Royal",
+     "price": 77,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d160",
+     "name": "Large Royal",
+     "price": 87,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d161",
+     "name": "A&W Root Beer Regular",
+     "price": 67,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d162",
+     "name": "A&W Root Beer Medium",
+     "price": 77,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d163",
+     "name": "A&W Root Beer Large",
+     "price": 87,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d164",
+     "name": "A&W Root Beer Solo",
+     "price": 62,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d165",
+     "name": "Coke McFloat Medium",
+     "price": 62,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d166",
+     "name": "Coke McFloat Large",
+     "price": 83,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d167",
+     "name": "Royal McFloat Medium",
+     "price": 64,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d168",
+     "name": "Royal McFloat Large",
+     "price": 86,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d169",
+     "name": "A&W Root Beer McFloat Medium",
+     "price": 64,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d170",
+     "name": "A&W Root Beer McFloat Large",
+     "price": 86,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d171",
+     "name": "Orange Juice Medium",
+     "price": 89,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d172",
+     "name": "Orange Juice Large",
+     "price": 99,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d173",
+     "name": "Iced Tea Medium",
+     "price": 89,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d174",
+     "name": "Iced Tea Large",
+     "price": 99,
+     "category": "drink",
+     "allergens": {}
+    }
+   ],
+   "platters": [
+    {
+     "id": "p8",
+     "name": "Ultimate Holiday Duo",
+     "price": 399,
+     "serves": 2,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "p15",
+     "name": "McShare Bundle for 3",
+     "price": 631,
+     "serves": 3,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "p16",
+     "name": "McShare Bundle for 4",
+     "price": 870,
+     "serves": 4,
+     "category": "main",
+     "allergens": {}
+    }
+   ]
+  },
+  {
+   "id": "bread-and-brew-iligan",
+   "name": "Bread and Brew-Iligan",
+   "walk_minutes": 5,
+   "halal_signage_observed": false,
+   "has_outlets": true,
+   "wait_minutes": 10,
+   "eat_minutes": 25,
+   "last_verified": "2026-12-13",
+   "dishes": [
+    {
+     "id": "d1",
+     "name": "Signature Fruit Tea",
+     "price": 198,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d2",
+     "name": "Iced Dark Cocoa Oatmilk With Saltedcream",
+     "price": 234,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d3",
+     "name": "Golden Oatmilk Latte",
+     "price": 225,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d4",
+     "name": "All Day Corned Beef",
+     "price": 230,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d5",
+     "name": "All Day Chicken Longanisa",
+     "price": 243,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d6",
+     "name": "All Day Chicken Tapa",
+     "price": 239,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d8",
+     "name": "Beef Penne Pasta",
+     "price": 266,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d9",
+     "name": "Chicken Sausage Pasta",
+     "price": 297,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d10",
+     "name": "Tuna Alfredo",
+     "price": 279,
+     "category": "main",
+     "allergens": {
+      "milk": "contains",
+      "fish": "contains"
+     }
+    },
+    {
+     "id": "d11",
+     "name": "Croissant",
+     "price": 136,
+     "category": "snack",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d12",
+     "name": "Pizza Bread",
+     "price": 81,
+     "category": "snack",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d13",
+     "name": "Cheesy Chicken Ham",
+     "price": 67,
+     "category": "snack",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d14",
+     "name": "Coffee Bun",
+     "price": 78,
+     "category": "snack",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d15",
+     "name": "Matcha Cream Cheese",
+     "price": 81,
+     "category": "snack",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d16",
+     "name": "Milky Bun",
+     "price": 78,
+     "category": "snack",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d17",
+     "name": "Red Bean Walnut Basket",
+     "price": 63,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d18",
+     "name": "Premium Toast",
+     "price": 180,
+     "category": "snack",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d19",
+     "name": "Whole Wheat Toast",
+     "price": 142,
+     "category": "snack",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d20",
+     "name": "Biscocho",
+     "price": 95,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d21",
+     "name": "Americano",
+     "price": 135,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d22",
+     "name": "Cappuccino",
+     "price": 162,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d23",
+     "name": "Cafe Latte",
+     "price": 162,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d24",
+     "name": "Cafe Mocha",
+     "price": 189,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d25",
+     "name": "Caramel Macchiato",
+     "price": 198,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d26",
+     "name": "Iced Americano With Creamcheese",
+     "price": 176,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d27",
+     "name": "Iced Cafe Latte",
+     "price": 171,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d28",
+     "name": "Iced Mocha",
+     "price": 176,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d29",
+     "name": "Iced Dark Mocha",
+     "price": 176,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d30",
+     "name": "Iced White Mocha",
+     "price": 189,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d31",
+     "name": "Iced Americano",
+     "price": 149,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d32",
+     "name": "Iced Caramel Macchiato",
+     "price": 185,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d33",
+     "name": "Iced Mint Coffee",
+     "price": 185,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d35",
+     "name": "Salted Cream Cafe Latte",
+     "price": 198,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d36",
+     "name": "Iced Matcha Coffee With Creamcheese",
+     "price": 216,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d37",
+     "name": "Mango Biscoff Frappe",
+     "price": 225,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d38",
+     "name": "Iced Biscoff Cheesecake With Saltedcream",
+     "price": 239,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d39",
+     "name": "Biscoff Cheesecake Coffee Frappe",
+     "price": 252,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d40",
+     "name": "Iced Matcha Cheesecake",
+     "price": 198,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d41",
+     "name": "Iced Taro Cheesecake",
+     "price": 212,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d42",
+     "name": "Iced Coffee Cheesecake",
+     "price": 212,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d43",
+     "name": "Iced Chocolate Cheesecake",
+     "price": 185,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d44",
+     "name": "Iced Caramel Cheesecake",
+     "price": 216,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d45",
+     "name": "Cafe Mocha Frappe",
+     "price": 189,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d46",
+     "name": "Black Forest Coffee Frappe",
+     "price": 225,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d47",
+     "name": "Coffee Jelly Frappe",
+     "price": 189,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d48",
+     "name": "Hazelnut Coffee Frappe",
+     "price": 189,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d49",
+     "name": "Caramel Mocha Frappe",
+     "price": 212,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d50",
+     "name": "Salted Caramel Frappe",
+     "price": 198,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d51",
+     "name": "Strawberry",
+     "price": 198,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d52",
+     "name": "Vanilla",
+     "price": 189,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d53",
+     "name": "Blueberry",
+     "price": 198,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d54",
+     "name": "Hot Chocolate",
+     "price": 162,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d55",
+     "name": "Brownie Coffee Frappe",
+     "price": 230,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d56",
+     "name": "Cheesecake Coffee Frappe",
+     "price": 239,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d57",
+     "name": "Cream Cheese Cafe Latte",
+     "price": 198,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d58",
+     "name": "Cream Cheese Taro",
+     "price": 203,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d59",
+     "name": "Cream Cheese Matcha Latte",
+     "price": 216,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d60",
+     "name": "Cream Cheese Banana Latte",
+     "price": 212,
+     "category": "drink",
+     "allergens": {
+      "milk": "contains"
+     }
+    }
+   ]
+  },
+  {
+   "id": "al-pater-al-palapa-tibanga",
+   "name": "Al Pater Al Palapa - Tibanga",
+   "walk_minutes": 5,
+   "halal_signage_observed": false,
+   "has_outlets": false,
+   "wait_minutes": 5,
+   "eat_minutes": 25,
+   "last_verified": "2026-12-13",
+   "dishes": [
+    {
+     "id": "d1",
+     "name": "Al Pater Tuna",
+     "price": 65,
+     "category": "main",
+     "allergens": {
+      "fish": "contains"
+     }
+    }
+   ]
+  },
+  {
+   "id": "kitchen225-fastfood-san-miguel",
+   "name": "Kitchen225 Fastfood - San Miguel",
+   "walk_minutes": 5,
+   "halal_signage_observed": true,
+   "has_outlets": false,
+   "wait_minutes": 5,
+   "eat_minutes": 25,
+   "last_verified": "2026-12-13",
+   "dishes": [
+    {
+     "id": "d1",
+     "name": "Beef Randang",
+     "price": 50,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d2",
+     "name": "Chicken Pater",
+     "price": 45,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d3",
+     "name": "Tuna Pater",
+     "price": 45,
+     "category": "main",
+     "allergens": {
+      "fish": "contains"
+     }
+    },
+    {
+     "id": "d4",
+     "name": "Paklay (Papait)",
+     "price": 80,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d5",
+     "name": "Beef Curry",
+     "price": 65,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d6",
+     "name": "Nature Spring",
+     "price": 20,
+     "category": "drink",
+     "allergens": {}
+    }
+   ]
+  },
+  {
+   "id": "pater-al-kuwait-san-miguel",
+   "name": "Pater Al-Kuwait - San Miguel",
+   "walk_minutes": 5,
+   "halal_signage_observed": false,
+   "has_outlets": true,
+   "wait_minutes": 5,
+   "eat_minutes": 25,
+   "last_verified": "2026-12-13",
+   "dishes": [
+    {
+     "id": "d1",
+     "name": "Solo Pater (No Drink)",
+     "price": 99,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d2",
+     "name": "Solo Meal Pater (With Drink)",
+     "price": 139,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d3",
+     "name": "Combo Double Pater (No Drink)",
+     "price": 198,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d4",
+     "name": "Combo Pater Fried Chicken (No Drink)",
+     "price": 198,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d5",
+     "name": "Combo Pater Chicken Lumpia (No Drink)",
+     "price": 198,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d6",
+     "name": "Combo Pater Chicken Siomai (No Drink)",
+     "price": 198,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d7",
+     "name": "Double Pater Value Meal",
+     "price": 238,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d8",
+     "name": "Fried Chicken Value Meal",
+     "price": 238,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d9",
+     "name": "Chicken Lumpia Value Meal",
+     "price": 238,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d10",
+     "name": "Fried Siomai Value Meal",
+     "price": 238,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d11",
+     "name": "Salted Egg Value Meal",
+     "price": 238,
+     "category": "main",
+     "allergens": {
+      "egg": "contains"
+     }
+    },
+    {
+     "id": "d12",
+     "name": "Pater + Egg",
+     "price": 140,
+     "category": "main",
+     "allergens": {
+      "egg": "contains"
+     }
+    },
+    {
+     "id": "d13",
+     "name": "Pater + Egg + Chicken Hotdog",
+     "price": 220,
+     "category": "main",
+     "allergens": {
+      "egg": "contains"
+     }
+    },
+    {
+     "id": "d14",
+     "name": "Pater + Egg + Chicken Lumpia",
+     "price": 220,
+     "category": "snack",
+     "allergens": {
+      "egg": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d15",
+     "name": "Pater + Egg + Chicken Siomai",
+     "price": 220,
+     "category": "main",
+     "allergens": {
+      "egg": "contains"
+     }
+    },
+    {
+     "id": "d16",
+     "name": "Pater + Egg + Fried Chicken",
+     "price": 220,
+     "category": "main",
+     "allergens": {
+      "egg": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d17",
+     "name": "Pater + Egg + Chicken Tocino",
+     "price": 238,
+     "category": "main",
+     "allergens": {
+      "egg": "contains"
+     }
+    },
+    {
+     "id": "d18",
+     "name": "Special Beef Rendang (No Drink)",
+     "price": 198,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d19",
+     "name": "Special Beef Rendang (With Drink)",
+     "price": 238,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d20",
+     "name": "Rice Meal-Fried Chicken (No Drink)",
+     "price": 145,
+     "category": "rice",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d21",
+     "name": "Rice Meal-Fried Chicken (With Drink)",
+     "price": 165,
+     "category": "rice",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d27",
+     "name": "Lemon Zest",
+     "price": 99,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d28",
+     "name": "Lychee Sparkle",
+     "price": 99,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d29",
+     "name": "Blueberry Royale",
+     "price": 99,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d30",
+     "name": "Imperial Strawberry",
+     "price": 99,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d31",
+     "name": "French Fries Salted (Small)",
+     "price": 75,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d32",
+     "name": "French Fries Cheese (Small)",
+     "price": 75,
+     "category": "snack",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d33",
+     "name": "French Fries Sour Cream (Small)",
+     "price": 75,
+     "category": "snack",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d34",
+     "name": "French Fries Salted (Medium)",
+     "price": 98,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d35",
+     "name": "French Fries Cheese (Medium)",
+     "price": 98,
+     "category": "snack",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d36",
+     "name": "French Fries Sour Cream (Medium)",
+     "price": 98,
+     "category": "snack",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d37",
+     "name": "Pepsi Nano",
+     "price": 50,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d38",
+     "name": "Mineral Water (500ML)",
+     "price": 40,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d39",
+     "name": "Revel Bar Caramel",
+     "price": 30,
+     "category": "dessert",
+     "allergens": {}
+    },
+    {
+     "id": "d40",
+     "name": "Revel Bar Chocolate",
+     "price": 30,
+     "category": "dessert",
+     "allergens": {}
+    },
+    {
+     "id": "d41",
+     "name": "Macaroni Salad",
+     "price": 99,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d42",
+     "name": "Cassava Cake",
+     "price": 60,
+     "category": "dessert",
+     "allergens": {
+      "gluten": "contains"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lasa-restaurant-permites-road",
+   "name": "Lasa Restaurant - Permites Road",
+   "walk_minutes": 10,
+   "halal_signage_observed": false,
+   "has_outlets": false,
+   "wait_minutes": 10,
+   "eat_minutes": 25,
+   "last_verified": "2026-12-13",
+   "dishes": [
+    {
+     "id": "d1",
+     "name": "Pork Katsudon (Solo)",
+     "price": 235,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d2",
+     "name": "Salted Egg Chicken Meal",
+     "price": 151,
+     "category": "main",
+     "allergens": {
+      "egg": "contains"
+     }
+    },
+    {
+     "id": "d3",
+     "name": "Pork Sisig Meal",
+     "price": 117,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d4",
+     "name": "Breaded Pork Steak Meal",
+     "price": 213,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d5",
+     "name": "Breaded Pork Ribs Meal",
+     "price": 220,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d8",
+     "name": "Pork Sisig Ala Carte",
+     "price": 253,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d9",
+     "name": "Ramenami (Pork)",
+     "price": 287,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d10",
+     "name": "Pork Chinese Fire Noodles",
+     "price": 246,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d11",
+     "name": "Chicken Chinese Fire Noodles",
+     "price": 263,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d12",
+     "name": "Lemonade Juice",
+     "price": 89,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d13",
+     "name": "Pork Samgyup Set",
+     "price": 275,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d14",
+     "name": "Beef Samgyup Set",
+     "price": 295,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d15",
+     "name": "Beef Bibimbap",
+     "price": 195,
+     "category": "rice",
+     "allergens": {}
+    },
+    {
+     "id": "d16",
+     "name": "Vegan Bibimbap",
+     "price": 185,
+     "category": "rice",
+     "allergens": {}
+    },
+    {
+     "id": "d17",
+     "name": "Cheesy Kimchi Bokkeumbap",
+     "price": 165,
+     "category": "rice",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d18",
+     "name": "Beef Bulgogi",
+     "price": 175,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d19",
+     "name": "Spicy Chicken - Solo meal",
+     "price": 185,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d20",
+     "name": "Snow-Cheese Chicken - Solo meal",
+     "price": 195,
+     "category": "main",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d21",
+     "name": "Signature Chicken - Solo meal",
+     "price": 185,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d22",
+     "name": "Ramyun W/ Egg",
+     "price": 140,
+     "category": "noodles",
+     "allergens": {
+      "egg": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d23",
+     "name": "Soft Tofu Kimchi Stew",
+     "price": 330,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d27",
+     "name": "Enoki Rolls - Pork",
+     "price": 295,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d28",
+     "name": "Cheesy Tteokbokki",
+     "price": 205,
+     "category": "snack",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d29",
+     "name": "Rappokki",
+     "price": 205,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d30",
+     "name": "Beef Kimbap",
+     "price": 165,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d31",
+     "name": "Yachae Kimbap",
+     "price": 165,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d32",
+     "name": "Sautteok Skewers",
+     "price": 175,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d33",
+     "name": "Jajangmyeon",
+     "price": 220,
+     "category": "noodles",
+     "allergens": {}
+    }
+   ]
+  },
+  {
+   "id": "kfc-iligan",
+   "name": "KFC - Iligan",
+   "walk_minutes": 20,
+   "halal_signage_observed": false,
+   "has_outlets": false,
+   "wait_minutes": 15,
+   "eat_minutes": 25,
+   "last_verified": "2026-12-13",
+   "dishes": [
+    {
+     "id": "d1",
+     "name": "Cali Maki Tenders Twister Fully Loaded Box",
+     "price": 445,
+     "category": "snack",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d5",
+     "name": "1PC Chicken Chop Bowl Combo",
+     "price": 204,
+     "category": "rice",
+     "allergens": {}
+    },
+    {
+     "id": "d6",
+     "name": "1PC Chicken Chop Bowl Meal",
+     "price": 151,
+     "category": "rice",
+     "allergens": {}
+    },
+    {
+     "id": "d7",
+     "name": "1PC Chicken Chop Bowl Ala Carte",
+     "price": 106,
+     "category": "rice",
+     "allergens": {}
+    },
+    {
+     "id": "d8",
+     "name": "Spaghetti Meal",
+     "price": 139,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d9",
+     "name": "Chicken Burger Combo",
+     "price": 180,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d10",
+     "name": "Flavor Shots Combo W/ Mashed Potato",
+     "price": 204,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d11",
+     "name": "Flavor Shots Meal",
+     "price": 151,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d12",
+     "name": "1-PC Chicken Meal",
+     "price": 168,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d13",
+     "name": "Chicken Burger",
+     "price": 83,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d14",
+     "name": "Flavor Shots Ala Carte",
+     "price": 106,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d15",
+     "name": "1-PC Chicken Ala Carte",
+     "price": 124,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d17",
+     "name": "Famous Bowl Fully Loaded Meal Double Rice Deal",
+     "price": 340,
+     "category": "rice",
+     "allergens": {}
+    },
+    {
+     "id": "d18",
+     "name": "2-Pc Fully Loaded Meal Double Rice Deal",
+     "price": 365,
+     "category": "rice",
+     "allergens": {}
+    },
+    {
+     "id": "d19",
+     "name": "Shots Fully Loaded Meal Double Rice Deal",
+     "price": 340,
+     "category": "rice",
+     "allergens": {}
+    },
+    {
+     "id": "d20",
+     "name": "1-Pc Fully Loaded Meal Double Rice Deal",
+     "price": 265,
+     "category": "rice",
+     "allergens": {}
+    },
+    {
+     "id": "d21",
+     "name": "1-PC Fully Loaded Meal",
+     "price": 257,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d22",
+     "name": "2-PC Fully Loaded Meal",
+     "price": 363,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d23",
+     "name": "2-PC Chicken Ala Carte",
+     "price": 242,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d25",
+     "name": "2-PC Chicken Meal",
+     "price": 286,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d26",
+     "name": "1-PC Chicken Meal With Mashed Potato",
+     "price": 221,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d27",
+     "name": "1-PC Chicken Meal With Soup",
+     "price": 221,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d28",
+     "name": "1-PC Chicken With Soup Ala Carte",
+     "price": 189,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d37",
+     "name": "Cali Maki Tenders Twister Combo",
+     "price": 245,
+     "category": "main",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d38",
+     "name": "Cali Maki Tenders Twister Ala Carte",
+     "price": 159,
+     "category": "snack",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d39",
+     "name": "Chicken Cheeseburger",
+     "price": 106,
+     "category": "main",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d40",
+     "name": "Chicken Cheeseburger Combo",
+     "price": 204,
+     "category": "main",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d41",
+     "name": "Large Shots",
+     "price": 159,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d42",
+     "name": "Regular Shots",
+     "price": 100,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d43",
+     "name": "Shots Combo",
+     "price": 198,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d44",
+     "name": "Large Shots Combo",
+     "price": 251,
+     "category": "main",
+     "allergens": {}
+    },
+    {
+     "id": "d45",
+     "name": "Famous Bowl",
+     "price": 95,
+     "category": "rice",
+     "allergens": {}
+    },
+    {
+     "id": "d46",
+     "name": "Famous Bowl Meal",
+     "price": 139,
+     "category": "rice",
+     "allergens": {}
+    },
+    {
+     "id": "d47",
+     "name": "Mini Brownie",
+     "price": 48,
+     "category": "dessert",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d48",
+     "name": "Brownie Box",
+     "price": 236,
+     "category": "dessert",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d52",
+     "name": "Mashed Potato Regular",
+     "price": 71,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d53",
+     "name": "Large Mashed Potato",
+     "price": 95,
+     "category": "snack",
+     "allergens": {}
+    },
+    {
+     "id": "d54",
+     "name": "Buttered Corn Regular",
+     "price": 71,
+     "category": "snack",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d55",
+     "name": "Large Buttered Corn",
+     "price": 95,
+     "category": "snack",
+     "allergens": {
+      "milk": "contains"
+     }
+    },
+    {
+     "id": "d56",
+     "name": "Mushroom Soup",
+     "price": 77,
+     "category": "snack",
+     "allergens": {}
+    }
+   ]
+  },
+  {
+   "id": "biano-s-pizza",
+   "name": "Biano's Pizza",
+   "walk_minutes": 15,
+   "halal_signage_observed": false,
+   "has_outlets": false,
+   "wait_minutes": 30,
+   "eat_minutes": 25,
+   "last_verified": "2026-12-13",
+   "dishes": [
+    {
+     "id": "d26",
+     "name": "Baked Spaghetti",
+     "price": 119,
+     "category": "noodles",
+     "allergens": {
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d27",
+     "name": "Cheesy Spaghetti",
+     "price": 149,
+     "category": "noodles",
+     "allergens": {
+      "milk": "contains",
+      "gluten": "contains"
+     }
+    },
+    {
+     "id": "d31",
+     "name": "Coke 1.5L",
+     "price": 99,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d32",
+     "name": "Sprite 1.5L",
+     "price": 99,
+     "category": "drink",
+     "allergens": {}
+    },
+    {
+     "id": "d33",
+     "name": "Coke Zero 1.5L",
+     "price": 99,
+     "category": "drink",
+     "allergens": {}
+    }
+   ]
+  }
+ ]
+}

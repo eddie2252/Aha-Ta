@@ -35,7 +35,9 @@ Build a **working web app** where a group of MSU-IIT students enters their limit
 
 **In:** daily single-break recommendation, hard filter (halal, per-person budget, allergies, break time), GA, three baselines, yesterday's meal as one soft score, shareable platters (phase 2), benchmark runner, 3 screens.
 
-**Out (do not build):** accounts, GPS or live maps, live prices, the weekly planner, learning from meal history, mobile app.
+**Out (do not build):** accounts, GPS or live maps, live prices, the weekly planner, learning from meal history, mobile app, in-person data collection.
+
+**Data scope:** eatery data comes only from Foodpanda listings (13 eateries). Foodpanda shows no halal signage for most of them, so `halal_signage_observed` is true for one eatery and a halal member will usually get no plan. Allergen tags are inferred from dish names and only ever say `contains`; nothing is tagged `none`, so members with allergies need the unknown toggle off to get a plan. `eat_minutes` is a fixed 25 (assumed average), `last_verified` is the import date, and tables are not modelled (most eateries have them).
 
 ## 4. Architecture
 

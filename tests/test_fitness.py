@@ -21,12 +21,11 @@ def eateries():
 
 
 def group_h(**kwargs):
-    """Budgets 150 / 100 / 100, needs outlets AND a table, ate at e1 yesterday."""
+    """Budgets 150 / 100 / 100, needs outlets, ate at e1 yesterday."""
     defaults = dict(
         members=(Member("Ejong", 150), Member("Peer 1", 100), Member("Peer 2", 100)),
         break_minutes=60,
         needs_outlets=True,
-        needs_table=True,
         yesterday_eatery_id="e1",
     )
     return Group(**{**defaults, **kwargs})
@@ -67,13 +66,11 @@ def test_walking_score(eateries):
 
 
 def test_amenities_score(eateries):
-    both = group_h()
-    outlets_only = group_h(needs_table=False)
-    nothing = group_h(needs_outlets=False, needs_table=False)
-    assert amenities_score(eateries["e1"], both) == 0.5  # has tables, no outlets
-    assert amenities_score(eateries["e5"], both) == 1.0
-    assert amenities_score(eateries["e4"], both) == 0.0
-    assert amenities_score(eateries["e1"], outlets_only) == 0.0
+    asked = group_h()
+    nothing = group_h(needs_outlets=False)
+    assert amenities_score(eateries["e1"], asked) == 0.0  # no outlets
+    assert amenities_score(eateries["e5"], asked) == 1.0
+    assert amenities_score(eateries["e4"], asked) == 0.0
     assert amenities_score(eateries["e4"], nothing) == 1.0  # asked for nothing, nothing to miss
 
 
@@ -90,9 +87,9 @@ def test_variety_score(eateries):
 def test_plan_1_e1_repeat_of_yesterday(eateries):
     s = score_plan(plan_all("e1", "d3", 40), eateries["e1"], group_h())
     assert s.terms == pytest.approx(
-        {"walking": 0.733333, "amenities": 0.5, "affordability": 0.644444, "variety": 0.0}, abs=1e-6
+        {"walking": 0.733333, "amenities": 0.0, "affordability": 0.644444, "variety": 0.0}, abs=1e-6
     )
-    assert s.total == pytest.approx(0.446111, abs=1e-6)
+    assert s.total == pytest.approx(0.321111, abs=1e-6)
 
 
 def test_plan_2_e5_has_every_amenity(eateries):

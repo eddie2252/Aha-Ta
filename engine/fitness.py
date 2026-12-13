@@ -4,8 +4,7 @@ this module assumes the plan already obeys them.
 Four terms, each 0..1, combined with weights that add up to 1:
 
   walking        1 - walk_minutes / walk_cap_minutes (never below 0)
-  amenities      share of the asked-for needs (outlets, table) the eatery meets;
-                 1.0 when the group asked for nothing
+  amenities      0 if the group needs outlets and the eatery has none, else 1
   affordability  money left as a share of each member's budget, 1 - paid/budget,
                  combined as the average or the worst-off member (config.fairness)
   variety        0 if it is yesterday's eatery, else 1
@@ -16,8 +15,8 @@ so a plan's score does not change when other eateries are excluded by
 
 Weights, in "minutes of walking" (1 minute costs 0.35 / 15 = 0.0233):
   walking 0.35        the main everyday cost of choosing a place on a short break
-  amenities 0.25      failing one of two asked amenities costs 0.125, about 5 min of
-                      walking; failing the only one asked costs 0.25, about 11 min
+  amenities 0.25      no outlets when outlets were asked for costs 0.25, about 11 min
+                      of walking
   variety 0.30        repeating yesterday's eatery costs 0.30, about 13 min of walking:
                       the group would rather walk a lot than eat there again
   affordability 0.10  a tie-breaker on purpose: spending 10% more of everyone's
@@ -80,12 +79,7 @@ def walking_score(eatery: Eatery, config: FitnessConfig = DEFAULT_CONFIG) -> flo
 
 
 def amenities_score(eatery: Eatery, group: Group) -> float:
-    met = []
-    if group.needs_outlets:
-        met.append(eatery.has_outlets)
-    if group.needs_table:
-        met.append(eatery.has_tables)
-    return sum(met) / len(met) if met else 1.0
+    return 1.0 if eatery.has_outlets or not group.needs_outlets else 0.0
 
 
 def variety_score(eatery: Eatery, group: Group) -> float:
@@ -134,10 +128,9 @@ def main() -> int:
         members=(Member("Ejong", 150), Member("Peer 1", 100), Member("Peer 2", 100)),
         break_minutes=60,
         needs_outlets=True,
-        needs_table=True,
         yesterday_eatery_id="e1",
     )
-    print("Group: break 60 min, P150 / P100 / P100, needs outlets and table, ate at e1 yesterday")
+    print("Group: break 60 min, P150 / P100 / P100, needs outlets, ate at e1 yesterday")
     print("Each member takes their cheapest allowed dish (no coupling yet, so that is optimal).\n")
     scored = []
     for check in hard_filter(load_eateries(SAMPLE_PATH), group).valid_checks:

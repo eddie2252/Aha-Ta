@@ -59,7 +59,6 @@ def random_eateries(
                 name=f"SYNTH-{n}",
                 walk_minutes=rng.randint(2, 14),
                 halal_signage_observed=rng.random() < 0.6,
-                has_tables=rng.random() < 0.7,
                 has_outlets=rng.random() < 0.4,
                 wait_minutes=rng.randint(3, 15),
                 eat_minutes=rng.randint(10, 25),
@@ -86,6 +85,5 @@ def scale_group(rng: random.Random, members: int, eatery_ids: list[str]) -> Grou
         members=people,
         break_minutes=rng.choice((45, 60, 90)),
         needs_outlets=rng.random() < 0.3,
-        needs_table=rng.random() < 0.3,
         yesterday_eatery_id=rng.choice(eatery_ids) if rng.random() < 0.5 else None,
     )

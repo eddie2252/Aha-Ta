@@ -71,7 +71,6 @@ class Eatery:
     name: str
     walk_minutes: int  # one way, from the main gate
     halal_signage_observed: bool
-    has_tables: bool
     has_outlets: bool
     wait_minutes: int
     eat_minutes: int
@@ -115,7 +114,6 @@ class Group:
     members: tuple[Member, ...]
     break_minutes: int
     needs_outlets: bool = False
-    needs_table: bool = False
     unknown_is_unsafe: bool = True
     yesterday_eatery_id: str | None = None
 

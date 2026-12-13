@@ -186,7 +186,7 @@ def _platter(raw, path: str, p: _Problems) -> Platter | None:
 
 
 _EATERY_KEYS = {
-    "id", "name", "walk_minutes", "halal_signage_observed", "has_tables",
+    "id", "name", "walk_minutes", "halal_signage_observed",
     "has_outlets", "wait_minutes", "eat_minutes", "last_verified", "dishes", "platters",
 }
 
@@ -229,7 +229,6 @@ def _eatery(raw, path: str, p: _Problems) -> Eatery | None:
         name=_text(raw, "name", path, p),
         walk_minutes=_int(raw, "walk_minutes", path, p, 0, 60),
         halal_signage_observed=_bool(raw, "halal_signage_observed", path, p),
-        has_tables=_bool(raw, "has_tables", path, p),
         has_outlets=_bool(raw, "has_outlets", path, p),
         wait_minutes=_int(raw, "wait_minutes", path, p, 0, 120),
         eat_minutes=_int(raw, "eat_minutes", path, p, 1, 120),

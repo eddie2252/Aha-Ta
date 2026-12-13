@@ -35,7 +35,6 @@ def random_group(
         members=tuple(members),
         break_minutes=rng.choice(BREAK_PRESETS),
         needs_outlets=rng.random() < 0.3,
-        needs_table=rng.random() < 0.3,
         unknown_is_unsafe=rng.random() < 0.8,
         yesterday_eatery_id=rng.choice(eatery_ids) if eatery_ids and rng.random() < 0.5 else None,
     )

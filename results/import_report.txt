@@ -1,0 +1,32 @@
+847 csv rows, 13 eateries -> 13 eateries, 575 dishes, 22 platters
+
+PER EATERY  (meals = rice/noodles/main singles, the default 'wants meal'; platters = family meals with a known size)
+eatery                           dish plat addon noSrv >500  meals  <=60  <=100  <=150  cheapest
+Jollibee - Iligan Tibanga          91    5     3    22    0     70     1      4     19       P57
+Sisig Hut - Tibanga                 9    3     2     0    0      3     0      3      3       P89
+Mang Inasal                        76    8     4    17    6     49     0      2     11       P61
+Greenwich                          54    3     0    34   15     31     0      0      3      P108
+Pop'n Wings                        23    0     3     0    1     10     0      0      1      P105
+McDonald's - Iligan San Miguel    147    3     8    10    0     78     1      9     37       P55
+Bread and Brew-Iligan              58    0     0     2    0      6     0      0      0      P230
+Al Pater Al Palapa - Tibanga        1    0     4     0    0      1     0      1      1       P65
+Kitchen225 Fastfood - San Migue     6    0     0     0    0      5     3      5      5       P45
+Pater Al-Kuwait - San Miguel       37    0    10     3    0     24     0      5      8       P99
+Lasa Restaurant - Permites Road    28    0     3     4    2     22     0      0      2      P117
+KFC - Iligan                       40    0     3     8    0     28     0      2      7       P83
+Biano's Pizza                       5    0     3    25    0      2     0      0      2      P119
+
+ALLERGEN TAGS written: contains 406, none 0 (only from data/allergens.csv), unknown set explicitly 0; every missing tag loads as unknown. 0 items have overrides, 597 items total
+small-menu eateries in results/allergens_template.csv: Sisig Hut - Tibanga, Al Pater Al Palapa - Tibanga, Kitchen225 Fastfood - San Miguel, Biano's Pizza
+family meals still without a size: 125 (results/needs_serves.csv; fill `serves`, save as data/serves.csv, rerun)
+
+FIXED INPUTS: eat_minutes [25], last_verified ['2026-12-13'], outlets Counter({False: 11, True: 2})
+
+ROUGH FEASIBILITY (time + at least one single meal within budget; NOT the real filter, ignores halal, allergies, platters)
+ break   P40   P60   P80  P100  P150
+    30     0     0     0     0     0
+    45     0     1     3     5     5
+    60     0     3     5     7     9
+    90     0     3     5     8    12
+
+Halal eateries: Kitchen225 Fastfood - San Miguel

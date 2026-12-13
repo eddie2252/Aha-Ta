@@ -22,6 +22,7 @@ import csv
 import random
 import statistics
 import time
+from collections import defaultdict
 from dataclasses import dataclass, replace
 from pathlib import Path
 
@@ -185,6 +186,43 @@ def summarize(rows: list[dict]) -> list[dict]:
     return out
 
 
+COMPARE_AGAINST = ("hill_climb", "random_search", "ga_mutation_only", "independent_best")
+
+
+def compare(rows: list[dict], resamples: int = 2000, seed: int = 171) -> list[dict]:
+    """GA minus each other method, in success rate, with a paired bootstrap 95% interval.
+
+    Paired = per instance: each instance gives one number (the method's success rate over its seeds),
+    and instances are resampled, because the instances (not the seeds) are the independent units.
+    An interval that contains 0 is no evidence that the two methods differ."""
+    rng = random.Random(seed)
+    out = []
+    for klass in sorted({r["class"] for r in rows}):
+        rate: dict[str, dict[str, list[int]]] = defaultdict(lambda: defaultdict(list))
+        for r in rows:
+            if r["class"] == klass:
+                rate[r["method"]][r["instance"]].append(r["reached_optimum"])
+        if "ga" not in rate:
+            continue
+        for other in COMPARE_AGAINST:
+            common = sorted(set(rate["ga"]) & set(rate[other]))
+            if not common:
+                continue
+            diffs = [statistics.mean(rate["ga"][i]) - statistics.mean(rate[other][i]) for i in common]
+            means = sorted(statistics.mean(rng.choices(diffs, k=len(diffs))) for _ in range(resamples))
+            out.append(
+                {
+                    "class": klass,
+                    "ga_minus": other,
+                    "success_rate_diff": round(statistics.mean(diffs), 4),
+                    "ci95_low": round(means[int(0.025 * resamples)], 4),
+                    "ci95_high": round(means[int(0.975 * resamples) - 1], 4),
+                    "instances": len(common),
+                }
+            )
+    return out
+
+
 # ---------- experiment 2: how runtime grows ----------
 
 
@@ -335,11 +373,13 @@ def main(argv: list[str] | None = None) -> int:
         + quality(medium, medium_seeds, ga_config=GA_SMALL, label="medium_small_ga")
     )
     summary = summarize(rows)
+    comparison = compare(rows)
     scale = scaling(per_config, args.seed + 2)
     ablation_rows = ablations(sample, medium, summary)
 
     write_csv(args.out / "benchmark_runs.csv", rows)
     write_csv(args.out / "benchmark_summary.csv", summary)
+    write_csv(args.out / "comparisons.csv", comparison)
     write_csv(args.out / "scaling.csv", scale)
     write_csv(args.out / "ablations.csv", ablation_rows)
 
@@ -347,6 +387,11 @@ def main(argv: list[str] | None = None) -> int:
         "QUALITY AND SUCCESS RATE (success = reached the brute-force optimum)",
         summary,
         ["class", "method", "runs", "found_rate", "mean_fitness", "mean_gap_pct", "success_rate", "mean_evaluations", "mean_ms", "violations"],
+    )
+    _print_table(
+        "GA VS THE OTHERS (success-rate difference, paired bootstrap over instances; an interval containing 0 is no evidence of a difference)",
+        comparison,
+        ["class", "ga_minus", "success_rate_diff", "ci95_low", "ci95_high", "instances"],
     )
     _print_table("ABLATIONS", ablation_rows, ["experiment", "variant", "metric", "value", "n"])
     by_size = []

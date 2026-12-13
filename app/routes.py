@@ -41,8 +41,8 @@ def parse(form, eateries):
     if errors:
         return None, errors
     try:
-        return Group(tuple(members), int(minutes), "needs_outlets" in form, "needs_table" in form,
-                     "unknown_is_unsafe" in form, yesterday), []
+        return Group(tuple(members), int(minutes), "needs_outlets" in form,
+                     unknown_is_unsafe="unknown_is_unsafe" in form, yesterday_eatery_id=yesterday), []
     except ValueError as e:
         return None, [str(e)]
 
@@ -90,7 +90,7 @@ def result():
         items = {i.id: i for i in (*eatery.dishes, *eatery.platters)}
         budgets = {m.name: m.budget for m in group.members}
         check = next(c for c in found.filter.checks if c.eatery.id == eatery.id)
-        warnings = ["Confirm ingredients with the vendor.", "Halal is based on observed signage, not certification.",
+        warnings = ["Confirm ingredients with the vendor.", "Halal is based on the Foodpanda listing, not certification.",
                     f"Data for {eatery.name} was last checked on {eatery.last_verified:%d %b %Y}."]
         if check.unknown_dropped:
             warnings.append("Some dishes were left out because their allergen information is unknown.")

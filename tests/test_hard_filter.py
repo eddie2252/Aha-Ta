@@ -86,7 +86,7 @@ def test_cheap_water_does_not_rescue_an_eatery(eateries):
 def test_drink_only_menu_is_ruled_out():
     only_drinks = Eatery(
         id="x", name="Drinks only", walk_minutes=1, halal_signage_observed=True,
-        has_tables=True, has_outlets=True, wait_minutes=1, eat_minutes=5,
+        has_outlets=True, wait_minutes=1, eat_minutes=5,
         last_verified=date(2026, 12, 1),
         dishes=(Dish("d1", "tea", 20, "drink", {}),),
     )

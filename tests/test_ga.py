@@ -42,7 +42,6 @@ def group_h():
         members=(Member("Ejong", 150), Member("Peer 1", 100), Member("Peer 2", 100)),
         break_minutes=60,
         needs_outlets=True,
-        needs_table=True,
         yesterday_eatery_id="e1",
     )
 

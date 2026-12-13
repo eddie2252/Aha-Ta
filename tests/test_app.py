@@ -1,6 +1,12 @@
 import pytest
 
 from app import create_app
+from engine.data_loader import SAMPLE_PATH
+
+
+@pytest.fixture(autouse=True)
+def sample_data(monkeypatch):
+    monkeypatch.setenv("AHATA_DATA", str(SAMPLE_PATH))
 
 
 @pytest.fixture
@@ -30,7 +36,7 @@ def test_a_good_group_gets_a_plan_with_the_warnings(client):
     assert client.post("/setup", data=form()).status_code == 302
     page = client.get("/result").get_data(as_text=True)
     assert "SAMPLE Eatery A" in page
-    assert "Confirm ingredients with the vendor." in page and "observed signage" in page
+    assert "Confirm ingredients with the vendor." in page and "Foodpanda listing" in page
     assert "allergy-safe" not in page.lower()
 
 
