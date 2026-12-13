@@ -82,6 +82,8 @@ def peso(text: str) -> int:
 
 
 def base_category(name: str, cat: str) -> str:
+    if re.search(r"ala carte|a la carte", name, re.I):
+        return "snack"  # one piece, no rice: not a meal
     if DRINK_NAME.search(name) and not NOT_DRINK.search(name):
         return "drink"
     if DESSERT.search(name):

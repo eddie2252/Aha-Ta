@@ -47,6 +47,7 @@ class FitnessConfig:
     variety: float = 0.30
     walk_cap_minutes: int = 15  # a walk this long or longer scores 0
     fairness: str = "average"  # "average" or "worst_off"
+    spend_target: float | None = None  # None: cheaper is better. 0.85: best when each person spends 85% of budget
 
     def __post_init__(self):
         weights = self.weights
@@ -93,7 +94,9 @@ def affordability_score(plan: Plan, group: Group, config: FitnessConfig = DEFAUL
         budget = budgets[pick.member]
         if budget <= 0 or pick.paid > budget:
             raise ValueError(f"{pick.member} pays P{pick.paid} with a budget of P{budget}: not a valid plan")
-        left.append(1.0 - pick.paid / budget)
+        share = pick.paid / budget
+        t = config.spend_target
+        left.append(1.0 - share if t is None else 1.0 - abs(share - t) / max(t, 1 - t))
     return min(left) if config.fairness == "worst_off" else math.fsum(left) / len(left)
 
 

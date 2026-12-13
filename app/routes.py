@@ -1,10 +1,12 @@
 from flask import Blueprint, current_app, redirect, render_template, request, session, url_for
 
 from engine.baselines import TooManyCombinations, brute_force
+from engine.fitness import FitnessConfig
 from engine.ga import GAConfig, run_ga
 from engine.models import ALLERGENS, WANT_TYPES, Group, Member
 
 bp = Blueprint("main", __name__)
+APP_FITNESS = FitnessConfig(walking=0.30, amenities=0.20, affordability=0.30, variety=0.20, spend_target=0.85)
 SLOTS = 10  # person rows on the form; blank names are ignored (no JavaScript needed)
 
 
@@ -77,10 +79,10 @@ def result():
         return redirect(url_for("main.setup"))
     excluded = session.get("excluded", [])
     pool = [e for e in eateries if e.id not in excluded]
-    found = run_ga(pool, group, ga_config=GAConfig(seed=session.get("seed", 0)), allow_platters=True)
+    found = run_ga(pool, group, APP_FITNESS, GAConfig(seed=session.get("seed", 0)), allow_platters=True)
     if found.failed:  # shortcut: rare GA miss (repair is a heuristic); fall back to the exact search if it is small enough
         try:
-            found = brute_force(pool, group, allow_platters=True)
+            found = brute_force(pool, group, APP_FITNESS, allow_platters=True)
         except TooManyCombinations:
             pass
     ctx = dict(group=group, found=found, skipped=[e.name for e in eateries if e.id in excluded],
