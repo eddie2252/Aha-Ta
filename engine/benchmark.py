@@ -27,7 +27,7 @@ from dataclasses import dataclass, replace
 from pathlib import Path
 
 from .baselines import brute_force, count_combinations, independent_best
-from .data_loader import SAMPLE_PATH, load_eateries
+from .data_loader import REAL_PATH, SAMPLE_PATH, load_eateries
 from .fitness import DEFAULT_CONFIG, FitnessConfig
 from .ga import GAConfig, run_ga
 from .hard_filter import hard_filter
@@ -84,6 +84,18 @@ def synthetic_instance(rng: random.Random, eateries: int, dishes: int, members: 
 def medium_instances(count: int, seed: int) -> list[Instance]:
     rng = random.Random(seed)
     return [synthetic_instance(rng, 5, 6, 6, "medium", f"medium-{i + 1}") for i in range(count)]
+
+def real_instances(count: int, seed: int) -> list[Instance]:
+    eateries = load_eateries(REAL_PATH)
+    ids = [e.id for e in eateries]
+    rng = random.Random(seed)
+    out: list[Instance] = []
+    while len(out) < count:
+        group = random_group(rng, ids, max_members=5)
+        filtered = hard_filter(eateries, group, True)
+        if filtered.has_plan and count_combinations(filtered) <= MAX_COMBOS:
+            out.append(Instance("real", f"real-{len(out) + 1}", eateries, group))
+    return out
 
 
 # ---------- running one method ----------
@@ -273,7 +285,7 @@ def scaling(per_config: int, seed: int) -> list[dict]:
 # ---------- experiment 3: the ablations from plan.md section 13 ----------
 
 
-def ablations(sample: list[Instance], medium: list[Instance], quality_summary: list[dict]) -> list[dict]:
+def ablations(sample: list[Instance], medium: list[Instance], quality_summary: list[dict], real: list[Instance] = (),)-> list[dict]:
     rows = []
 
     def add(experiment, variant, metric, value, n):
@@ -304,7 +316,7 @@ def ablations(sample: list[Instance], medium: list[Instance], quality_summary: l
         add("yesterday_term", "sample", "repeats_yesterday_without_term_pct", repeats / len(named) * 100, len(named))
 
     # platters off vs on
-    for label, instances in (("sample", sample), ("medium", medium)):
+    for label, instances in [("sample", sample), ("medium", medium)] + ([("real", real)] if real else []):
         only_with = better = shortcut_exact = both = 0
         gains = []
         for inst in instances:
@@ -367,15 +379,17 @@ def main(argv: list[str] | None = None) -> int:
     start = time.perf_counter()
     sample = sample_instances(n_sample, args.seed)
     medium = medium_instances(n_medium, args.seed + 1)
+    real = real_instances(n_medium, args.seed + 3)
     rows = (
         quality(sample, sample_seeds)
         + quality(medium, medium_seeds)
         + quality(medium, medium_seeds, ga_config=GA_SMALL, label="medium_small_ga")
+        + quality(real, medium_seeds)
     )
     summary = summarize(rows)
     comparison = compare(rows)
     scale = scaling(per_config, args.seed + 2)
-    ablation_rows = ablations(sample, medium, summary)
+    ablation_rows = ablations(sample, medium, summary, real)
 
     write_csv(args.out / "benchmark_runs.csv", rows)
     write_csv(args.out / "benchmark_summary.csv", summary)

@@ -11,6 +11,10 @@ platters_on_vs_off,medium,feasible_only_with_platters_pct,10.0,30
 platters_on_vs_off,medium,platters_raise_the_score_pct,18.5185,27
 platters_on_vs_off,medium,mean_score_gain_when_raised_pct,5.2943,5
 platters_on_vs_off,medium,shortcut_still_optimal_pct,73.3333,30
+platters_on_vs_off,real,feasible_only_with_platters_pct,0.0,30
+platters_on_vs_off,real,platters_raise_the_score_pct,3.3333,30
+platters_on_vs_off,real,mean_score_gain_when_raised_pct,1.1312,1
+platters_on_vs_off,real,shortcut_still_optimal_pct,96.6667,30
 crossover_vs_mutation_only,medium:ga,success_rate,0.8822,900
 crossover_vs_mutation_only,medium:ga,mean_gap_pct,0.116,900
 crossover_vs_mutation_only,medium:ga_mutation_only,success_rate,0.8778,900
@@ -19,6 +23,10 @@ crossover_vs_mutation_only,medium_small_ga:ga,success_rate,0.7656,900
 crossover_vs_mutation_only,medium_small_ga:ga,mean_gap_pct,0.237,900
 crossover_vs_mutation_only,medium_small_ga:ga_mutation_only,success_rate,0.7489,900
 crossover_vs_mutation_only,medium_small_ga:ga_mutation_only,mean_gap_pct,0.223,900
+crossover_vs_mutation_only,real:ga,success_rate,0.9444,900
+crossover_vs_mutation_only,real:ga,mean_gap_pct,0.078,900
+crossover_vs_mutation_only,real:ga_mutation_only,success_rate,0.9356,900
+crossover_vs_mutation_only,real:ga_mutation_only,mean_gap_pct,0.093,900
 crossover_vs_mutation_only,sample:ga,success_rate,0.9987,750
 crossover_vs_mutation_only,sample:ga,mean_gap_pct,0.0,750
 crossover_vs_mutation_only,sample:ga_mutation_only,success_rate,0.9973,750

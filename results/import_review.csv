@@ -212,12 +212,12 @@ Mang Inasal,2pcs Spicy Pork BBQ w/ Drinks,Pork BBQ,174,main
 Mang Inasal,Spicy Pork BBQ Buddy Size,Pork BBQ,248,main
 Mang Inasal,Spicy Pork BBQ Family Size,Pork BBQ,611,skip:serves
 Mang Inasal,Spicy Pork BBQ Party Size,Pork BBQ,1209,skip:serves
-Mang Inasal,1pc Spicy Pork BBQ Ala Carte,Pork BBQ,67,main
+Mang Inasal,1pc Spicy Pork BBQ Ala Carte,Pork BBQ,67,snack
 Mang Inasal,2 pcs Pork BBQ (with drink),Pork BBQ,162,main
 Mang Inasal,2 pcs Pork BBQ,Pork BBQ,120,main
 Mang Inasal,Pork BBQ Buddy Size,Pork BBQ,234,main
 Mang Inasal,Pork BBQ Family Size,Pork BBQ,575,skip:serves
-Mang Inasal,1 pc Pork BBQ Ala Carte,Pork BBQ,61,main
+Mang Inasal,1 pc Pork BBQ Ala Carte,Pork BBQ,61,snack
 Mang Inasal,Pork BBQ Party Size,Pork BBQ,1150,skip:serves
 Mang Inasal,Spicy Pork BBQ Party Size,Party Size,1209,skip:duplicate
 Mang Inasal,Pork BBQ Party Size,Party Size,1150,skip:duplicate
@@ -388,8 +388,8 @@ Greenwich,Large Potato Bites,Snack & Sides,204,snack
 Greenwich,Medium Potato Bites,Snack & Sides,156,snack
 Greenwich,Regular Potato Bites,Snack & Sides,96,snack
 Greenwich,3pcs. Garlic Sticks,Snack & Sides,71,snack
-Greenwich,Classic Choco Frozen Cake Ala Carte,Dessert & Drinks,83,dessert
-Greenwich,Creamy Caramel Frozen Cake Ala Carte,Dessert & Drinks,83,dessert
+Greenwich,Classic Choco Frozen Cake Ala Carte,Dessert & Drinks,83,snack
+Greenwich,Creamy Caramel Frozen Cake Ala Carte,Dessert & Drinks,83,snack
 Greenwich,1L Pepsi,Dessert & Drinks,89,drink
 Pop'n Wings,6Pcs Chicken Tenders (No Rice),Chicken Tenders,319,rice
 Pop'n Wings,3Pcs Chicken Tenders with Fries,Chicken Tenders,279,main
@@ -727,7 +727,7 @@ Lasa Restaurant - Permites Road,Breaded Pork Steak Meal,Meals,213,main
 Lasa Restaurant - Permites Road,Breaded Pork Ribs Meal,Meals,220,main
 Lasa Restaurant - Permites Road,Salted Egg Chicken Ala Carte,Ala Carte,501,skip:over500
 Lasa Restaurant - Permites Road,Buttermilk Chicken Alar Carte,Ala Carte,501,skip:over500
-Lasa Restaurant - Permites Road,Pork Sisig Ala Carte,Ala Carte,253,main
+Lasa Restaurant - Permites Road,Pork Sisig Ala Carte,Ala Carte,253,snack
 Lasa Restaurant - Permites Road,Ramenami (Pork),Noodles,287,noodles
 Lasa Restaurant - Permites Road,Pork Chinese Fire Noodles,Noodles,246,noodles
 Lasa Restaurant - Permites Road,Chicken Chinese Fire Noodles,Noodles,263,noodles
@@ -763,7 +763,7 @@ KFC - Iligan,8-PC Bucket Combo,WHAT'S NEW,1190,skip:serves
 KFC - Iligan,6-PC Bucket Combo,WHAT'S NEW,916,skip:serves
 KFC - Iligan,1PC Chicken Chop Bowl Combo,DEALS,204,rice
 KFC - Iligan,1PC Chicken Chop Bowl Meal,DEALS,151,rice
-KFC - Iligan,1PC Chicken Chop Bowl Ala Carte,DEALS,106,rice
+KFC - Iligan,1PC Chicken Chop Bowl Ala Carte,DEALS,106,snack
 KFC - Iligan,Spaghetti Meal,DEALS,139,noodles
 KFC - Iligan,Chicken Burger Combo,DEALS,180,main
 KFC - Iligan,Flavor Shots Combo W/ Mashed Potato,DEALS,204,main
@@ -771,7 +771,7 @@ KFC - Iligan,Flavor Shots Meal,DEALS,151,main
 KFC - Iligan,1-PC Chicken Meal,DEALS,168,main
 KFC - Iligan,Chicken Burger,DEALS,83,main
 KFC - Iligan,Flavor Shots Ala Carte,DEALS,106,snack
-KFC - Iligan,1-PC Chicken Ala Carte,DEALS,124,main
+KFC - Iligan,1-PC Chicken Ala Carte,DEALS,124,snack
 KFC - Iligan,Cali Maki Tenders Twister Fully Loaded Box,FULLY LOADED BOX,445,skip:duplicate
 KFC - Iligan,Famous Bowl Fully Loaded Meal Double Rice Deal,FULLY LOADED BOX,340,rice
 KFC - Iligan,2-Pc Fully Loaded Meal Double Rice Deal,FULLY LOADED BOX,365,rice
@@ -779,12 +779,12 @@ KFC - Iligan,Shots Fully Loaded Meal Double Rice Deal,FULLY LOADED BOX,340,rice
 KFC - Iligan,1-Pc Fully Loaded Meal Double Rice Deal,FULLY LOADED BOX,265,rice
 KFC - Iligan,1-PC Fully Loaded Meal,FULLY LOADED BOX,257,main
 KFC - Iligan,2-PC Fully Loaded Meal,FULLY LOADED BOX,363,main
-KFC - Iligan,2-PC Chicken Ala Carte,FAVOURITES,242,main
+KFC - Iligan,2-PC Chicken Ala Carte,FAVOURITES,242,snack
 KFC - Iligan,1-PC Chicken Ala Carte,FAVOURITES,124,skip:duplicate
 KFC - Iligan,2-PC Chicken Meal,FAVOURITES,286,main
 KFC - Iligan,1-PC Chicken Meal With Mashed Potato,FAVOURITES,221,main
 KFC - Iligan,1-PC Chicken Meal With Soup,FAVOURITES,221,main
-KFC - Iligan,1-PC Chicken With Soup Ala Carte,FAVOURITES,189,main
+KFC - Iligan,1-PC Chicken With Soup Ala Carte,FAVOURITES,189,snack
 KFC - Iligan,4-Pc Bucket Combo,BUCKET COMBOS,540,skip:duplicate
 KFC - Iligan,Bucket Of 6,BUCKET COMBOS,665,skip:serves
 KFC - Iligan,Bucket Of 8,BUCKET COMBOS,853,skip:serves

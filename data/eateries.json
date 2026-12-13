@@ -105,7 +105,7 @@
      "id": "d34",
      "name": "1 - pc. Chickenjoy w/ Jolly Spaghetti Solo",
      "price": 191,
-     "category": "snack",
+     "category": "noodles",
      "allergens": {
       "gluten": "contains"
      }
@@ -132,7 +132,7 @@
      "id": "d37",
      "name": "1-pc. Chickenjoy, Half Jolly Spaghetti, Burger Steak with Rice and Reg. Drink",
      "price": 288,
-     "category": "snack",
+     "category": "noodles",
      "allergens": {
       "gluten": "contains"
      }
@@ -213,7 +213,7 @@
      "id": "d52",
      "name": "1 - pc. Chickenjoy New Spicy w/ Jolly Spaghetti Solo",
      "price": 199,
-     "category": "snack",
+     "category": "noodles",
      "allergens": {
       "gluten": "contains"
      }
@@ -222,7 +222,7 @@
      "id": "d53",
      "name": "1 - pc. Chickenjoy w/ Jolly Spaghetti w/ Drink",
      "price": 232,
-     "category": "snack",
+     "category": "noodles",
      "allergens": {
       "gluten": "contains"
      }
@@ -231,7 +231,7 @@
      "id": "d54",
      "name": "1 - pc. Chickenjoy New Spicy w/ Jolly Spaghetti w/ Drink",
      "price": 240,
-     "category": "snack",
+     "category": "noodles",
      "allergens": {
       "gluten": "contains"
      }
@@ -240,7 +240,7 @@
      "id": "d55",
      "name": "1 - pc. Chickenjoy w/ Burger Steak Solo",
      "price": 216,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "gluten": "contains"
      }
@@ -249,7 +249,7 @@
      "id": "d56",
      "name": "1 - pc. Chickenjoy New Spicy w/ Burger Steak Solo",
      "price": 224,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "gluten": "contains"
      }
@@ -258,7 +258,7 @@
      "id": "d57",
      "name": "1 - pc. Chickenjoy w/ Burger Steak w/ Drink",
      "price": 232,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "gluten": "contains"
      }
@@ -267,7 +267,7 @@
      "id": "d58",
      "name": "1 - pc. Chickenjoy New Spicy w/ Burger Steak w/ Drink",
      "price": 240,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "gluten": "contains"
      }
@@ -294,7 +294,7 @@
      "id": "d66",
      "name": "1-pc. Crispy Hot Chickenjoy, Half Jolly Spaghetti, Burger Steak with Rice and...",
      "price": 296,
-     "category": "snack",
+     "category": "noodles",
      "allergens": {
       "gluten": "contains"
      }
@@ -339,7 +339,7 @@
      "id": "d73",
      "name": "Special Cheesy Yumburger Solo",
      "price": 107,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -349,7 +349,7 @@
      "id": "d74",
      "name": "Double Special Cheesy Yumburger Solo",
      "price": 212,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -359,7 +359,7 @@
      "id": "d75",
      "name": "Special Cheesy Yumburger w/ Drink",
      "price": 151,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -369,7 +369,7 @@
      "id": "d76",
      "name": "Double Special Cheesy Yumburger w/ Drink",
      "price": 244,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -379,7 +379,7 @@
      "id": "d77",
      "name": "Double Original Cheesy Yumburger w/ Drink",
      "price": 232,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -389,7 +389,7 @@
      "id": "d78",
      "name": "Double Original Cheesy Yumburger Solo",
      "price": 199,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -399,7 +399,7 @@
      "id": "d79",
      "name": "Original Cheesy Yumburger Solo",
      "price": 94,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -416,7 +416,7 @@
      "id": "d82",
      "name": "Yumburger w/ Drink",
      "price": 107,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "gluten": "contains"
      }
@@ -425,7 +425,7 @@
      "id": "d83",
      "name": "Yumburger Solo",
      "price": 57,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "gluten": "contains"
      }
@@ -434,7 +434,7 @@
      "id": "d84",
      "name": "Original Cheesy Yumburger w/ Drink",
      "price": 119,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -479,7 +479,7 @@
      "id": "d90",
      "name": "Jolly Spaghetti w/ Cheesy Yumburger w/ Drink",
      "price": 207,
-     "category": "snack",
+     "category": "noodles",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -489,7 +489,7 @@
      "id": "d91",
      "name": "Jolly Spaghetti w/ Yumburger w/ Drink",
      "price": 160,
-     "category": "snack",
+     "category": "noodles",
      "allergens": {
       "gluten": "contains"
      }
@@ -498,7 +498,7 @@
      "id": "d92",
      "name": "1-pc. Pepper Cream w/ Jolly Spaghetti Solo",
      "price": 182,
-     "category": "snack",
+     "category": "noodles",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -508,7 +508,7 @@
      "id": "d93",
      "name": "1-pc. Pepper Cream w/ Jolly Spaghetti & Drink",
      "price": 199,
-     "category": "snack",
+     "category": "noodles",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -518,7 +518,7 @@
      "id": "d94",
      "name": "Jolly Spaghetti Solo",
      "price": 85,
-     "category": "snack",
+     "category": "noodles",
      "allergens": {
       "gluten": "contains"
      }
@@ -527,7 +527,7 @@
      "id": "d95",
      "name": "Jolly Spaghetti w/ Drink",
      "price": 107,
-     "category": "snack",
+     "category": "noodles",
      "allergens": {
       "gluten": "contains"
      }
@@ -554,7 +554,7 @@
      "id": "d100",
      "name": "Jolly Spaghetti w/ 1 - pc. Burger Steak Solo",
      "price": 187,
-     "category": "snack",
+     "category": "noodles",
      "allergens": {
       "gluten": "contains"
      }
@@ -563,7 +563,7 @@
      "id": "d101",
      "name": "Jolly Spaghetti w/ 1 - pc. Burger Steak w/ Drink",
      "price": 188,
-     "category": "snack",
+     "category": "noodles",
      "allergens": {
       "gluten": "contains"
      }
@@ -572,7 +572,7 @@
      "id": "d108",
      "name": "1 - pc. Burger Steak Solo",
      "price": 94,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "gluten": "contains"
      }
@@ -599,7 +599,7 @@
      "id": "d114",
      "name": "1-pc Burger Steak with Pie and Drink",
      "price": 110,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "gluten": "contains"
      }
@@ -608,7 +608,7 @@
      "id": "d116",
      "name": "1 - pc. Burger Steak w/ Drink",
      "price": 112,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "gluten": "contains"
      }
@@ -617,7 +617,7 @@
      "id": "d117",
      "name": "2 - pc. Burger Steak Solo",
      "price": 165,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "gluten": "contains"
      }
@@ -626,7 +626,7 @@
      "id": "d118",
      "name": "2 – pc. Burger Steak w/ Drink",
      "price": 188,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "gluten": "contains"
      }
@@ -653,7 +653,7 @@
      "id": "d132",
      "name": "1-pc. Chickenjoy, Half Jolly Spaghetti, Yumburger, with Rice and Reg. Drink",
      "price": 251,
-     "category": "snack",
+     "category": "noodles",
      "allergens": {
       "gluten": "contains"
      }
@@ -1181,7 +1181,7 @@
      "id": "d43",
      "name": "1pc Spicy Pork BBQ Ala Carte",
      "price": 67,
-     "category": "main",
+     "category": "snack",
      "allergens": {}
     },
     {
@@ -1209,7 +1209,7 @@
      "id": "d48",
      "name": "1 pc Pork BBQ Ala Carte",
      "price": 61,
-     "category": "main",
+     "category": "snack",
      "allergens": {}
     },
     {
@@ -1699,7 +1699,7 @@
      "id": "d39",
      "name": "Cheesy Spaghetti Regular",
      "price": 108,
-     "category": "snack",
+     "category": "noodles",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -1729,7 +1729,7 @@
      "id": "d42",
      "name": "Cheesy Spaghetti with Pizza w/ Drink",
      "price": 192,
-     "category": "snack",
+     "category": "noodles",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -1841,7 +1841,7 @@
      "id": "d62",
      "name": "Cheesy Spaghetti Chicken Combo w/ Drink",
      "price": 217,
-     "category": "snack",
+     "category": "noodles",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -1851,7 +1851,7 @@
      "id": "d63",
      "name": "Cheesy Spaghetti Chicken Combo, No Drink",
      "price": 192,
-     "category": "snack",
+     "category": "noodles",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -2106,7 +2106,7 @@
      "id": "d104",
      "name": "Classic Choco Frozen Cake Ala Carte",
      "price": 83,
-     "category": "dessert",
+     "category": "snack",
      "allergens": {
       "gluten": "contains"
      }
@@ -2115,7 +2115,7 @@
      "id": "d105",
      "name": "Creamy Caramel Frozen Cake Ala Carte",
      "price": 83,
-     "category": "dessert",
+     "category": "snack",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -2302,7 +2302,7 @@
      "id": "d17",
      "name": "Chicken Burger with Fries",
      "price": 219,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "gluten": "contains"
      }
@@ -2394,7 +2394,7 @@
      "id": "d9",
      "name": "Yangnyeom Cheeseburger",
      "price": 104,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -2502,7 +2502,7 @@
      "id": "d32",
      "name": "1-pc. Chicken McDo and McSpaghetti with Fries and Drink",
      "price": 242,
-     "category": "snack",
+     "category": "noodles",
      "allergens": {
       "gluten": "contains"
      }
@@ -2534,7 +2534,7 @@
      "id": "d36",
      "name": "1-pc. Spicy Chicken McDo and McSpaghetti with Fries and Drink",
      "price": 248,
-     "category": "snack",
+     "category": "noodles",
      "allergens": {
       "gluten": "contains"
      }
@@ -2609,7 +2609,7 @@
      "id": "d45",
      "name": "1-pc. Chicken McDo and McSpaghetti",
      "price": 170,
-     "category": "snack",
+     "category": "noodles",
      "allergens": {
       "gluten": "contains"
      }
@@ -2632,7 +2632,7 @@
      "id": "d48",
      "name": "1-pc. Spicy Chicken McDo and McSpaghetti",
      "price": 176,
-     "category": "snack",
+     "category": "noodles",
      "allergens": {
       "gluten": "contains"
      }
@@ -2703,7 +2703,7 @@
      "id": "d62",
      "name": "Yangnyeom Cheeseburger with Fries and Drink",
      "price": 150,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -2713,7 +2713,7 @@
      "id": "d63",
      "name": "Yangnyeom Double Cheeseburger",
      "price": 179,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -2723,7 +2723,7 @@
      "id": "d64",
      "name": "Yangnyeom Double Cheeseburger with Fries and Drink",
      "price": 258,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -2749,7 +2749,7 @@
      "id": "d67",
      "name": "Double Cheeseburger with Fries and Drink",
      "price": 237,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -2759,7 +2759,7 @@
      "id": "d68",
      "name": "Cheeseburger with Fries and Drink",
      "price": 140,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -2769,7 +2769,7 @@
      "id": "d69",
      "name": "Double Cheeseburger with Lettuce & Tomatoes with Fries and Drink",
      "price": 272,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -2779,7 +2779,7 @@
      "id": "d70",
      "name": "Cheeseburger with Lettuce and Tomatoes with Fries and Drink",
      "price": 175,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -2789,7 +2789,7 @@
      "id": "d71",
      "name": "Cheesy Burger McDo with Fries and Drink",
      "price": 140,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -2799,7 +2799,7 @@
      "id": "d72",
      "name": "Burger McDo with Fries and Drink",
      "price": 137,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "gluten": "contains"
      }
@@ -2808,7 +2808,7 @@
      "id": "d73",
      "name": "Burger McDo with Lettuce & Tomatoes with Fries and Drink",
      "price": 172,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "gluten": "contains"
      }
@@ -2851,7 +2851,7 @@
      "id": "d78",
      "name": "Double Cheeseburger",
      "price": 161,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -2861,7 +2861,7 @@
      "id": "d79",
      "name": "Cheeseburger",
      "price": 104,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -2871,7 +2871,7 @@
      "id": "d80",
      "name": "Double Cheeseburger with Lettuce & Tomatoes",
      "price": 196,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -2881,7 +2881,7 @@
      "id": "d81",
      "name": "Cheeseburger with Lettuce and Tomatoes",
      "price": 139,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -2891,7 +2891,7 @@
      "id": "d82",
      "name": "Cheesy Burger McDo",
      "price": 74,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -2901,7 +2901,7 @@
      "id": "d83",
      "name": "Burger McDo",
      "price": 55,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "gluten": "contains"
      }
@@ -2910,7 +2910,7 @@
      "id": "d84",
      "name": "Burger McDo with Lettuce & Tomatoes",
      "price": 90,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "gluten": "contains"
      }
@@ -2937,7 +2937,7 @@
      "id": "d87",
      "name": "McSpaghetti with Fries and Drink",
      "price": 144,
-     "category": "snack",
+     "category": "noodles",
      "allergens": {
       "gluten": "contains"
      }
@@ -2953,7 +2953,7 @@
      "id": "d91",
      "name": "McSpaghetti with Burger McDo and Drink",
      "price": 143,
-     "category": "snack",
+     "category": "noodles",
      "allergens": {
       "gluten": "contains"
      }
@@ -2969,7 +2969,7 @@
      "id": "d93",
      "name": "McSpaghetti",
      "price": 82,
-     "category": "snack",
+     "category": "noodles",
      "allergens": {
       "gluten": "contains"
      }
@@ -3008,7 +3008,7 @@
      "id": "d101",
      "name": "McSpaghetti w/ Fries Happy Meal",
      "price": 187,
-     "category": "snack",
+     "category": "noodles",
      "allergens": {
       "gluten": "contains"
      }
@@ -3017,7 +3017,7 @@
      "id": "d102",
      "name": "Burger McDo w/ Fries Happy Meal",
      "price": 166,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "gluten": "contains"
      }
@@ -3270,7 +3270,7 @@
      "id": "d133",
      "name": "Sulit-Busog Cheeseburger with Fries and Drink Meal",
      "price": 140,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -4564,7 +4564,7 @@
      "id": "d8",
      "name": "Pork Sisig Ala Carte",
      "price": 253,
-     "category": "main",
+     "category": "snack",
      "allergens": {}
     },
     {
@@ -4775,14 +4775,14 @@
      "id": "d7",
      "name": "1PC Chicken Chop Bowl Ala Carte",
      "price": 106,
-     "category": "rice",
+     "category": "snack",
      "allergens": {}
     },
     {
      "id": "d8",
      "name": "Spaghetti Meal",
      "price": 139,
-     "category": "snack",
+     "category": "noodles",
      "allergens": {
       "gluten": "contains"
      }
@@ -4791,7 +4791,7 @@
      "id": "d9",
      "name": "Chicken Burger Combo",
      "price": 180,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "gluten": "contains"
      }
@@ -4821,7 +4821,7 @@
      "id": "d13",
      "name": "Chicken Burger",
      "price": 83,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "gluten": "contains"
      }
@@ -4837,7 +4837,7 @@
      "id": "d15",
      "name": "1-PC Chicken Ala Carte",
      "price": 124,
-     "category": "main",
+     "category": "snack",
      "allergens": {}
     },
     {
@@ -4886,7 +4886,7 @@
      "id": "d23",
      "name": "2-PC Chicken Ala Carte",
      "price": 242,
-     "category": "main",
+     "category": "snack",
      "allergens": {}
     },
     {
@@ -4914,7 +4914,7 @@
      "id": "d28",
      "name": "1-PC Chicken With Soup Ala Carte",
      "price": 189,
-     "category": "main",
+     "category": "snack",
      "allergens": {}
     },
     {
@@ -4939,7 +4939,7 @@
      "id": "d39",
      "name": "Chicken Cheeseburger",
      "price": 106,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -4949,7 +4949,7 @@
      "id": "d40",
      "name": "Chicken Cheeseburger Combo",
      "price": 204,
-     "category": "snack",
+     "category": "main",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
@@ -5070,7 +5070,7 @@
      "id": "d26",
      "name": "Baked Spaghetti",
      "price": 119,
-     "category": "snack",
+     "category": "noodles",
      "allergens": {
       "gluten": "contains"
      }
@@ -5079,7 +5079,7 @@
      "id": "d27",
      "name": "Cheesy Spaghetti",
      "price": 149,
-     "category": "snack",
+     "category": "noodles",
      "allergens": {
       "milk": "contains",
       "gluten": "contains"
