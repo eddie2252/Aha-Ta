@@ -9,12 +9,12 @@ from datetime import date
 
 ALLERGENS = ("peanuts", "shellfish", "egg", "fish", "milk", "gluten")
 ALLERGEN_STATES = ("contains", "none", "unknown")
-CATEGORIES = ("rice", "noodles", "snack", "dessert", "drink")
+CATEGORIES = ("rice", "noodles", "main", "snack", "dessert", "drink")
 
 # What a member can say they want. Drinks are deliberately not an option.
 WANT_TYPES = ("meal", "snack", "dessert")
 WANT_CATEGORIES = {
-    "meal": frozenset({"rice", "noodles"}),
+    "meal": frozenset({"rice", "noodles", "main"}),
     "snack": frozenset({"snack"}),
     "dessert": frozenset({"dessert"}),
 }

@@ -201,7 +201,7 @@ def test_default_never_offers_snacks_or_desserts(eateries):
     g = group([Member("A", 200), Member("B", 200)], break_minutes=90)
     for check in hard_filter(eateries, g).checks:
         for dishes in check.options.values():
-            assert all(d.category in ("rice", "noodles") for d in dishes)
+            assert all(d.category in ("rice", "noodles", "main") for d in dishes)
 
 
 def test_ticking_all_three_means_anything_but_a_drink(eateries):
