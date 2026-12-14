@@ -1,0 +1,59 @@
+STAGE 0  INPUT
+    M1: P100, wants meal (default)
+    M2: P100, wants meal (default)
+    M3: P100, wants meal (default)
+    M4: P100, wants meal (default)
+    M5: P100, wants meal (default)
+    M6: P100, wants meal (default)
+    break 60 min; needs nothing special; ate at no listed place yesterday; unknown allergen info counts as unsafe
+    shared platters: allowed
+
+STAGE 1  HARD FILTER (rules that can never be broken; what survives is the search space)
+    [ok]  SAMPLE Eatery E (44 of 60 min)
+            M1: SAMPLE sizzling meal P95  | can share: SAMPLE sharing platter P320/5 max
+            M2: SAMPLE sizzling meal P95  | can share: SAMPLE sharing platter P320/5 max
+            M3: SAMPLE sizzling meal P95  | can share: SAMPLE sharing platter P320/5 max
+            M4: SAMPLE sizzling meal P95  | can share: SAMPLE sharing platter P320/5 max
+            M5: SAMPLE sizzling meal P95  | can share: SAMPLE sharing platter P320/5 max
+            M6: SAMPLE sizzling meal P95  | can share: SAMPLE sharing platter P320/5 max
+    -> 1 valid eatery(ies), 64 dish/platter combinations to choose from
+
+STAGE 2  ENCODING (a plan becomes a list of whole numbers)
+    chromosome = [eatery, choice for M1, M2, M3, M4, M5, M6]
+    eatery numbers: 0 = SAMPLE Eatery E
+    a choice number indexes that member's options at the chosen eatery (dishes first, then platters)
+    e.g. at SAMPLE Eatery E: M1: 0=SAMPLE sizzling meal, 1=SAMPLE sharing platter; M2: 0=SAMPLE sizzling meal, 1=SAMPLE sharing platter; M3: 0=SAMPLE sizzling meal, 1=SAMPLE sharing platter; M4: 0=SAMPLE sizzling meal, 1=SAMPLE sharing platter; M5: 0=SAMPLE sizzling meal, 1=SAMPLE sharing platter; M6: 0=SAMPLE sizzling meal, 1=SAMPLE sharing platter
+
+STAGE 3  OPERATORS (how new plans are made, and how broken ones are repaired)
+    a random plan [0, 1, 0, 0, 1, 0, 0]
+        SAMPLE Eatery E | M1: SAMPLE sharing platter (shared by 2) | M2: SAMPLE sizzling meal P95 | M3: SAMPLE sizzling meal P95 | M4: SAMPLE sharing platter (shared by 2) | M5: SAMPLE sizzling meal P95 | M6: SAMPLE sizzling meal P95
+        problem: SAMPLE sharing platter has 2 sharer(s) but needs 2 to 5, each able to pay the split
+    after repair [0, 1, 0, 0, 1, 1, 1]
+        SAMPLE Eatery E | M1: SAMPLE sharing platter (shared by 4) | M2: SAMPLE sizzling meal P95 | M3: SAMPLE sizzling meal P95 | M4: SAMPLE sharing platter (shared by 4) | M5: SAMPLE sharing platter (shared by 4) | M6: SAMPLE sharing platter (shared by 4)
+    crossover of [0, 0, 1, 1, 1, 0, 1] and [0, 1, 1, 1, 0, 0, 1] -> [0, 1, 1, 1, 0, 0, 1] (each gene taken from either parent)
+    mutation (each gene replaced with probability 0.1) -> [0, 0, 1, 1, 0, 0, 1]
+    repair -> [0, 0, 1, 1, 0, 1, 1]
+
+STAGE 4  GENETIC ALGORITHM (population 50, 100 generations, tournament 3, crossover 0.8, mutation 0.1, elitism 2, seed 0)
+    best score at the start: 0.7442
+    22 distinct plans scored
+
+STAGE 5  THE RECOMMENDATION AND ITS SCORE: SAMPLE Eatery E
+    M1 orders SAMPLE sharing platter, pays P64 of P100 -> 0.360 of budget left
+    M2 orders SAMPLE sizzling meal, pays P95 of P100 -> 0.050 of budget left
+    M3 orders SAMPLE sharing platter, pays P64 of P100 -> 0.360 of budget left
+    M4 orders SAMPLE sharing platter, pays P64 of P100 -> 0.360 of budget left
+    M5 orders SAMPLE sharing platter, pays P64 of P100 -> 0.360 of budget left
+    M6 orders SAMPLE sharing platter, pays P64 of P100 -> 0.360 of budget left
+    affordability = average of those = 0.3083
+    term                    value  weight    adds
+    walking                 0.467    0.35  0.1633
+    outlets                 1.000    0.25  0.2500
+    money left              0.308    0.10  0.0308
+    not yesterday's place   1.000    0.30  0.3000
+    TOTAL                                  0.7442
+
+STAGE 6  CROSS-CHECKS
+    brute force (tries all 22 valid plans): best 0.7442 -> same score
+    cheapest dish for everyone, platters ignored: 0.7183
+    independent rule check of the recommendation: 0 violations

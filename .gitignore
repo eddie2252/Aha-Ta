@@ -1,2 +1,7 @@
 __pycache__/
 *.pyc
+
+results/benchmark_runs.csv
+results/import_review.csv
+results/benchmark_output.txt
+results/trace_default.txt
