@@ -76,3 +76,39 @@ def test_compare_flags_a_clear_difference_and_a_tie():
     assert by["random_search"]["success_rate_diff"] == pytest.approx(0.7)
     assert by["random_search"]["ci95_low"] > 0  # clearly better
     assert by["hill_climb"]["success_rate_diff"] == 0 and by["hill_climb"]["ci95_low"] == 0 == by["hill_climb"]["ci95_high"]
+
+
+def test_random_group_uses_supplied_budgets():
+    import random
+
+    from engine.random_groups import random_group
+
+    g = random_group(random.Random(1), max_members=5, budgets=[37, 123])
+    assert {m.budget for m in g.members} <= {37, 123}
+
+
+def _import(tmp_path, overrides):
+    import json
+    import shutil
+
+    from engine import import_csv
+
+    (tmp_path / "data").mkdir()
+    if overrides is not None:
+        (tmp_path / "data" / "eatery_overrides.csv").write_text(overrides, encoding="utf-8")
+    src = import_csv.Path(import_csv.__file__).resolve().parents[1] / "data" / "raw" / "all_eateries.csv"
+    shutil.copy(src, tmp_path / "all.csv")
+    import_csv.main([str(tmp_path / "all.csv"), "--root", str(tmp_path)])
+    return {e["id"]: e for e in json.loads((tmp_path / "data" / "eateries.json").read_text(encoding="utf-8"))["eateries"]}
+
+
+def test_eatery_override_applied_and_blank_cell_ignored(tmp_path):
+    (tmp_path / "a").mkdir()
+    (tmp_path / "b").mkdir()
+    base = _import(tmp_path / "a", None)
+    eid = next(iter(base))
+    out = _import(tmp_path / "b", f"eatery_id,walk_minutes,wait_minutes,has_outlets\n{eid},7,,true\n")
+    assert out[eid]["walk_minutes"] == 7 and out[eid]["has_outlets"] is True
+    assert out[eid]["wait_minutes"] == base[eid]["wait_minutes"]  # blank cell keeps the Foodpanda value
+    report = (tmp_path / "b" / "results" / "import_report.txt").read_text(encoding="utf-8")
+    assert "2 fields overridden across 1 eateries" in report

@@ -16,6 +16,10 @@ Rules worth knowing:
     contains, none, unknown or blank). Blank cells keep the name-based guess. Everything else is "unknown".
     results/allergens_template.csv lists the small-menu eateries (10 dishes or fewer) ready to fill in.
   - Add-ons, sauces, condiments and over-P500 single dishes are dropped (no one's budget can order them).
+  - Measured values live in data/eatery_overrides.csv (eatery_id,walk_minutes,wait_minutes,eat_minutes,
+    halal_signage_observed,has_outlets,last_verified). Every cell is optional; a non-blank cell replaces the
+    Foodpanda value for that eatery, a blank one keeps it. results/eatery_overrides_template.csv lists every
+    eatery with its current values: delete the cells you did not measure, save it as data/eatery_overrides.csv.
 """
 from __future__ import annotations
 
@@ -25,6 +29,7 @@ import json
 import math
 import re
 from collections import Counter, defaultdict
+from datetime import date
 from pathlib import Path
 
 MAX_BUDGET = 500  # models.MAX_BUDGET: a single dish dearer than this can never be ordered
@@ -32,6 +37,9 @@ MAX_PLATTER_PRICE = 3000  # data_loader.MAX_PLATTER_PRICE
 MIN_SERVES, MAX_SERVES = 2, 10  # models.MIN_SHARERS, models.MAX_MEMBERS
 CATEGORIES = ("rice", "noodles", "main", "snack", "dessert", "drink")
 ALLERGENS = ("peanuts", "shellfish", "egg", "fish", "milk", "gluten")
+TIME_FIELDS = ("walk_minutes", "wait_minutes", "eat_minutes")
+BOOL_FIELDS = ("halal_signage_observed", "has_outlets")
+OVERRIDE_FIELDS = (*TIME_FIELDS, *BOOL_FIELDS, "last_verified")
 
 ADDON_CAT = re.compile(r"add[- ]?ons?|extras?", re.I)
 ADDON_NAME = re.compile(
@@ -113,6 +121,16 @@ def allergens(name: str) -> dict[str, str]:
     return {a: "contains" for a, rx in ALLERGEN_WORDS.items() if rx.search(name)}
 
 
+def override_value(key: str, text: str):
+    if key in BOOL_FIELDS:
+        assert text.lower() in ("true", "false"), f"{key}: use true or false, got {text!r}"
+        return text.lower() == "true"
+    if key == "last_verified":
+        date.fromisoformat(text)
+        return text
+    return int(text)
+
+
 def check(e: dict) -> None:
     """Mirrors data_loader's rules, so a bad import fails here and not later."""
     assert re.fullmatch(r"[A-Za-z0-9_-]+", e["id"]) and e["name"].strip(), e["id"]
@@ -156,6 +174,15 @@ def main(argv=None) -> int:
     by_eatery: dict[str, list[dict]] = defaultdict(list)
     for r in rows:
         by_eatery[r["eatery_id"]].append(r)
+
+    overrides: dict[str, dict] = {}
+    override_path = args.root / "data" / "eatery_overrides.csv"
+    if override_path.exists():
+        with override_path.open(encoding="utf-8-sig", newline="") as f:
+            for r in csv.DictReader(f):
+                overrides[r["eatery_id"]] = {k: override_value(k, r[k].strip()) for k in OVERRIDE_FIELDS if (r.get(k) or "").strip()}
+        unknown = set(overrides) - set(by_eatery)
+        assert not unknown, f"data/eatery_overrides.csv has eatery ids not in the CSV: {sorted(unknown)}"
 
     def tags_for(eid: str, dish_id: str, name: str) -> dict[str, str]:
         return {**allergens(name), **manual_tags.get((eid, dish_id), {})}
@@ -207,6 +234,7 @@ def main(argv=None) -> int:
             "wait_minutes": int(h["wait_minutes"]), "eat_minutes": int(h["eat_minutes"]),
             "last_verified": h["last_verified"], "dishes": dishes,
         }
+        e.update(overrides.get(eid, {}))
         if platters:
             e["platters"] = platters
         check(e)
@@ -222,6 +250,11 @@ def main(argv=None) -> int:
                 w = csv.DictWriter(f, fieldnames=list(rs[0]))
                 w.writeheader()
                 w.writerows(rs)
+
+    with (results / "eatery_overrides_template.csv").open("w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=["eatery_id", "eatery", *OVERRIDE_FIELDS])
+        w.writeheader()
+        w.writerows({"eatery_id": e["id"], "eatery": e["name"], **{k: e[k] for k in OVERRIDE_FIELDS}} for e in out)
 
     small = [e for e in out if len(e["dishes"]) <= 10]
     template = []
@@ -251,6 +284,10 @@ def main(argv=None) -> int:
     L += ["", f"ALLERGEN TAGS written: contains {tags['contains']}, none {tags['none']} (only from data/allergens.csv), unknown set explicitly {tags['unknown']}; every missing tag loads as unknown. {len(manual_tags)} items have overrides, {items} items total"]
     L.append("small-menu eateries in results/allergens_template.csv: " + (", ".join(e["name"] for e in small) or "none"))
     L.append(f"family meals still without a size: {sum(v for (n, k), v in skipped.items() if k == 'skip:serves')} (results/needs_serves.csv; fill `serves`, save as data/serves.csv, rerun)")
+    done = {e["id"]: overrides.get(e["id"], {}) for e in out}
+    unmeasured = [e["name"] for e in out if not all(k in done[e["id"]] for k in TIME_FIELDS)]
+    L += ["", f"OVERRIDES (data/eatery_overrides.csv): {sum(len(v) for v in done.values())} fields overridden across {sum(bool(v) for v in done.values())} eateries",
+          f"eateries still using unmeasured Foodpanda times ({len(unmeasured)} of {len(out)}): " + (", ".join(unmeasured) or "none")]
     L += ["", "FIXED INPUTS: eat_minutes " + str(sorted({e['eat_minutes'] for e in out})) + ", last_verified " + str(sorted({e['last_verified'] for e in out})) + ", outlets " + str(Counter(e['has_outlets'] for e in out))]
     L += ["", "ROUGH FEASIBILITY (time + at least one single meal within budget; NOT the real filter, ignores halal, allergies, platters)"]
     L.append(f"{'break':>6} " + " ".join(f"{'P%d' % b:>5}" for b in (40, 60, 80, 100, 150)))

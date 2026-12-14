@@ -27,6 +27,10 @@ crossover_vs_mutation_only,real:ga,success_rate,0.9444,900
 crossover_vs_mutation_only,real:ga,mean_gap_pct,0.078,900
 crossover_vs_mutation_only,real:ga_mutation_only,success_rate,0.9356,900
 crossover_vs_mutation_only,real:ga_mutation_only,mean_gap_pct,0.093,900
+crossover_vs_mutation_only,real_app_fitness:ga,success_rate,1,900
+crossover_vs_mutation_only,real_app_fitness:ga,mean_gap_pct,0.0,900
+crossover_vs_mutation_only,real_app_fitness:ga_mutation_only,success_rate,1,900
+crossover_vs_mutation_only,real_app_fitness:ga_mutation_only,mean_gap_pct,0.0,900
 crossover_vs_mutation_only,sample:ga,success_rate,0.9987,750
 crossover_vs_mutation_only,sample:ga,mean_gap_pct,0.0,750
 crossover_vs_mutation_only,sample:ga_mutation_only,success_rate,0.9973,750

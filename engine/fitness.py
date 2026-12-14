@@ -66,6 +66,8 @@ class FitnessConfig:
 
 
 DEFAULT_CONFIG = FitnessConfig()
+# What the web app actually runs (app/routes.py); the benchmark tests it as real_app_fitness.
+APP_FITNESS = FitnessConfig(walking=0.30, amenities=0.20, affordability=0.30, variety=0.20, spend_target=0.85)
 
 
 @dataclass(frozen=True)

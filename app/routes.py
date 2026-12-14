@@ -1,12 +1,11 @@
 from flask import Blueprint, current_app, redirect, render_template, request, session, url_for
 
 from engine.baselines import TooManyCombinations, brute_force
-from engine.fitness import FitnessConfig
+from engine.fitness import APP_FITNESS
 from engine.ga import GAConfig, run_ga
 from engine.models import ALLERGENS, WANT_TYPES, Group, Member
 
 bp = Blueprint("main", __name__)
-APP_FITNESS = FitnessConfig(walking=0.30, amenities=0.20, affordability=0.30, variety=0.20, spend_target=0.85)
 SLOTS = 10  # person rows on the form; blank names are ignored (no JavaScript needed)
 
 

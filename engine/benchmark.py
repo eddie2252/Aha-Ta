@@ -28,7 +28,7 @@ from pathlib import Path
 
 from .baselines import brute_force, count_combinations, independent_best
 from .data_loader import REAL_PATH, SAMPLE_PATH, load_eateries
-from .fitness import DEFAULT_CONFIG, FitnessConfig
+from .fitness import APP_FITNESS, DEFAULT_CONFIG, FitnessConfig
 from .ga import GAConfig, run_ga
 from .hard_filter import hard_filter
 from .heuristics import hill_climb, random_search
@@ -46,6 +46,13 @@ SCALE_CONFIGS = [(5, 5, 3), (5, 6, 6), (10, 6, 6), (10, 8, 8), (20, 8, 8), (20, 
 
 NO_YESTERDAY = FitnessConfig(walking=0.50, amenities=0.35, affordability=0.15, variety=0.0)
 WORST_OFF = FitnessConfig(fairness="worst_off")
+BUDGETS_PATH = REAL_PATH.parent / "survey_budgets.csv"  # one `budget` column, whole pesos
+# Weight sets for the sensitivity run, each summing to 1, on top of the app's spend_target.
+SENSITIVITY = {
+    "walking_heavy": replace(APP_FITNESS, walking=0.60, amenities=0.10, affordability=0.20, variety=0.10),
+    "price_heavy": replace(APP_FITNESS, walking=0.15, amenities=0.10, affordability=0.65, variety=0.10),
+    "variety_off": replace(APP_FITNESS, walking=0.375, amenities=0.25, affordability=0.375, variety=0.0),
+}
 
 EXACT = ("brute_force", "independent_best")
 STOCHASTIC = ("random_search", "hill_climb", "ga", "ga_mutation_only")
@@ -89,9 +96,13 @@ def real_instances(count: int, seed: int) -> list[Instance]:
     eateries = load_eateries(REAL_PATH)
     ids = [e.id for e in eateries]
     rng = random.Random(seed)
+    budgets = None
+    if BUDGETS_PATH.exists():  # shortcut: no validation here, a bad budget fails in Member; upgrade if the survey file is hand-edited
+        with BUDGETS_PATH.open(encoding="utf-8-sig", newline="") as f:
+            budgets = [int(r["budget"]) for r in csv.DictReader(f) if r["budget"].strip()]
     out: list[Instance] = []
     while len(out) < count:
-        group = random_group(rng, ids, max_members=5)
+        group = random_group(rng, ids, max_members=5, budgets=budgets)
         filtered = hard_filter(eateries, group, True)
         if filtered.has_plan and count_combinations(filtered) <= MAX_COMBOS:
             out.append(Instance("real", f"real-{len(out) + 1}", eateries, group))
@@ -385,6 +396,7 @@ def main(argv: list[str] | None = None) -> int:
         + quality(medium, medium_seeds)
         + quality(medium, medium_seeds, ga_config=GA_SMALL, label="medium_small_ga")
         + quality(real, medium_seeds)
+        + quality(real, medium_seeds, fitness=APP_FITNESS, label="real_app_fitness")
     )
     summary = summarize(rows)
     comparison = compare(rows)
@@ -396,6 +408,8 @@ def main(argv: list[str] | None = None) -> int:
     write_csv(args.out / "comparisons.csv", comparison)
     write_csv(args.out / "scaling.csv", scale)
     write_csv(args.out / "ablations.csv", ablation_rows)
+    sensitivity = summarize([r for name, cfg in SENSITIVITY.items() for r in quality(real, medium_seeds, fitness=cfg, label=name)])
+    write_csv(args.out / "sensitivity.csv", sensitivity)
 
     _print_table(
         "QUALITY AND SUCCESS RATE (success = reached the brute-force optimum)",
@@ -407,6 +421,8 @@ def main(argv: list[str] | None = None) -> int:
         comparison,
         ["class", "ga_minus", "success_rate_diff", "ci95_low", "ci95_high", "instances"],
     )
+    _print_table("WEIGHT SENSITIVITY (real eateries, app spend_target)", sensitivity,
+                 ["class", "method", "runs", "found_rate", "mean_fitness", "mean_gap_pct", "success_rate", "mean_evaluations", "mean_ms", "violations"])
     _print_table("ABLATIONS", ablation_rows, ["experiment", "variant", "metric", "value", "n"])
     by_size = []
     for eateries, dishes, members in SCALE_CONFIGS:

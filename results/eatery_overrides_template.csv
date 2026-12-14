@@ -1,0 +1,14 @@
+eatery_id,eatery,walk_minutes,wait_minutes,eat_minutes,halal_signage_observed,has_outlets,last_verified
+x0hh,Jollibee - Iligan Tibanga,3,15,25,False,False,2026-12-13
+s3k9,Sisig Hut - Tibanga,3,5,25,False,False,2026-12-13
+n4v1,Mang Inasal,2,15,25,False,False,2026-12-13
+g8d5,Greenwich,2,20,25,False,False,2026-12-13
+p2w6,Pop'n Wings,8,20,25,False,False,2026-12-13
+t5ah,McDonald's - Iligan San Miguel,5,15,25,False,False,2026-12-13
+bread-and-brew-iligan,Bread and Brew-Iligan,5,10,25,False,True,2026-12-13
+al-pater-al-palapa-tibanga,Al Pater Al Palapa - Tibanga,5,5,25,False,False,2026-12-13
+kitchen225-fastfood-san-miguel,Kitchen225 Fastfood - San Miguel,5,5,25,True,False,2026-12-13
+pater-al-kuwait-san-miguel,Pater Al-Kuwait - San Miguel,5,5,25,False,True,2026-12-13
+lasa-restaurant-permites-road,Lasa Restaurant - Permites Road,10,10,25,False,False,2026-12-13
+kfc-iligan,KFC - Iligan,20,15,25,False,False,2026-12-13
+biano-s-pizza,Biano's Pizza,15,30,25,False,False,2026-12-13
