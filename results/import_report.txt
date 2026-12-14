@@ -20,8 +20,8 @@ ALLERGEN TAGS written: contains 406, none 0 (only from data/allergens.csv), unkn
 small-menu eateries in results/allergens_template.csv: Sisig Hut - Tibanga, Al Pater Al Palapa - Tibanga, Kitchen225 Fastfood - San Miguel, Biano's Pizza
 family meals still without a size: 125 (results/needs_serves.csv; fill `serves`, save as data/serves.csv, rerun)
 
-OVERRIDES (data/eatery_overrides.csv): 78 fields overridden across 13 eateries
-eateries still using unmeasured Foodpanda times (0 of 13): none
+OVERRIDES (data/eatery_overrides.csv): 0 fields overridden across 0 eateries
+eateries still using unmeasured Foodpanda times (13 of 13): Jollibee - Iligan Tibanga, Sisig Hut - Tibanga, Mang Inasal, Greenwich, Pop'n Wings, McDonald's - Iligan San Miguel, Bread and Brew-Iligan, Al Pater Al Palapa - Tibanga, Kitchen225 Fastfood - San Miguel, Pater Al-Kuwait - San Miguel, Lasa Restaurant - Permites Road, KFC - Iligan, Biano's Pizza
 
 FIXED INPUTS: eat_minutes [25], last_verified ['2026-12-13'], outlets Counter({False: 11, True: 2})
 
