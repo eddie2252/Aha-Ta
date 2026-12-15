@@ -1,26 +1,23 @@
-"""Exact search (plan.md step 5). random_search and hill_climb join this file in step 7.
+"""Exact search and independent baseline.
 
-brute_force       scores every combination of allowed dishes. The reference answer,
-                  and the slow one: combinations multiply with every member.
-independent_best  gives every member their cheapest allowed dish. A baseline, not
-                  exact. It is optimal only when a cheaper dish is always better
-                  (spend_target=None, platters off): then a member's score only falls
-                  as their own price rises. With spend_target set (the app's 0.85) the
-                  best spend is not the lowest, so it can miss the optimum even with
-                  platters off. It shows what ignoring sharing and spend costs.
+brute_force       scores every valid combination of allowed choices.
+                  It serves as the exact reference.
 
-Both run the real hard filter and the real fitness, and return the same SearchResult.
+independent_best  selects the allowed dish that maximizes each member's
+                  individual affordability score. When spend_target is
+                  None, it selects the cheapest allowed dish.
 
-Ties: the higher score wins. Equal scores go to the plan with the smaller total paid
-(this matters in worst_off mode, where members who are not the poorest could
-otherwise get an arbitrary pricier dish), then to whichever comes first (eatery
-order, then menu order).
+Both methods use the same hard filter and fitness function.
 
-Platters: brute_force(allow_platters=True) also lets members join shared platters,
-which couples their choices. independent_best ignores platters by design, so with
-platters on it can miss the optimum too; the gap between the two is what the GA is for.
+Without shared platters, independent_best can achieve the optimal
+fitness score because individual dish choices are independent.
+With shared platters, it may miss better or newly feasible plans.
 
-Run a demo from the project root:
+Equal fitness scores favor lower total spending.
+The independent baseline may not reproduce every brute-force
+tie-breaking decision under worst-off fairness.
+
+Run a demo:
     python -m engine.baselines
 """
 from __future__ import annotations
@@ -96,11 +93,29 @@ def _all_combinations(check: EateryCheck, group: Group) -> Iterator[Plan]:
             yield plan
 
 
-def _cheapest_each(check: EateryCheck, group: Group) -> Iterator[Plan]:
-    picks = tuple(
-        Pick.for_dish(m.name, min(check.options[m.name], key=lambda d: d.price)) for m in group.members
-    )
-    yield Plan(check.eatery.id, picks)
+def _best_spend_each(
+    check: EateryCheck, group: Group, config: FitnessConfig
+) -> Iterator[Plan]:
+    picks = []
+
+    for m in group.members:
+        if config.spend_target is None:
+            dish = min(
+                check.options[m.name],
+                key=lambda d: d.price
+            )
+        else:
+            dish = min(
+                check.options[m.name],
+                key=lambda d: (
+                    abs(d.price / m.budget - config.spend_target),
+                    d.price
+                )
+            )
+
+        picks.append(Pick.for_dish(m.name, dish))
+
+    yield Plan(check.eatery.id, tuple(picks))
 
 
 def beats(total: float, cost: int, best_total: float, best_cost: int) -> bool:
@@ -142,10 +157,17 @@ def brute_force(
 
 
 def independent_best(
-    eateries: list[Eatery], group: Group, config: FitnessConfig = DEFAULT_CONFIG
+    eateries: list[Eatery],
+    group: Group,
+    config: FitnessConfig = DEFAULT_CONFIG,
 ) -> SearchResult:
-    """Cheapest allowed dish for everyone. A baseline, not exact; never uses platters (see the module docstring)."""
-    return _search(hard_filter(eateries, group), group, config, _cheapest_each)
+    """Best individual affordability per member, without shared platters."""
+    return _search(
+        hard_filter(eateries, group),
+        group,
+        config,
+        lambda check, g: _best_spend_each(check, g, config),
+    )
 
 
 # ---------- terminal demo ----------
@@ -229,3 +251,5 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
+

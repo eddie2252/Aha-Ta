@@ -56,7 +56,9 @@ SENSITIVITY = {
     "variety_off": NO_YESTERDAY,
 }
 
-EXACT = ("brute_force",)  # independent_best is only a baseline: with spend_target set, cheapest is not always best
+# Independent best optimizes individual affordability exactly
+# when shared platters are excluded, but may miss better shared plans.
+EXACT = ("brute_force",)
 STOCHASTIC = ("random_search", "hill_climb", "ga", "ga_mutation_only")
 METHOD_ORDER = EXACT + ("independent_best",) + STOCHASTIC
 

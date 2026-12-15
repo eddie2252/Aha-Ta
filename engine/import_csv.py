@@ -90,14 +90,22 @@ def peso(text: str) -> int:
 
 
 def base_category(name: str, cat: str) -> str:
+    if name.strip().casefold() in {
+        "lemon zest",
+        "lychee sparkle",
+        "blueberry royale",
+        "imperial strawberry",
+    }:
+        return "drink"
+
     if re.search(r"ala carte|a la carte", name, re.I):
-        return "snack"  # one piece, no rice: not a meal
+        return "snack"
     if DRINK_NAME.search(name) and not NOT_DRINK.search(name):
         return "drink"
     if DESSERT.search(name):
         return "dessert"
     if DRINK_CAT.search(cat) and not MEAL_WORD.search(name):
-        return "drink"  # a "Beverages" row that says "Set" or "Meal" is food that was misfiled
+        return "drink"
     if NOODLES.search(name):
         return "noodles"
     if RICE.search(name):
@@ -107,7 +115,6 @@ def base_category(name: str, cat: str) -> str:
     if SNACK_NAME.search(name) or SNACK_CAT.search(cat):
         return "snack"
     return "main"
-
 
 def stated_serves(name: str) -> int | None:
     for rx, fixed in SERVES:

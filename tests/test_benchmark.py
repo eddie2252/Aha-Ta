@@ -112,3 +112,14 @@ def test_eatery_override_applied_and_blank_cell_ignored(tmp_path):
     assert out[eid]["wait_minutes"] == base[eid]["wait_minutes"]  # blank cell keeps the Foodpanda value
     report = (tmp_path / "b" / "results" / "import_report.txt").read_text(encoding="utf-8")
     assert "2 fields overridden across 1 eateries" in report
+
+@pytest.mark.parametrize("name", [
+    "Lemon Zest",
+    "Lychee Sparkle",
+    "Blueberry Royale",
+    "Imperial Strawberry",
+])
+def test_special_palapa_drink_classification(name):
+    from engine.import_csv import base_category
+
+    assert base_category(name, "SPECIAL PALAPA") == "drink"

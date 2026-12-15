@@ -11,7 +11,7 @@ McDonald's - Iligan San Miguel    147    3     8    10    0     78     1      9 
 Bread and Brew-Iligan              58    0     0     2    0      6     0      0      0      P230
 Al Pater Al Palapa - Tibanga        1    0     4     0    0      1     0      1      1       P65
 Kitchen225 Fastfood - San Migue     6    0     0     0    0      5     3      5      5       P45
-Pater Al-Kuwait - San Miguel       37    0    10     3    0     24     0      5      8       P99
+Pater Al-Kuwait - San Miguel       37    0    10     3    0     20     0      1      4       P99
 Lasa Restaurant - Permites Road    28    0     3     4    2     21     0      0      2      P117
 KFC - Iligan                       40    0     3     8    0     24     0      2      5       P83
 Biano's Pizza                       5    0     3    25    0      2     0      0      2      P119

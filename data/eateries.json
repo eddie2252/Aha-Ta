@@ -4387,28 +4387,28 @@
      "id": "d27",
      "name": "Lemon Zest",
      "price": 99,
-     "category": "main",
+     "category": "drink",
      "allergens": {}
     },
     {
      "id": "d28",
      "name": "Lychee Sparkle",
      "price": 99,
-     "category": "main",
+     "category": "drink",
      "allergens": {}
     },
     {
      "id": "d29",
      "name": "Blueberry Royale",
      "price": 99,
-     "category": "main",
+     "category": "drink",
      "allergens": {}
     },
     {
      "id": "d30",
      "name": "Imperial Strawberry",
      "price": 99,
-     "category": "main",
+     "category": "drink",
      "allergens": {}
     },
     {

@@ -1,0 +1,5 @@
+class,ga_minus,success_rate_diff,ci95_low,ci95_high,instances
+real,hill_climb,0.007,0.0003,0.015,100
+real,random_search,0.2077,0.1513,0.267,100
+real,ga_mutation_only,-0.0037,-0.0113,0.0007,100
+real,independent_best,0.004,-0.027,0.039,100

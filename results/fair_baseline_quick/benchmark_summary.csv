@@ -1,0 +1,7 @@
+class,method,runs,found_rate,mean_fitness,mean_gap_pct,success_rate,mean_evaluations,mean_ms,violations
+real,brute_force,20,1,0.8411,0.0,1,3232.2,31.01,0
+real,independent_best,20,1,0.8411,0.0,1,2.9,1.14,0
+real,random_search,200,1,0.8388,0.293,0.71,118.8,4.06,0
+real,hill_climb,200,1,0.8408,0.047,0.99,118.8,4.09,0
+real,ga,200,1,0.841,0.025,0.995,118.8,32.49,0
+real,ga_mutation_only,200,1,0.841,0.025,0.995,111.5,30.86,0

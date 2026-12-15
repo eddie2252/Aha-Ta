@@ -25,7 +25,7 @@ from .validate import plan_violations
 _LABELS = {
     "walking": "walking",
     "amenities": "outlets",
-    "affordability": "money left",
+    "affordability": "affordability",
     "variety": "not yesterday's place",
 }
 
@@ -161,14 +161,32 @@ def trace(group: Group, eateries: list[Eatery], allow_platters: bool = True, see
     out(f"STAGE 5  THE RECOMMENDATION AND ITS SCORE: {eatery.name}")
     items = {i.id: i for i in (*eatery.dishes, *eatery.platters)}
     budgets = {m.name: m.budget for m in group.members}
-    lefts = []
     for pick in result.plan.picks:
-        left = 1 - pick.paid / budgets[pick.member]
-        lefts.append(left)
-        out(f"    {pick.member} orders {items[pick.item_id].name}, pays P{pick.paid} of P{budgets[pick.member]} "
-            f"-> {left:.3f} of budget left")
+        budget = budgets[pick.member]
+        share = pick.paid / budget
+        target = fitness.spend_target
+
+        if target is None:
+            value = 1.0 - share
+            detail = f"{value:.3f} of budget left"
+        else:
+            value = 1.0 - abs(share - target) / max(target, 1 - target)
+            detail = (
+                f"{share:.1%} spent, target {target:.1%}, "
+                f"affordability {value:.3f}"
+            )
+
+        out(
+            f"    {pick.member} orders {items[pick.item_id].name}, "
+            f"pays P{pick.paid} of P{budget} -> {detail}"
+        )
+
     mode = fitness.fairness
-    out(f"    affordability = {'average' if mode == 'average' else 'lowest'} of those = {score.terms['affordability']:.4f}")
+    out(
+        f"    affordability = "
+        f"{'average' if mode == 'average' else 'lowest'} "
+        f"of individual scores = {score.terms['affordability']:.4f}"
+    )
     out(f"    {'term':<22}{'value':>7}{'weight':>8}{'adds':>8}")
     for term in TERMS:
         out(f"    {_LABELS[term]:<22}{score.terms[term]:>7.3f}{fitness.weights[term]:>8.2f}{score.contributions[term]:>8.4f}")
@@ -183,7 +201,7 @@ def trace(group: Group, eateries: list[Eatery], allow_platters: bool = True, see
     except TooManyCombinations:
         out("    brute force: skipped, too many combinations")
     shortcut = independent_best(eateries, group, fitness)
-    out("    cheapest dish for everyone, platters ignored: "
+    out("    best individual affordability, platters ignored: "
         + (f"{shortcut.score.total:.4f}" if shortcut.found else "no plan"))
     problems = plan_violations(result.plan, eateries, group)
     out("    independent rule check of the recommendation: "
@@ -220,7 +238,12 @@ def real_scenario() -> tuple[Group, list[Eatery]]:
     """First real benchmark group where platters help; else a fixed group of four."""
     eateries = load_eateries(REAL_PATH)
     for inst in real_instances(100, 174):  # 174 = the benchmark's seed 171 + 3
-        on = brute_force(eateries, inst.group, APP_FITNESS)
+        on = brute_force(
+    eateries,
+    inst.group,
+    APP_FITNESS,
+    allow_platters=True
+)
         off = brute_force(eateries, inst.group, APP_FITNESS, allow_platters=False)
         if not off.found or on.score.total > off.score.total + 1e-9:
             return inst.group, eateries

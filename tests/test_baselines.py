@@ -141,3 +141,32 @@ def test_the_cap_can_be_raised_on_purpose(eateries):
     with pytest.raises(TooManyCombinations):
         brute_force(eateries, group, max_combinations=10)
     assert brute_force(eateries, group, max_combinations=10_000).found
+
+
+@pytest.mark.parametrize("fairness", ["average", "worst_off"])
+def test_independent_best_with_spend_target(eateries, fairness):
+    config = FitnessConfig(
+        fairness=fairness,
+        spend_target=0.85,
+    )
+
+    rng = random.Random(171)
+    ids = [e.id for e in eateries]
+    found = 0
+
+    for _ in range(150):
+        group = random_group(rng, ids)
+
+        bf = brute_force(eateries, group, config)
+        ib = independent_best(eateries, group, config)
+
+        assert bf.found == ib.found
+
+        if bf.found:
+            found += 1
+            assert ib.score.total == pytest.approx(
+                bf.score.total, abs=1e-12
+            )
+            assert ib.evaluations == len(bf.filter.valid_checks)
+
+    assert found >= 40
