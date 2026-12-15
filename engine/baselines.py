@@ -2,12 +2,12 @@
 
 brute_force       scores every combination of allowed dishes. The reference answer,
                   and the slow one: combinations multiply with every member.
-independent_best  gives every member their cheapest allowed dish. Exact whenever
-                  each member's choice does not affect anyone else's (platters off):
-                  a member's score only falls as their own price rises, so the
-                  cheapest dish for everyone is best under both fairness modes.
-                  It exists to check brute_force (and later the GA), and to show in
-                  the benchmark that the GA has nothing to do until platters exist.
+independent_best  gives every member their cheapest allowed dish. A baseline, not
+                  exact. It is optimal only when a cheaper dish is always better
+                  (spend_target=None, platters off): then a member's score only falls
+                  as their own price rises. With spend_target set (the app's 0.85) the
+                  best spend is not the lowest, so it can miss the optimum even with
+                  platters off. It shows what ignoring sharing and spend costs.
 
 Both run the real hard filter and the real fitness, and return the same SearchResult.
 
@@ -18,7 +18,7 @@ order, then menu order).
 
 Platters: brute_force(allow_platters=True) also lets members join shared platters,
 which couples their choices. independent_best ignores platters by design, so with
-platters on it is no longer exact; the gap between the two is what the GA is for.
+platters on it can miss the optimum too; the gap between the two is what the GA is for.
 
 Run a demo from the project root:
     python -m engine.baselines
@@ -144,7 +144,7 @@ def brute_force(
 def independent_best(
     eateries: list[Eatery], group: Group, config: FitnessConfig = DEFAULT_CONFIG
 ) -> SearchResult:
-    """Cheapest allowed dish for everyone. Never uses platters (see the module docstring)."""
+    """Cheapest allowed dish for everyone. A baseline, not exact; never uses platters (see the module docstring)."""
     return _search(hard_filter(eateries, group), group, config, _cheapest_each)
 
 

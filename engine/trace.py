@@ -2,6 +2,7 @@
 
     python -m engine.trace                        # four people, the 5 sample eateries
     python -m engine.trace --scenario sharing     # six people, only Eatery E: repair at work
+    python -m engine.trace --scenario real        # the 13 Foodpanda eateries, the app's fitness
     python -m engine.trace --seed 3
 
 Everything printed comes from the real engine code, not from a re-implementation,
@@ -13,8 +14,9 @@ import argparse
 from collections import Counter
 
 from .baselines import TooManyCombinations, brute_force, count_combinations, independent_best
-from .data_loader import SAMPLE_PATH, load_eateries
-from .fitness import DEFAULT_CONFIG, TERMS
+from .benchmark import real_instances
+from .data_loader import REAL_PATH, SAMPLE_PATH, load_eateries
+from .fitness import APP_FITNESS, DEFAULT_CONFIG, TERMS
 from .ga import GAConfig, GAResult, Run, run_ga
 from .hard_filter import group_can_share, hard_filter
 from .models import Eatery, Group, Member, Platter
@@ -64,9 +66,7 @@ def _decode(run: Run, genes) -> tuple[str, list[str]]:
     return f"{run.checks[k].eatery.name} | " + " | ".join(parts), problems
 
 
-def trace(group: Group, eateries: list[Eatery], allow_platters: bool = True, seed: int = 0, out=print) -> GAResult:
-    fitness = DEFAULT_CONFIG
-
+def trace(group: Group, eateries: list[Eatery], allow_platters: bool = True, seed: int = 0, out=print, fitness=DEFAULT_CONFIG) -> GAResult:
     out("STAGE 0  INPUT")
     for line in _describe_group(group):
         out(line)
@@ -216,11 +216,26 @@ def scenarios() -> dict[str, tuple[Group, bool, bool]]:
     }
 
 
+def real_scenario() -> tuple[Group, list[Eatery]]:
+    """First real benchmark group where platters help; else a fixed group of four."""
+    eateries = load_eateries(REAL_PATH)
+    for inst in real_instances(100, 174):  # 174 = the benchmark's seed 171 + 3
+        on = brute_force(eateries, inst.group, APP_FITNESS)
+        off = brute_force(eateries, inst.group, APP_FITNESS, allow_platters=False)
+        if not off.found or on.score.total > off.score.total + 1e-9:
+            return inst.group, eateries
+    return Group(members=tuple(Member(f"M{i}", b) for i, b in enumerate((250, 200, 150, 100), 1)), break_minutes=90), eateries
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Follow one group through the whole engine.")
-    parser.add_argument("--scenario", choices=list(scenarios()), default="default")
+    parser.add_argument("--scenario", choices=[*scenarios(), "real"], default="default")
     parser.add_argument("--seed", type=int, default=0)
     args = parser.parse_args(argv)
+    if args.scenario == "real":
+        group, eateries = real_scenario()
+        trace(group, eateries, True, args.seed, fitness=APP_FITNESS)
+        return 0
     group, platters, only_e5 = scenarios()[args.scenario]
     eateries = load_eateries(SAMPLE_PATH)
     if only_e5:

@@ -4,7 +4,8 @@ Reproduce everything with:
     python -m engine.benchmark            # quick, about a minute
     python -m engine.benchmark --full     # more instances and seeds, a few minutes
 
-All data is fake: data/eateries.sample.json plus the seeded generator in synthetic.py.
+main() runs the real Foodpanda eateries only, with the fitness the app runs (APP_FITNESS). The
+sample, medium and scaling functions below are kept for the tests but main() no longer calls them.
 Every instance and every run is seeded, so the CSVs in results/ reproduce exactly
 (except the runtime columns, which depend on the machine).
 
@@ -44,19 +45,20 @@ MAX_COMBOS = 1_000_000  # brute force limit for the quality experiment
 SCALE_BRUTE_FORCE_CAP = 300_000  # brute force is skipped above this in the scaling experiment
 SCALE_CONFIGS = [(5, 5, 3), (5, 6, 6), (10, 6, 6), (10, 8, 8), (20, 8, 8), (20, 8, 10)]  # eateries, dishes, members
 
-NO_YESTERDAY = FitnessConfig(walking=0.50, amenities=0.35, affordability=0.15, variety=0.0)
-WORST_OFF = FitnessConfig(fairness="worst_off")
+# Both derive from the app's fitness; NO_YESTERDAY renormalises the other three weights (0.3, 0.2, 0.3) to sum 1.
+NO_YESTERDAY = replace(APP_FITNESS, walking=0.375, amenities=0.25, affordability=0.375, variety=0.0)
+WORST_OFF = replace(APP_FITNESS, fairness="worst_off")
 BUDGETS_PATH = REAL_PATH.parent / "survey_budgets.csv"  # one `budget` column, whole pesos
 # Weight sets for the sensitivity run, each summing to 1, on top of the app's spend_target.
 SENSITIVITY = {
     "walking_heavy": replace(APP_FITNESS, walking=0.60, amenities=0.10, affordability=0.20, variety=0.10),
     "price_heavy": replace(APP_FITNESS, walking=0.15, amenities=0.10, affordability=0.65, variety=0.10),
-    "variety_off": replace(APP_FITNESS, walking=0.375, amenities=0.25, affordability=0.375, variety=0.0),
+    "variety_off": NO_YESTERDAY,
 }
 
-EXACT = ("brute_force", "independent_best")
+EXACT = ("brute_force",)  # independent_best is only a baseline: with spend_target set, cheapest is not always best
 STOCHASTIC = ("random_search", "hill_climb", "ga", "ga_mutation_only")
-METHOD_ORDER = EXACT + STOCHASTIC
+METHOD_ORDER = EXACT + ("independent_best",) + STOCHASTIC
 
 
 @dataclass(frozen=True)
@@ -141,7 +143,7 @@ def _timed(fn):
 def quality(
     instances: list[Instance],
     seeds: int,
-    fitness: FitnessConfig = DEFAULT_CONFIG,
+    fitness: FitnessConfig = APP_FITNESS,
     ga_config: GAConfig = GAConfig(),
     label: str | None = None,
 ) -> list[dict]:
@@ -257,15 +259,15 @@ def scaling(per_config: int, seed: int) -> list[dict]:
             inst = synthetic_instance(rng, eateries, dishes, members, "scale", f"{eateries}x{dishes}x{members}-{rep + 1}")
             combos = count_combinations(hard_filter(inst.eateries, inst.group, True))
             results = {}
-            ga, secs = _timed(lambda: run_ga(inst.eateries, inst.group, DEFAULT_CONFIG, GAConfig(seed=rep), True))
+            ga, secs = _timed(lambda: run_ga(inst.eateries, inst.group, APP_FITNESS, GAConfig(seed=rep), True))
             results["ga"] = (ga, secs)
             budget = max(ga.evaluations, 1)  # same number of distinct plans as the GA used
-            results["random_search"] = _timed(lambda: random_search(inst.eateries, inst.group, DEFAULT_CONFIG, budget, rep, True))
-            results["hill_climb"] = _timed(lambda: hill_climb(inst.eateries, inst.group, DEFAULT_CONFIG, budget, rep, True))
-            results["independent_best"] = _timed(lambda: independent_best(inst.eateries, inst.group, DEFAULT_CONFIG))
+            results["random_search"] = _timed(lambda: random_search(inst.eateries, inst.group, APP_FITNESS, budget, rep, True))
+            results["hill_climb"] = _timed(lambda: hill_climb(inst.eateries, inst.group, APP_FITNESS, budget, rep, True))
+            results["independent_best"] = _timed(lambda: independent_best(inst.eateries, inst.group, APP_FITNESS))
             if combos <= SCALE_BRUTE_FORCE_CAP:
                 results["brute_force"] = _timed(
-                    lambda: brute_force(inst.eateries, inst.group, DEFAULT_CONFIG, SCALE_BRUTE_FORCE_CAP, True)
+                    lambda: brute_force(inst.eateries, inst.group, APP_FITNESS, SCALE_BRUTE_FORCE_CAP, True)
                 )
             scores = {m: (r.score.total if r.found else 0.0) for m, (r, _) in results.items()}
             best_known = max(scores.values())
@@ -298,41 +300,43 @@ def scaling(per_config: int, seed: int) -> list[dict]:
 
 def ablations(sample: list[Instance], medium: list[Instance], quality_summary: list[dict], real: list[Instance] = (),)-> list[dict]:
     rows = []
+    label, insts = ("real", real) if real else ("sample+medium", sample + medium)  # shortcut: the fallback only keeps the old tests working
 
     def add(experiment, variant, metric, value, n):
         rows.append({"experiment": experiment, "variant": variant, "metric": metric, "value": round(value, 4), "n": n})
 
-    def best(inst, fitness=DEFAULT_CONFIG, platters=True):
+    def best(inst, fitness=APP_FITNESS, platters=True):
         return brute_force(inst.eateries, inst.group, fitness, MAX_COMBOS, platters)
 
     # average vs worst-off: do they ever recommend something different?
     eatery_differs = picks_differ = 0
-    for inst in sample:
+    for inst in insts:
         a, w = best(inst), best(inst, WORST_OFF)
         eatery_differs += a.plan.eatery_id != w.plan.eatery_id
         picks_differ += {(p.member, p.item_id) for p in a.plan.picks} != {(p.member, p.item_id) for p in w.plan.picks}
-    n = len(sample)
-    add("fairness_average_vs_worst_off", "sample", "different_eatery_pct", eatery_differs / n * 100, n)
-    add("fairness_average_vs_worst_off", "sample", "different_picks_pct", picks_differ / n * 100, n)
+    n = len(insts)
+    if n:
+        add("fairness_average_vs_worst_off", label, "different_eatery_pct", eatery_differs / n * 100, n)
+        add("fairness_average_vs_worst_off", label, "different_picks_pct", picks_differ / n * 100, n)
 
     # with vs without the yesterday's-meal term (only groups that named a yesterday eatery)
-    named = [i for i in sample if i.group.yesterday_eatery_id]
+    named = [i for i in insts if i.group.yesterday_eatery_id]
     if named:
         changed = repeats = 0
         for inst in named:
             with_term, without = best(inst), best(inst, NO_YESTERDAY)
             changed += with_term.plan.eatery_id != without.plan.eatery_id
             repeats += without.plan.eatery_id == inst.group.yesterday_eatery_id
-        add("yesterday_term", "sample", "eatery_changes_with_term_pct", changed / len(named) * 100, len(named))
-        add("yesterday_term", "sample", "repeats_yesterday_without_term_pct", repeats / len(named) * 100, len(named))
+        add("yesterday_term", label, "eatery_changes_with_term_pct", changed / len(named) * 100, len(named))
+        add("yesterday_term", label, "repeats_yesterday_without_term_pct", repeats / len(named) * 100, len(named))
 
     # platters off vs on
-    for label, instances in [("sample", sample), ("medium", medium)] + ([("real", real)] if real else []):
-        only_with = better = shortcut_exact = both = 0
+    for instances in [insts] if n else []:
+        only_with = better = shortcut_optimal = both = 0
         gains = []
         for inst in instances:
             on, off = best(inst), best(inst, platters=False)
-            shortcut = independent_best(inst.eateries, inst.group)
+            shortcut = independent_best(inst.eateries, inst.group, APP_FITNESS)
             if not off.found:
                 only_with += 1
             else:
@@ -340,12 +344,12 @@ def ablations(sample: list[Instance], medium: list[Instance], quality_summary: l
                 if on.score.total > off.score.total + 1e-9:
                     better += 1
                     gains.append((on.score.total - off.score.total) / off.score.total * 100)
-            shortcut_exact += shortcut.found and shortcut.score.total >= on.score.total - 1e-9
+            shortcut_optimal += shortcut.found and shortcut.score.total >= on.score.total - 1e-9
         n = len(instances)
         add("platters_on_vs_off", label, "feasible_only_with_platters_pct", only_with / n * 100, n)
         add("platters_on_vs_off", label, "platters_raise_the_score_pct", better / max(both, 1) * 100, both)
         add("platters_on_vs_off", label, "mean_score_gain_when_raised_pct", statistics.mean(gains) if gains else 0.0, len(gains))
-        add("platters_on_vs_off", label, "shortcut_still_optimal_pct", shortcut_exact / n * 100, n)
+        add("platters_on_vs_off", label, "shortcut_still_optimal_pct", shortcut_optimal / n * 100, n)
 
     # crossover vs mutation-only (read from the quality experiment, same instances and seeds)
     for row in quality_summary:
@@ -382,34 +386,19 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--seed", type=int, default=171)
     args = parser.parse_args(argv)
 
-    if args.full:
-        n_sample, sample_seeds, n_medium, medium_seeds, per_config = 150, 5, 30, 30, 5
-    else:
-        n_sample, sample_seeds, n_medium, medium_seeds, per_config = 60, 5, 12, 30, 2
+    n_real, seeds = (100, 30) if args.full else (20, 10)
 
     start = time.perf_counter()
-    sample = sample_instances(n_sample, args.seed)
-    medium = medium_instances(n_medium, args.seed + 1)
-    real = real_instances(n_medium, args.seed + 3)
-    rows = (
-        quality(sample, sample_seeds)
-        + quality(medium, medium_seeds)
-        + quality(medium, medium_seeds, ga_config=GA_SMALL, label="medium_small_ga")
-        + quality(real, medium_seeds)
-        + quality(real, medium_seeds, fitness=APP_FITNESS, label="real_app_fitness")
-    )
+    real = real_instances(n_real, args.seed + 3)
+    rows = quality(real, seeds)
     summary = summarize(rows)
     comparison = compare(rows)
-    scale = scaling(per_config, args.seed + 2)
-    ablation_rows = ablations(sample, medium, summary, real)
+    ablation_rows = ablations([], [], summary, real)
 
     write_csv(args.out / "benchmark_runs.csv", rows)
     write_csv(args.out / "benchmark_summary.csv", summary)
     write_csv(args.out / "comparisons.csv", comparison)
-    write_csv(args.out / "scaling.csv", scale)
     write_csv(args.out / "ablations.csv", ablation_rows)
-    sensitivity = summarize([r for name, cfg in SENSITIVITY.items() for r in quality(real, medium_seeds, fitness=cfg, label=name)])
-    write_csv(args.out / "sensitivity.csv", sensitivity)
 
     _print_table(
         "QUALITY AND SUCCESS RATE (success = reached the brute-force optimum)",
@@ -421,25 +410,7 @@ def main(argv: list[str] | None = None) -> int:
         comparison,
         ["class", "ga_minus", "success_rate_diff", "ci95_low", "ci95_high", "instances"],
     )
-    _print_table("WEIGHT SENSITIVITY (real eateries, app spend_target)", sensitivity,
-                 ["class", "method", "runs", "found_rate", "mean_fitness", "mean_gap_pct", "success_rate", "mean_evaluations", "mean_ms", "violations"])
     _print_table("ABLATIONS", ablation_rows, ["experiment", "variant", "metric", "value", "n"])
-    by_size = []
-    for eateries, dishes, members in SCALE_CONFIGS:
-        for method in METHOD_ORDER:
-            rs = [r for r in scale if (r["eateries"], r["dishes"], r["members"]) == (eateries, dishes, members) and r["method"] == method]
-            if rs:
-                by_size.append(
-                    {
-                        "size": f"{eateries}x{dishes}x{members}",
-                        "combinations": int(statistics.mean(r["combinations"] for r in rs)),
-                        "method": method,
-                        "mean_gap_pct": round(statistics.mean(r["gap_pct"] for r in rs), 3),
-                        "mean_ms": round(statistics.mean(r["seconds"] for r in rs) * 1000, 1),
-                    }
-                )
-    _print_table("SCALING (size = eateries x dishes x members; gap is to the best known score)", by_size,
-                 ["size", "combinations", "method", "mean_gap_pct", "mean_ms"])
     print(f"CSVs written to {args.out}  ({time.perf_counter() - start:.0f} s)")
     return 0
 
