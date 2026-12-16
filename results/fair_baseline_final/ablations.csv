@@ -1,0 +1,13 @@
+experiment,variant,metric,value,n
+fairness_average_vs_worst_off,real,different_eatery_pct,6.0,100
+fairness_average_vs_worst_off,real,different_picks_pct,75.0,100
+yesterday_term,real,eatery_changes_with_term_pct,3.4483,58
+yesterday_term,real,repeats_yesterday_without_term_pct,6.8966,58
+platters_on_vs_off,real,feasible_only_with_platters_pct,0.0,100
+platters_on_vs_off,real,platters_raise_the_score_pct,0.0,100
+platters_on_vs_off,real,mean_score_gain_when_raised_pct,0.0,0
+platters_on_vs_off,real,shortcut_still_optimal_pct,100.0,100
+crossover_vs_mutation_only,real:ga,success_rate,0.9963,3000
+crossover_vs_mutation_only,real:ga,mean_gap_pct,0.003,3000
+crossover_vs_mutation_only,real:ga_mutation_only,success_rate,0.996,3000
+crossover_vs_mutation_only,real:ga_mutation_only,mean_gap_pct,0.004,3000

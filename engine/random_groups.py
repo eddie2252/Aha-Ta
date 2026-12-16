@@ -18,7 +18,9 @@ def random_group(
     eatery_ids: list[str] | None = None,
     min_members: int = 2,
     max_members: int = 4,
-    budgets: list[int] | None = None,  # measured budgets to draw from; None keeps the 20-200 range
+    budgets: list[int] | None = None,  # measured budgets to draw from; None keeps the 50-200 range
+    min_budget: int = 50,
+    strict_unknown: bool = True,
 ) -> Group:
     size = rng.randint(min_members, max_members)
     members = []
@@ -26,9 +28,9 @@ def random_group(
         members.append(
             Member(
                 name=f"M{i}",
-                budget=rng.choice(budgets) if budgets else rng.randrange(20, 201, 5),
+                budget=rng.choice(budgets) if budgets else rng.randrange(min_budget, 201, 5),
                 halal_required=rng.random() < 0.25,
-                allergies=frozenset(rng.sample(ALLERGENS, rng.randint(1, 2))) if rng.random() < 0.3 else frozenset(),
+                allergies=frozenset(),
                 wants=frozenset(rng.sample(WANT_TYPES, rng.randint(1, 2))) if rng.random() < 0.3 else frozenset(),
             )
         )
@@ -36,6 +38,6 @@ def random_group(
         members=tuple(members),
         break_minutes=rng.choice(BREAK_PRESETS),
         needs_outlets=rng.random() < 0.3,
-        unknown_is_unsafe=rng.random() < 0.8,
+        unknown_is_unsafe=strict_unknown or rng.random() < 0.8,
         yesterday_eatery_id=rng.choice(eatery_ids) if eatery_ids and rng.random() < 0.5 else None,
     )
